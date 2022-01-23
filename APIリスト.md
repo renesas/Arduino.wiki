@@ -16,7 +16,7 @@ void loop() {
 * この番号はボード毎に異なるため、ユーザはAPIリストを見ながらArduino上のどのピンを使用するかをこのボード毎のピン配表を参照しながらソースコードを記述する
 
 ## RL78/G23-64p Fast Prototyping Board
-* [[RL78/G23-64p Fast Prototyping Board]]
+* [RL78/G23-64p Fast Prototyping Board](./RL78-G23-64p-Fast-Prototyping-Board)
 
 # APIリスト
 ## 1. 基本ライブラリ

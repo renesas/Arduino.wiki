@@ -1,3 +1,10 @@
+# はじめに
+* ここでは、プラットフォーム毎に対応しているArduino APIのリストを示す
+* Arduino APIのリファレンスについては以下参照
+  * https://www.arduino.cc/reference/en/
+* 有志が日本語訳したAPIのリファレンスについては以下参照
+  * http://www.musashinodenpa.com/arduino/ref/
+
 # APIリスト
 ## 1. 基本ライブラリ
 ### 1-01. Digital IO

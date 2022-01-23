@@ -5,19 +5,6 @@
 * 有志が日本語訳したAPIのリファレンスについては以下参照
   * http://www.musashinodenpa.com/arduino/ref/
 
-# ボード毎のピン配表
-* 本項目では、スケッチ上で利用するボード毎のピン配表を示す
-* たとえば、RL78/G23-64p Fast Prototyping BoardではLEDはArduino上の16番ピンに割り当てられており、LEDに対しHighレベルの電圧を出力する場合は以下のように記述する
-```*.c
-void loop() {
-  digitalWrite(16,HIGH);
-}
-```
-* この番号はボード毎に異なるため、ユーザはAPIリストを見ながらArduino上のどのピンを使用するかをこのボード毎のピン配表を参照しながらソースコードを記述する
-
-## RL78/G23-64p Fast Prototyping Board
-* [RL78/G23-64p Fast Prototyping Board]()
-
 # APIリスト
 ## 1. 基本ライブラリ
 ### 1-01. Digital IO

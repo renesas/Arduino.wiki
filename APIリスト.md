@@ -1,10 +1,10 @@
 # APIリスト
 ## 1. 基本ライブラリ
 ### 1-01. Digital IO
-* [Digital IO](/Digital IO)
-  * pinMode()
-  * digitalWrite()
-  * digitalRead()
+* [Digital-IO](/Digital-IO)
+  * [pinMode()](/Digital-IO/pinMode())
+  * [digitalWrite()](/Digital-IO/digitalWrite())
+  * [digitalRead()](/Digital-IO/digitalRead())
 ### 1-02. Analog IO
 * Analog IO
   * analogReference()

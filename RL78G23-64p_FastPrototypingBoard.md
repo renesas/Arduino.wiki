@@ -1,24 +1,9 @@
 # RL78/G23 Fast Prototyping Board
-
-
-
 ## Description
-
-RL78/G23 Fast Prototyping BoardはArduino-Uno互換のインターフェースピンを持つボードです。
-
-
-
-------
-
-## Index
-
-------
+* RL78/G23 Fast Prototyping BoardはArduino-Uno互換のインターフェースピンを持つボードである。
 
 ## 1. pinlist
-
-RL78/G23 Fast Prototyping Boardのピンリストを以下に示す。
-
-
+* RL78/G23 Fast Prototyping Boardのピンリストを以下に示す。
 
 | RL78/G23  port Number | Arduino  Pin Number(Digital IO) | Arduino  Uno I/F | MCU  header | Grove  I/F | Analog  IO | PWM  | Serial(※4) |   Wire   | SPI(※4) | Interrupt | Tone | Pulse | ShiftIn/ShiftOut | LED  | User  Switch |
 | :-------------------: | :-----------------------------: | :--------------: | :---------: | :--------: | :--------: | :--: | :--------: | :------: | :-----: | :-------: | :--: | :---: | :--------------: | :--: | :----------: |
@@ -86,19 +71,13 @@ RL78/G23 Fast Prototyping Boardのピンリストを以下に示す。
 |          GND          |               GND               |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        -         |  -   |      -       |
 |           -           |               VIN               |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        -         |  -   |      -       |
 
-(※1) USB-Serial 変換器に接続
-
-(※2) Grove コネクタに接続
-
-(※3) 外部リファレンス電圧供給端子
-
-(※4) Serial1(RXD1,TXD1) channelとSPI channelは同時に使用不可
-
-
+* (※1) USB-Serial 変換器に接続
+* (※2) Grove コネクタに接続
+* (※3) 外部リファレンス電圧供給端子
+* (※4) Serial1(RXD1,TXD1) channelとSPI channelは同時に使用不可
 
 ## 2. Functions
-
-RL78/G23 Fast Prototyping Boardの機能一覧を以下に示す。
+* RL78/G23 Fast Prototyping Boardの機能一覧を以下に示す。
 
 | No.  |      Name       |              Function              |
 | :--: | :-------------: | :--------------------------------: |
@@ -115,67 +94,52 @@ RL78/G23 Fast Prototyping Boardの機能一覧を以下に示す。
 |  11  |       LED       | 2 on Board LED (pin 15 and pin 16) |
 |  12  |   User Switch   |  1 on Board User Switch (pin 26)   |
 
-(※1) 1 Serial channel(Serial)はUSBーシリアル変換器を介してMicro-USBコネクタに接続  
+* (※1) 1 Serial channel(Serial)はUSBーシリアル変換器を介してMicro-USBコネクタに接続  
+* (※2) 1 Wire channel(Wire1) は Grove コネクタに接続
+* (※3) Serial1(RXD1,TXD1) channelとSPI channelは同時に使用不可
 
-(※2) 1 Wire channel(Wire1) は Grove コネクタに接続
-
-(※3) Serial1(RXD1,TXD1) channelとSPI channelは同時に使用不可
-
-
-
-各機能のリファレンスは以下を参照のこと。
-
-[Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
-
-[Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)
-
-
+* 各機能のリファレンスは以下を参照のこと。
+* [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
+* [Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)
 
 ### 2-1. Digital IO
+* RL78/G23 Fast Prototyping Boardは57本のデジタル入出力を持つ。
+* デジタルIOを使用する場合、初めにpinMode()でピンディレクションの設定を行う必要がある。
 
-RL78/G23 Fast Prototyping Boardは57本のデジタル入出力を持つ。
-デジタルIOを使用する場合、初めにpinMode()でピンディレクションの設定を行う必要がある。
+#### <Example>
+* 1) pin3を入力として使用する
 
-<Example>
-
-1) pin3を入力として使用する
+```*.c
    pinMode(3,INPUT);
-
    val = digitalRead(3);
+```
 
-2) pin4を出力として使用する
+* 2) pin4を出力として使用する
 
+```*.c
    pinMode(4,OUTPUT);
    digitailWrite(4,HIGH);
+```
 
-   デジタル入出力に対応するピンを以下に示す。
-
-   
+* デジタル入出力に対応するピンを以下に示す。
 
    | Digital pin | memo |
    | ----------- | ---- |
    | 0-56        |      |
 
-
-
 ### 2-2. Analog IO(Analog Input)
+* RL78/G23 Fast Prototyping Boardは８本のアナログ入力ピンを持つ。
+* 入力されたアナログ信号をAD変換し結果としてデジタル値を返す。
+* アナログ入力を使用する場合analogRead()でアナログピン名を指定しデータを読み取る。
 
-RL78/G23 Fast Prototyping Boardは８本のアナログ入力ピンを持つ。
+#### <Example>
+* Use A0 pin 
 
-入力されたアナログ信号をAD変換し結果としてデジタル値を返す。
-
-アナログ入力を使用する場合analogRead()でアナログピン名を指定しデータを読み取る。
-
-
-<Example>
-
-Use A0 pin 
-
+```*.c
 val =analogRead(A0);
+```
 
-アナログ入力に対応するピンを以下に示す。
-
-
+* アナログ入力に対応するピンを以下に示す。
 
 | analog input pin | memo |
 | ---------------- | ---- |
@@ -186,23 +150,11 @@ val =analogRead(A0);
 | A4               | -    |
 | A5               | -    |
 
-
-
 ### 2-3. PWM
-
-RL78/G23 Fast Prototyping Boardは4本のPWM出力ピンを持つ。
-
-PWM出力を使用する場合analogWrite()でピン名、デューティを指定しPWM出力を行う。
-
-PWM出力パルスの周波数を変更する場合はanaglogPinFrequency()で周波数を設定した後、
-
-analogWrite()でPWM出力を行う。
-
-
-
-PWM出力に対応するピンを以下に示す。
-
-
+* RL78/G23 Fast Prototyping Boardは4本のPWM出力ピンを持つ。
+* PWM出力を使用する場合analogWrite()でピン名、デューティを指定しPWM出力を行う。
+* PWM出力パルスの周波数を変更する場合はanaglogPinFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* PWM出力に対応するピンを以下に示す。
 
 | PWM output pin | memo |
 | -------------- | ---- |
@@ -211,19 +163,11 @@ PWM出力に対応するピンを以下に示す。
 | 10             | -    |
 | 32             | -    |
 
-
-
 ### 2-4. Serial(UART)
-
-RL78/G23 Fast Prototyping BoardはSerial（UART）を３チャネル持つ。
-
-SerialチャネルはUSB-シリアル変換器を介してMicro-USBコネクタと接続されている。
-
-Serial1チャネルとSPIは同時には使用できない。
-
-各チャネルのピン割り当てを以下に示す。
-
-
+* RL78/G23 Fast Prototyping BoardはSerial（UART）を３チャネル持つ。
+* SerialチャネルはUSB-シリアル変換器を介してMicro-USBコネクタと接続されている。
+* Serial1チャネルとSPIは同時には使用できない。
+* 各チャネルのピン割り当てを以下に示す。
 
 | Channel | Transmit pin | Receive pin | memo                                               |
 | ------- | ------------ | ----------- | -------------------------------------------------- |
@@ -231,47 +175,28 @@ Serial1チャネルとSPIは同時には使用できない。
 | Serial1 | 1            | 0           | If use SPI channel,Serial1 can not use.            |
 | Serial2 | 35           | 34          | -                                                  |
 
-
-
 ### 2-5. Wire(I2C)
-
-RL78/G23 Fast Prototyping BoardはWire（I2C)を2チャネル持つ。
-
-Wire1チャネルはGrove I/F端子に接続されている。
-
-各チャネルのピン割り当てを以下に示す。
-
-
+* RL78/G23 Fast Prototyping BoardはWire（I2C)を2チャネル持つ。
+* Wire1チャネルはGrove I/F端子に接続されている。
+* 各チャネルのピン割り当てを以下に示す。
 
 | Channel | Data pin | Clock pin | memo              |
 | ------- | -------- | --------- | ----------------- |
 | Wire    | 48       | 47        | -                 |
 | Wire1   | 50       | 49        | Connect Grove I/F |
 
-
-
 ### 2-6. SPI
-
-RL78/G23 Fast Prototyping BoardはSPIを1チャネル持つ。
-
-SPIチャネルはSerial1チャネルと同時には使用できない。
-
-各チャネルのピン割り当てを以下に示す。
-
-
+* RL78/G23 Fast Prototyping BoardはSPIを1チャネル持つ。
+* SPIチャネルはSerial1チャネルと同時には使用できない。
+* 各チャネルのピン割り当てを以下に示す。
 
 | annel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                    |
 | ----- | --------------- | ------------ | ----------- | --------- | --------------------------------------- |
 | SPI   | 10              | 11           | 12          | 13        | If use Serial1 channel,SPI can not use. |
 
-
-
 ### 2-7. Interrupt
-
-３チャネルは外部割込みピンを6本持つ。
-外部割込み番号とピンの対応を以下に示す。
-
-
+* ３チャネルは外部割込みピンを6本持つ。
+* 外部割込み番号とピンの対応を以下に示す。
 
 | Interrupt No. | Interrupt pin | memo |
 | ------------- | ------------- | ---- |
@@ -282,15 +207,9 @@ SPIチャネルはSerial1チャネルと同時には使用できない。
 | 4             | 12            | -    |
 | 5             | 13            | -    |
 
-
-
 ### 2-8. Tone
-
-RL78/G23 Fast Prototyping Boardはtone出力ピンを7本持つ。
-
-Tone出力に対応するピンを以下に示す。
-
-
+* RL78/G23 Fast Prototyping Boardはtone出力ピンを7本持つ。
+* Tone出力に対応するピンを以下に示す。
 
 | Tone output pin | memo |
 | --------------- | ---- |
@@ -302,15 +221,9 @@ Tone出力に対応するピンを以下に示す。
 | 31              | -    |
 | 32              | -    |
 
-
-
 ### 2-9. Pulse
-
-RL78/G23 Fast Prototyping BoardはPulse入出力ピンを7本持つ。
-
-Pulse入出力に対応するピンを以下に示す。
-
-
+* RL78/G23 Fast Prototyping BoardはPulse入出力ピンを7本持つ。
+* Pulse入出力に対応するピンを以下に示す。
 
 | Pulse output pin | memo |
 | ---------------- | ---- |
@@ -322,42 +235,26 @@ Pulse入出力に対応するピンを以下に示す。
 | 31               | -    |
 | 32               | -    |
 
-
-
 ### 2-10. ShiftIn/ShiftOut
-
-RL78/G23 Fast Prototyping BoardはShift入出力ピンを52本(26ペア）持つ。
-
-Shift入出力に対応するピンを以下に示す。
-
-
+* RL78/G23 Fast Prototyping BoardはShift入出力ピンを52本(26ペア）持つ。
+* Shift入出力に対応するピンを以下に示す。
 
 | Clock pin        | Data pin         | memo |
 | ---------------- | ---------------- | ---- |
 | 0-13,15-46,A0-A5 | 0-13,15-46,A0-A5 |      |
 
-
-
 ### 2-11. LED
-
-RL78/G23 Fast Prototyping Boardは2つのLEDが実装されている。
-
-LEDに接続するピンを以下に示す。
-
-
+* RL78/G23 Fast Prototyping Boardは2つのLEDが実装されている。
+* LEDに接続するピンを以下に示す。
 
 | Name | pin  | memo |
 | ---- | ---- | ---- |
 | LED1 | 16   | -    |
 | LED2 | 15   | -    |
 
-
-
 ### 2-12. User Switch
-
-RL78/G23 Fast Prototyping Boardは１つのユーザスイッチが実装されている。
-
-ユーザスイッチに接続するピンを以下に示す。
+* RL78/G23 Fast Prototyping Boardは１つのユーザスイッチが実装されている。
+* ユーザスイッチに接続するピンを以下に示す。
 
 | Name | pin  | memo |
 | ---- | ---- | ---- |

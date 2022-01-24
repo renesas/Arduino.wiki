@@ -97,7 +97,6 @@
 * (※1) 1 Serial channel(Serial)はUSBーシリアル変換器を介してMicro-USBコネクタに接続  
 * (※2) 1 Wire channel(Wire1) は Grove コネクタに接続
 * (※3) Serial1(RXD1,TXD1) channelとSPI channelは同時に使用不可
-
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
 * [Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)

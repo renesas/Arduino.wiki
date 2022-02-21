@@ -1,6 +1,6 @@
 ## Home
 1. [[Home]]
-1. [[Supported Boards]]
+1. [Supported Boards](../wiki#supported-boards)
 1. [[Quick Start Guide]]
 1. [[API List]]
 ***

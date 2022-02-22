@@ -6,6 +6,6 @@
 ***
 ## ホーム
 1. [[ホーム]]
-1. [対応ボード](../wiki#RL78/G23-64p Fast Prototyping Board)
+1. [対応ボード](../wiki/ホーム#RL78/G23-64p Fast Prototyping Board)
 1. [[クイックスタートガイド]]
 1. [[APIリスト]]

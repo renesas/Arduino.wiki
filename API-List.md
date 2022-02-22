@@ -2,8 +2,6 @@
 * The Arduino APIs corresponding to each platform are listed below.
 * A reference for Arduino APIs can be found at the link below.
   * https://www.arduino.cc/reference/en/
-* 有志が日本語訳したAPIのリファレンスについては以下参照
-  * http://www.musashinodenpa.com/arduino/ref/
 
 # API List
 ## 1. Basic Library

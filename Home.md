@@ -1,4 +1,8 @@
 Welcome to the Arduino wiki!
+* Following contents include English only.
+    * 日本語ページはこちら: [[ホーム]]
+
+----
 
 # Welcome!
 * [Arduino](https://www.arduino.cc/) system comprises “Arduino board” hardware and “Arduino IDE” software.

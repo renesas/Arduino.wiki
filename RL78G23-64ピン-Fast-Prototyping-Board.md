@@ -224,7 +224,7 @@ val =analogRead(A0);
 * RL78/G23 Fast Prototyping BoardはPulse入出力ピンを7本持つ。
 * Pulse入出力に対応するピンを以下に示す。
 
-| Pulse inputs/outputs pin | memo |
+| Pulse input/output pin | memo |
 | ---------------- | ---- |
 | 3                | -    |
 | 5                | -    |

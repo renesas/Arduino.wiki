@@ -167,30 +167,30 @@ val =analogRead(A0);
 * The Serial1 channel and SPI channel cannot be used simultaneously.
 * The pin assignments of the channels are as follows.
 
-| Channel | Transmit pin | Receive pin | memo                                               |
-| ------- | ------------ | ----------- | -------------------------------------------------- |
-| Serial  | 36           | 37          | Connect to Micro USB port via USB-Serial Converter |
-| Serial1 | 1            | 0           | If use SPI channel,Serial1 can not use.            |
-| Serial2 | 35           | 34          | -                                                  |
+| Channel | Transmit pin | Receive pin | memo                                                         |
+| ------- | ------------ | ----------- | ------------------------------------------------------------ |
+| Serial  | 36           | 37          | Connect to Micro USB port via USB-Serial Converter           |
+| Serial1 | 1            | 0           | Serial1 cannot be used simultaneously with the SPI channel.  |
+| Serial2 | 35           | 34          | -                                                            |
 
 ### 2-5. Wire(I2C)
 * The RL78/G23 Fast Prototyping Board has two wire (I2C) channels.
 * The Wire1 channel is connected to the Grove interface pin.
 * The pin assignments of the channels are as follows.
 
-| Channel | Data pin | Clock pin | memo              |
-| ------- | -------- | --------- | ----------------- |
-| Wire    | 48       | 47        | -                 |
-| Wire1   | 50       | 49        | Connect Grove I/F |
+| Channel | Data pin | Clock pin | memo                          |
+| ------- | -------- | --------- | ----------------------------- |
+| Wire    | 48       | 47        | -                             |
+| Wire1   | 50       | 49        | Connected to Grove interface. |
 
 ### 2-6. SPI
 * The RL78/G23 Fast Prototyping Board has one SPI channel.
 * The SPI channel cannot be used simultaneously with the Serial1 channel.
 * The pin assignment of the channel is as follows.
 
-| annel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                    |
-| ----- | --------------- | ------------ | ----------- | --------- | --------------------------------------- |
-| SPI   | 10              | 11           | 12          | 13        | If use Serial1 channel,SPI can not use. |
+| annel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                                        |
+| ----- | --------------- | ------------ | ----------- | --------- | ----------------------------------------------------------- |
+| SPI   | 10              | 11           | 12          | 13        | Serial1 cannot be used simultaneously with the SPI channel. |
 
 ### 2-7. Interrupt
 * Three channels have six external interrupt pins.

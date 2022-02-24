@@ -223,15 +223,15 @@ val =analogRead(A0);
 * The RL78/G23 Fast Prototyping Board has seven pulse input/output pins.
 * The correspondences between pulse inputs/outputs and pins are as follows.
 
-| Pulse output pin | memo |
-| ---------------- | ---- |
-| 3                | -    |
-| 5                | -    |
-| 6                | -    |
-| 9                | -    |
-| 10               | -    |
-| 31               | -    |
-| 32               | -    |
+| Pulse input/output pin | memo |
+| ---------------------- | ---- |
+| 3                      | -    |
+| 5                      | -    |
+| 6                      | -    |
+| 9                      | -    |
+| 10                     | -    |
+| 31                     | -    |
+| 32                     | -    |
 
 ### 2-10. ShiftIn/ShiftOut
 * The RL78/G23 Fast Prototyping Board has 52 shift input/output pins (26 pairs).

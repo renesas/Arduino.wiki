@@ -151,7 +151,7 @@ val =analogRead(A0);
 ### 2-3. PWM
 * The RL78/G23 Fast Prototyping Board has four PWM output pins.
 * To use PWM output, use analogWrite() to specify the pin name and duty, and generate PWM output.
-* To change the PWM output pulse frequency, use anaglogPinFrequency() to set the frequency, then use analogWrite() to generate PWM output.
+* To change the PWM output pulse frequency, use analogWritePinFrequency() to set the frequency, then use analogWrite() to generate PWM output.
 * The pins corresponding to PWM output are as follows.
 
 | PWM output pin | memo |

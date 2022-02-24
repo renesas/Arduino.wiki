@@ -18,7 +18,7 @@ Welcome to the Arduino wiki!
 * [Manual](https://www.renesas.com/document/man/rl78g23-64p-fast-prototyping-board-users-manual?language=ja&r=1496646)
 * [Schematic](https://www.renesas.com/document/sch/rl78g23-64p-fast-prototyping-board-schematics?language=en&r=1496646)
 * [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK7RLG230CLG000BJ)
-* [Arduino pin list](RL78G23-64p_FastPrototypingBoard)
+* [Arduino pin list](RL78G23 64pin Fast Prototyping Board)
 
 # Quick Start Guide
 * A [Quick Start Guide](Quick Start Guide) has been prepared to enable users to start trying out an Arduino system running on the RL78/G23-64p Fast Prototyping Board right away.

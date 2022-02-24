@@ -168,30 +168,30 @@ val =analogRead(A0);
 * Serial1チャネルとSPIは同時には使用できない。
 * 各チャネルのピン割り当てを以下に示す。
 
-| Channel | Transmit pin | Receive pin | memo                                               |
-| ------- | ------------ | ----------- | -------------------------------------------------- |
-| Serial  | 36           | 37          | Connect to Micro USB port via USB-Serial Converter |
-| Serial1 | 1            | 0           | If use SPI channel,Serial1 can not use.            |
-| Serial2 | 35           | 34          | -                                                  |
+| Channel | Transmit pin | Receive pin | memo                                                        |
+| ------- | ------------ | ----------- | ----------------------------------------------------------- |
+| Serial  | 36           | 37          | Connect to Micro USB port via USB-Serial Converter          |
+| Serial1 | 1            | 0           | Serial1 cannot be used simultaneously with the SPI channel. |
+| Serial2 | 35           | 34          | -                                                           |
 
 ### 2-5. Wire(I2C)
 * RL78/G23 Fast Prototyping BoardはWire（I2C)を2チャネル持つ。
 * Wire1チャネルはGrove I/F端子に接続されている。
 * 各チャネルのピン割り当てを以下に示す。
 
-| Channel | Data pin | Clock pin | memo              |
-| ------- | -------- | --------- | ----------------- |
-| Wire    | 48       | 47        | -                 |
-| Wire1   | 50       | 49        | Connect Grove I/F |
+| Channel | Data pin | Clock pin | memo                          |
+| ------- | -------- | --------- | ----------------------------- |
+| Wire    | 48       | 47        | -                             |
+| Wire1   | 50       | 49        | Connected to Grove interface. |
 
 ### 2-6. SPI
 * RL78/G23 Fast Prototyping BoardはSPIを1チャネル持つ。
 * SPIチャネルはSerial1チャネルと同時には使用できない。
 * 各チャネルのピン割り当てを以下に示す。
 
-| annel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                    |
-| ----- | --------------- | ------------ | ----------- | --------- | --------------------------------------- |
-| SPI   | 10              | 11           | 12          | 13        | If use Serial1 channel,SPI can not use. |
+| annel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                                        |
+| ----- | --------------- | ------------ | ----------- | --------- | ----------------------------------------------------------- |
+| SPI   | 10              | 11           | 12          | 13        | Serial1 cannot be used simultaneously with the SPI channel. |
 
 ### 2-7. Interrupt
 * ３チャネルは外部割込みピンを6本持つ。

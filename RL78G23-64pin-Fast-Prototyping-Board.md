@@ -1,9 +1,9 @@
-# RL78/G23 Fast Prototyping Board
+# RL78/G23-64p Fast Prototyping Board
 ## Description
-* The RL78/G23 Fast Prototyping Board is provided with interface pins for Arduino Uno conversion.
+* The RL78/G23-64p Fast Prototyping Board is provided with interface pins for Arduino Uno conversion.
 
 ## 1. pinlist
-* A pin list of the RL78/G23 Fast Prototyping Board is shown below.
+* A pin list of the RL78/G23-64p Fast Prototyping Board is shown below.
 
 | RL78/G23  port Number | Arduino  Pin Number(Digital IO) | Arduino  Uno I/F | MCU  header | Grove  I/F | Analog  IO | PWM  | Serial(※4) |   Wire   | SPI(※4) | Interrupt | Tone | Pulse | ShiftIn/ShiftOut | LED  | User  Switch |
 | :-------------------: | :-----------------------------: | :--------------: | :---------: | :--------: | :--------: | :--: | :--------: | :------: | :-----: | :-------: | :--: | :---: | :--------------: | :--: | :----------: |
@@ -77,7 +77,7 @@
 * (※4) The Serial1 (RXD1 or TXD1) channel and SPI channel cannot be used simultaneously.
 
 ## 2. Functions
-* The functions of the RL78/G23 Fast Prototyping Board are listed below.
+* The functions of the RL78/G23-64p Fast Prototyping Board are listed below.
 
 | No.  |      Name       |              Function              |
 | :--: | :-------------: | :--------------------------------: |
@@ -101,7 +101,7 @@
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
 
 ### 2-1. Digital IO
-* The RL78/G23 Fast Prototyping Board has 57 digital inputs and outputs.
+* The RL78/G23-64p Fast Prototyping Board has 57 digital inputs and outputs.
 * In order to use digital I/O, it is necessary to first configure pin direction settings using pinMode().
 
 #### <Example>
@@ -126,7 +126,7 @@
    | 0-56        |      |
 
 ### 2-2. Analog IO(Analog Input)
-* The RL78/G23 Fast Prototyping Board has eight analog inputs and outputs.
+* The RL78/G23-64p Fast Prototyping Board has eight analog inputs and outputs.
 * Analog input signals are A/D converted and the resulting digital values are returned.
 * To use analog input, use analogRead() to specify the analog pin name and read the data.
 
@@ -149,7 +149,7 @@ val =analogRead(A0);
 | A5               | -    |
 
 ### 2-3. PWM
-* The RL78/G23 Fast Prototyping Board has four PWM output pins.
+* The RL78/G23-64p Fast Prototyping Board has four PWM output pins.
 * To use PWM output, use analogWrite() to specify the pin name and duty, and generate PWM output.
 * To change the PWM output pulse frequency, use analogWritePinFrequency() to set the frequency, then use analogWrite() to generate PWM output.
 * The pins corresponding to PWM output are as follows.
@@ -162,7 +162,7 @@ val =analogRead(A0);
 | 32             | -    |
 
 ### 2-4. Serial(UART)
-* The RL78/G23 Fast Prototyping Board has three serial (UART) channels.
+* The RL78/G23-64p Fast Prototyping Board has three serial (UART) channels.
 * A serial channel (Serial) is connected to a Micro-USB connector via a USB-serial converter.
 * The Serial1 channel and SPI channel cannot be used simultaneously.
 * The pin assignments of the channels are as follows.
@@ -174,7 +174,7 @@ val =analogRead(A0);
 | Serial2 | 35           | 34          | -                                                            |
 
 ### 2-5. Wire(I2C)
-* The RL78/G23 Fast Prototyping Board has two wire (I2C) channels.
+* The RL78/G23-64p Fast Prototyping Board has two wire (I2C) channels.
 * The Wire1 channel is connected to the Grove interface pin.
 * The pin assignments of the channels are as follows.
 
@@ -184,7 +184,7 @@ val =analogRead(A0);
 | Wire1   | 50       | 49        | Connected to Grove interface. |
 
 ### 2-6. SPI
-* The RL78/G23 Fast Prototyping Board has one SPI channel.
+* The RL78/G23-64p Fast Prototyping Board has one SPI channel.
 * The SPI channel cannot be used simultaneously with the Serial1 channel.
 * The pin assignment of the channel is as follows.
 
@@ -206,7 +206,7 @@ val =analogRead(A0);
 | 5             | 13            | -    |
 
 ### 2-8. Tone
-* The RL78/G23 Fast Prototyping Board has seven tone output pins.
+* The RL78/G23-64p Fast Prototyping Board has seven tone output pins.
 * The correspondences between tone outputs and pins are as follows.
 
 | Tone output pin | memo |
@@ -220,7 +220,7 @@ val =analogRead(A0);
 | 32              | -    |
 
 ### 2-9. Pulse
-* The RL78/G23 Fast Prototyping Board has seven pulse input/output pins.
+* The RL78/G23-64p Fast Prototyping Board has seven pulse input/output pins.
 * The correspondences between pulse inputs/outputs and pins are as follows.
 
 | Pulse input/output pin | memo |
@@ -234,7 +234,7 @@ val =analogRead(A0);
 | 32                     | -    |
 
 ### 2-10. ShiftIn/ShiftOut
-* The RL78/G23 Fast Prototyping Board has 52 shift input/output pins (26 pairs).
+* The RL78/G23-64p Fast Prototyping Board has 52 shift input/output pins (26 pairs).
 * The correspondences between shift inputs/outputs and pins are as follows.
 
 | Clock pin        | Data pin         | memo |
@@ -242,7 +242,7 @@ val =analogRead(A0);
 | 0-13,15-46,A0-A5 | 0-13,15-46,A0-A5 |      |
 
 ### 2-11. LED
-* The RL78/G23 Fast Prototyping Board has two LEDs mounted on it.
+* The RL78/G23-64p Fast Prototyping Board has two LEDs mounted on it.
 * The pins connected to the LEDs are as follows.
 
 | Name | pin  | memo |
@@ -251,7 +251,7 @@ val =analogRead(A0);
 | LED2 | 15   | -    |
 
 ### 2-12. User Switch
-* The RL78/G23 Fast Prototyping Board has one user switch.
+* The RL78/G23-64p Fast Prototyping Board has one user switch.
 * The pin connected to the user switch is as follows.
 
 | Name | pin  | memo |

@@ -21,7 +21,7 @@ Welcome to the Arduino wiki!
 * [Arduino pin list](RL78G23-64pin-Fast-Prototyping-Board)
 
 # Quick Start Guide
-* A [Quick Start Guide](QuickStartGuide) has been prepared to enable users to start trying out an Arduino system running on the RL78/G23-64p Fast Prototyping Board right away.
+* A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the RL78/G23-64p Fast Prototyping Board right away.
 * Using the Quick Start Guide for reference, you can start coding for the Arduino environment and run a sample program that flashes LEDs at fixed intervals right away after obtaining the board.
 * The Quick Start Guide refers specifically to the RL78/G23-64p Fast Prototyping Board, but it can be used as a basis for running similar sample programs on other boards. (The Quick Start Guide contains appropriate comments regarding information that is dependent on specific boards.)
 

@@ -1,8 +1,7 @@
 # RL78/G23-64p Fast Prototyping Board
 ## Description
 * RL78/G23-64p Fast Prototyping BoardはArduino-Uno互換のインターフェースピンを持つボードである。
-  * https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78_bundled.json
-    * <a href="https://github.com/renesas/Arduino/wiki/data/001_arduino_ide_env.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/e_008_arduino_pin assignments.png" width="480px" target="_blank"></a>
+  * <a href="https://github.com/renesas/Arduino/wiki/data/001_arduino_ide_env.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/e_008_arduino_pin assignments.png" width="480px" target="_blank"></a>
 
 ## 1. pinlist
 * RL78/G23-64p Fast Prototyping Boardのピンリストを以下に示す。

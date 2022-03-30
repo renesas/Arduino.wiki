@@ -167,7 +167,6 @@ val =analogRead(A0);
 * A serial channel (Serial) is connected to a Micro-USB connector via a USB-serial converter.
 * The Serial1 channel and SPI channel cannot be used simultaneously.
 * The pin assignments of the channels are as follows.
-* When using the UART function, J13 is open-circuit.
 
 | Channel | Transmit pin | Receive pin | memo                                                         |
 | ------- | ------------ | ----------- | ------------------------------------------------------------ |

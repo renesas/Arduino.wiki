@@ -169,11 +169,11 @@ val =analogRead(A0);
 * Serial1チャネルとSPIは同時には使用できない。
 * 各チャネルのピン割り当てを以下に示す。
 
-| Channel | Transmit pin | Receive pin | memo                                                        |
-| ------- | ------------ | ----------- | ----------------------------------------------------------- |
-| Serial  | 36           | 37          | Connect to Micro USB port via USB-Serial Converter          |
-| Serial1 | 1            | 0           | Serial1 cannot be used simultaneously with the SPI channel. |
-| Serial2 | 35           | 34          | -                                                           |
+| Channel | Transmit pin | Receive pin | memo                                                                        |
+| ------- | ------------ | ----------- | --------------------------------------------------------------------------- |
+| Serial  | 36           | 37          | Connect to Micro USB port via USB-Serial Converter when J13 is open-circuit |
+| Serial1 | 1            | 0           | Serial1 cannot be used simultaneously with the SPI channel.                 |
+| Serial2 | 35           | 34          | -                                                                           |
 
 ### 2-5. Wire(I2C)
 * RL78/G23-64p Fast Prototyping BoardはWire（I2C)を2チャネル持つ。

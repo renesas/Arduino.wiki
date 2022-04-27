@@ -122,7 +122,7 @@
   * Servo::setSpeed
   * Servo::step
 ### 1-15. Servo Library
-  * Servo Library
+* Servo Library
   * Servo::attach
   * Servo::write
   * Servo::writeMicoroseconds

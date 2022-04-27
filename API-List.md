@@ -76,3 +76,54 @@
   * println()
   * availableForWrite()
   * availableForRead()
+### 1-11. SD Library File class
+* SD Library File class
+  * close()
+  * available()
+  * read()
+  * write()
+  * flush()
+  * position()
+  * seek()
+  * print()
+  * println()
+  * size()
+  * name()
+  * isDirectory()
+  * openNextFile()
+  * rewindDirectory()
+### 1-12. SD Library SD class
+* SD Library SD class
+  * begin()
+  * begin()
+  * exists()
+  * mkdir()
+  * open()
+  * remove()
+  * rmdir()
+### 1-13. RTC Library
+* RTC Library
+  * begin()
+  * end()
+  * setDateTime()
+  * getDateTime()
+  * attachAlarmHandler()
+  * setAlarmTime()
+  * alarmOn()
+  * alarmOff()
+  * attachConstantPeriodHandler()
+  * constantPeriodOn()
+  * constantPeriodOff()
+### 1-14. Stepper Library
+* Stepper Library
+  * Servo::Stepper
+  * Servo::setSpeed
+  * Servo::step
+### 1-15. Servo Library
+* Servo Library
+  * Servo::attach
+  * Servo::write
+  * Servo::writeMicoroseconds
+  * Servo::read
+  * Servo::attached
+  * Servo::detach

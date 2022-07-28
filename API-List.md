@@ -76,6 +76,7 @@
   * println()
   * availableForWrite()
   * availableForRead()
+
 ### 1-11. SD Library File class
 * SD Library File class
   * close()
@@ -92,15 +93,16 @@
   * isDirectory()
   * openNextFile()
   * rewindDirectory()
+
 ### 1-12. SD Library SD class
 * SD Library SD class
-  * begin()
   * begin()
   * exists()
   * mkdir()
   * open()
   * remove()
   * rmdir()
+
 ### 1-13. RTC Library
 * RTC Library
   * begin()
@@ -114,16 +116,100 @@
   * attachConstantPeriodHandler()
   * constantPeriodOn()
   * constantPeriodOff()
+
 ### 1-14. Stepper Library
 * Stepper Library
-  * Servo::Stepper
-  * Servo::setSpeed
-  * Servo::step
+  * Stepper()
+  * setSpeed()
+  * step()
+
 ### 1-15. Servo Library
 * Servo Library
-  * Servo::attach
-  * Servo::write
-  * Servo::writeMicoroseconds
-  * Servo::read
-  * Servo::attached
-  * Servo::detach
+  * attach()
+  * write()
+  * writeMicoroseconds()
+  * read()
+  * attached()
+  * detach()
+
+### 1-16. Power Management Library
+* Power Management Library
+  * setPowerManagementMode()
+  * getPowerManagementMode()
+
+### 1-17. Utility library
+* PowerManagement Library
+  * softwareReset()
+  * getResetFlag()
+  * getTemperature()
+
+### 1-18. Ethernet Library
+* Ethernet Library
+  * begin()
+  * setRstPin()
+  * setCsPin()
+  * init()
+  * softreset()
+  * hardreset()
+  * maintain()
+  * WoL()
+  * phyMode()
+  * phyState()
+  * link()
+  * linkReport()
+  * speed()
+  * speedReport()
+  * duplex()
+  * duplexReport()
+  * setRtTimeOut()
+  * getRtTimeOut()
+  * setRtCount()
+  * getRtCount()
+  * macAddress()
+  * macAddressReport()
+  * setHostname()
+  * localIP()
+  * subnetMask()
+  * gatewayIP()
+  * dnsServerIP()
+  * IPAddress()
+* Client Library
+  * connected()
+  * connect()
+  * remoteIP()
+  * remoteMAC()
+  * write()
+  * print()
+  * println()
+  * available()
+  * read()
+  * flush()
+  * stop()
+* Server Library
+  * begin()
+  * available()
+  * write()
+  * print()
+  * println()
+
+### 1-19. LiquidCrystal Library
+* LiquidCrystal Library
+  * begin()
+  * clear()
+  * home()
+  * setCursor()
+  * write()
+  * print()
+  * cursor()
+  * noCursor()
+  * blink()
+  * noBlink()
+  * display()
+  * noDisplay()
+  * scrollDisplayLeft()
+  * scrollDisplayRight()
+  * autoscroll()
+  * noAutoscroll()
+  * leftToRight()
+  * rightToLeft()
+  * createChar()

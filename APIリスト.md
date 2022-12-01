@@ -120,14 +120,12 @@
   * constantPeriodOff()
 
 ### 1-14. Stepper Library
-
 * Stepper Library
   * Stepper()
   * setSpeed()
   * step()
 
 ### 1-15. Servo Library
-
 * Servo Library
   * attach()
   * write()
@@ -217,3 +215,66 @@
   * leftToRight()
   * rightToLeft()
   * createChar()
+
+### 1-20. Firmata Library
+* Firmata Library
+  * begin()
+  * begin(long speed)
+  * begin(Stream &s)
+  * printVersion()
+  * blinkVersion()
+  * printFirmwareVersion()
+  * setFirmwareVersion(byte major,byte minor)
+  * setFirmwareNameAndVersion(constchar *name, byte major, byte minor)
+  * sendAnalog(byte pin, int value)
+  * sendDigitalPort(byte portNumber, int portData)
+  * sendString(const char* string)
+  * sendString(byte command, const char* string)
+  * sendSysex(byte command, byte bytec, byte* bytev)
+  * write(byte c)
+  * available()
+  * processInput()
+  * attach(byte command, callbackFunction myFunction)
+  * detach(byte command)
+  * sendValueAsTwo7bitBytes(int value)
+  *.startSysex()
+  * endSysex()
+  * getPinMode(byte pin)
+  * setPinMode(byte pin, byte config)
+  * getPinState(byte pin)
+  * setPinState(byte pin, int state)
+  * disableBlinkVersion()
+  * parse(unsigned char value)
+  * isPasingMessage()
+
+### 1-21. SoftwareSerial Library
+* SoftwareSerial Library
+  * SoftwareSerial(receivePin, transmitPin)
+  * SoftwareSerial(receivePin, transmitPin, inverse_logic)
+  * begin(long speed)
+  * end()
+  * available()
+  * read()
+  * peek()
+  * flush()
+  * write(const char* str)
+  * write(const unsigned char* buf, int len)
+  * print(val)
+  * print(val, format)
+  * println(val)
+  * println(val, format)
+  * listen()
+  * isListening()
+  * overflow()
+
+### 1-22. Periodic Operation Library
+* Periodic Operation Library
+  * attachIntervalTimerHandler(void(*)(unsigned long) function)
+  * detachIntervalTimerHandler()
+  * attachIntervalTimerHandler(void(*)(unsigned long) function, uint16_t interval)
+  * detachMicroIntervalTimerHandler()
+  * set(unsigned long ms, void (*function)())
+  * start()
+  * stop()
+  * attachCyclicHandler(unsigned char number, void(*)(unsigned long) function, unsigned int time)
+  * detachCyclicHandler(unsigned char number)

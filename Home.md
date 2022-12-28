@@ -37,3 +37,5 @@ Welcome to the Arduino wiki!
   * Refer to the following for instructions on how to proceed.
     * [Under construction.]
 
+# Notes
+* [Notes](Notes) is a summary of points to note when trying the RL78 Arduino environment.

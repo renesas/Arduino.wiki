@@ -25,6 +25,12 @@ Welcome to the Arduino wiki!
 * Using the Quick Start Guide for reference, you can start coding for the Arduino environment and run a sample program that flashes LEDs at fixed intervals right away after obtaining the board.
 * The Quick Start Guide refers specifically to the RL78/G23-64p Fast Prototyping Board, but it can be used as a basis for running similar sample programs on other boards. (The Quick Start Guide contains appropriate comments regarding information that is dependent on specific boards.)
 
+# Tutorial Video
+* Renesas web site
+  * https://www.renesas.com/video/rl78-arduino-quick-start-guide
+* YouTube
+  * Now registering
+
 # API List
 * The Arduino library includes code for controlling the IIC bus, A/D converter functionality, etc., and using the Arduino IDE you can easily add code referencing the APIs in the[API List](API List)in order to make use of the MCU’s peripheral functions.
 * For example, it is a simple matter to implement extensions such as adding a sensor module to the IIC bus of the RL78/G23-64p Fast Prototyping Board in order to read sensor data. 

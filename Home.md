@@ -21,7 +21,7 @@ Welcome to the Arduino wiki!
 * [Arduino pin list](RL78G23-64pin-Fast-Prototyping-Board)
 
 # List of Supported Boards
-## * [RL78/G23-64p Fast Prototyping Board](List-of-Supported-Boards)
+## * [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)
 ## * [RL78/G15-20p Fast Prototyping Board](List-of-Supported-Boards)
 
 # Quick Start Guide

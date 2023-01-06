@@ -12,14 +12,6 @@ Welcome to the Arduino wiki!
 * The「[RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board)」, mounted with the RL78/G23, is a moderately priced product with good global availability.
 * Moving forward, the Arduino library will continue to be expanded to include a variety of Renesas MCU boards.
 
-# Supported Boards
-## RL78/G23-64p Fast Prototyping Board
-* [Product](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board)
-* [Manual](https://www.renesas.com/document/man/rl78g23-64p-fast-prototyping-board-users-manual?language=ja&r=1496646)
-* [Schematic](https://www.renesas.com/document/sch/rl78g23-64p-fast-prototyping-board-schematics?language=en&r=1496646)
-* [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK7RLG230CLG000BJ)
-* [Arduino pin list](RL78G23-64pin-Fast-Prototyping-Board)
-
 # List of Supported Boards
 ## * [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)
 ## * [RL78/G15-20p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)

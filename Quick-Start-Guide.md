@@ -9,7 +9,7 @@
 
 # Specifying the Board Manager File for the RL78/G23-64p Fast Prototyping Board
 * Select File → Preferences and specify the following for Additional Boards Manager URLs:
-  * https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78_bundled.json
+  * https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78g23_fpb_p64_bundled.json
     * <a href="https://github.com/renesas/Arduino/wiki/data/e_001_arduino_ide_env.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/e_001_arduino_ide_env.png" width="480px" target="_blank"></a>
 
 # Using Boards Manager to Install Tools

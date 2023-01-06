@@ -3,8 +3,8 @@
 * A reference for Arduino APIs can be found at the link below.
   * https://www.arduino.cc/reference/en/
 
-# APIリスト
-## 1. 基本ライブラリ
+# API List
+## 1. Basic Library
 ### 1-01. Digital IO
 * Digital-IO
   * pinMode()

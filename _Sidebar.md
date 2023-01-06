@@ -3,7 +3,6 @@
 1. [[List of Supported Boards]]
 1. [[Quick Start Guide]]
 1. [Tutorial Video](../wiki#tutorial-video)
-1. [[API List]]
 ***
 ## ホーム
 1. [[ホーム]]

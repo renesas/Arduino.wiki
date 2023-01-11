@@ -26,7 +26,6 @@
 |           -           |      -      |               3V3               |        〇        |             |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |   -   |        -         |  -   |      -       |
 |           -           |      -      |               5V                |        〇        |             |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |   -   |        -         |  -   |      -       |
 |          GND          |      -      |               GND               |        〇        |             |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |   -   |        -         |  -   |      -       |
-|           -           |      -      |               VIN               |        〇        |             |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |   -   |        -         |  -   |      -       |
 
 ## 2. Functions
 * The functions of the RL78/G15-20p Fast Prototyping Board are listed below.

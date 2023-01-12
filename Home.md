@@ -19,7 +19,8 @@ Welcome to the Arduino wiki!
 # Quick Start Guide
 * A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the RL78/G23-64p Fast Prototyping Board right away.
 * Using the Quick Start Guide for reference, you can start coding for the Arduino environment and run a sample program that flashes LEDs at fixed intervals right away after obtaining the board.
-* The Quick Start Guide refers specifically to the RL78/G23-64p Fast Prototyping Board, but it can be used as a basis for running similar sample programs on other boards. (The Quick Start Guide contains appropriate comments regarding information that is dependent on specific boards.)
+* The Quick Start Guide refers specifically to the RL78/G23-64p Fast Prototyping Board, but it can be used as a basis for running similar sample programs on other boards. 
+* For how to specify the Board Manager file for each board, see [[Specifying the Board Manager File]] on the Supported Boards page.
 
 # Tutorial Video
 * Renesas web site

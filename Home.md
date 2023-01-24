@@ -41,4 +41,4 @@ Welcome to the Arduino wiki!
     * [Under construction.]
 
 # Notes
-* [Notes](Notes) is a summary of points to note when trying the RL78 Arduino environment.
+* [Notes](Notes) is a summary of points to note for each board when trying the RL78 Arduino environment.

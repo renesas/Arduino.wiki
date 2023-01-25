@@ -86,6 +86,7 @@
   * read()
   * setClock()
   * onReceive()
+  * onRequest()
 
 ### 1-12. SD Library File class
 * SD Library File class

@@ -63,10 +63,10 @@
   * detachInterrupt()
   * inturrupts()
   * noInterrupts()
+
 ### 1-10. Hardware serial
 * Hardware serial
   * begin()
-  * end()
   * available()
   * read()
   * peek()
@@ -74,10 +74,20 @@
   * write()
   * print()
   * println()
-  * availableForWrite()
-  * availableForRead()
 
-### 1-11. SD Library File class
+### 1-11. Wire
+* Wire
+  * begin()
+  * requestFrom()
+  * beginTransmission()
+  * endTransmission()
+  * write()
+  * available()
+  * read()
+  * setClock()
+  * onReceive()
+
+### 1-12. SD Library File class
 * SD Library File class
   * close()
   * available()
@@ -94,7 +104,7 @@
   * openNextFile()
   * rewindDirectory()
 
-### 1-12. SD Library SD class
+### 1-13. SD Library SD class
 * SD Library SD class
   * begin()
   * exists()
@@ -103,7 +113,7 @@
   * remove()
   * rmdir()
 
-### 1-13. RTC Library
+### 1-14. RTC Library
 * RTC Library
   * begin()
   * end()
@@ -117,13 +127,13 @@
   * constantPeriodOn()
   * constantPeriodOff()
 
-### 1-14. Stepper Library
+### 1-15. Stepper Library
 * Stepper Library
   * Stepper()
   * setSpeed()
   * step()
 
-### 1-15. Servo Library
+### 1-16. Servo Library
 * Servo Library
   * attach()
   * write()
@@ -132,18 +142,18 @@
   * attached()
   * detach()
 
-### 1-16. Power Management Library
+### 1-17. Power Management Library
 * Power Management Library
   * setPowerManagementMode()
   * getPowerManagementMode()
 
-### 1-17. Utility library
+### 1-18. Utility library
 * PowerManagement Library
   * softwareReset()
   * getResetFlag()
   * getTemperature()
 
-### 1-18. Ethernet Library
+### 1-19. Ethernet Library
 * Ethernet Library
   * begin()
   * setRstPin()
@@ -192,7 +202,7 @@
   * print()
   * println()
 
-### 1-19. LiquidCrystal Library
+### 1-20. LiquidCrystal Library
 * LiquidCrystal Library
   * begin()
   * clear()
@@ -214,7 +224,7 @@
   * rightToLeft()
   * createChar()
 
-### 1-20. Firmata Library
+### 1-21. Firmata Library
 * Firmata Library
   * begin()
   * begin(long speed)
@@ -245,7 +255,7 @@
   * parse(unsigned char value)
   * isPasingMessage()
 
-### 1-21. SoftwareSerial Library
+### 1-22. SoftwareSerial Library
 * SoftwareSerial Library
   * SoftwareSerial(receivePin, transmitPin)
   * SoftwareSerial(receivePin, transmitPin, inverse_logic)
@@ -265,7 +275,7 @@
   * isListening()
   * overflow()
 
-### 1-22. Periodic Operation Library
+### 1-23. Periodic Operation Library
 * Periodic Operation Library
   * attachIntervalTimerHandler(void(*)(unsigned long) function)
   * detachIntervalTimerHandler()

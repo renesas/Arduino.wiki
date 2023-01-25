@@ -37,8 +37,6 @@
   * max()
   * abs()
   * constrain()
-  * pow()
-  * sqrt()
 ### 1-06. Bits and Bytes Operation
 * Bits and Bytes Operation
   * lowByte()
@@ -67,13 +65,10 @@
   * write()
   * print()
   * println()
-  * availableForWrite()
-  * availableForRead()
 
 ### 1-10. Wire
 * Wire
   * begin()
-  * end()
   * requestFrom()
   * beginTransmission()
   * endTransmission()
@@ -82,6 +77,3 @@
   * read()
   * setClock()
   * onReceive()
-  * setWireTimeout()
-  * clearTimeout()
-  * getWireTimeoutFlag()

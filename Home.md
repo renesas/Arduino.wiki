@@ -14,7 +14,7 @@ Welcome to the Arduino wiki!
 
 # List of Supported Boards
 ## * [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)
-## * [RL78/G15-20p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)
+## * [RL78/G15-20p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g15-20p-fast-prototyping-board)
 ## * [RL78/G22-48p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-48p-fast-prototyping-board)
 
 # Quick Start Guide

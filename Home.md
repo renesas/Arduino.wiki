@@ -21,7 +21,7 @@ Welcome to the Arduino wiki!
 
 | Product Name | product link | software link | purchase link | setup guide/datasheet |
 |-----|-----|-----|-----|-----|
-|Portenta C33| [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [link](https://www.arduino.cc/en/software) | [link(now preparing)]() | [link](https://docs.arduino.cc/hardware/portenta-c33) |
+|Portenta C33| [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [link](https://www.arduino.cc/en/software) | [link(now preparing)](https://store-usa.arduino.cc/pages/portenta-c33) | [link](https://docs.arduino.cc/hardware/portenta-c33) |
 
 # List of Supported Boards
 ## [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)

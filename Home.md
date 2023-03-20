@@ -18,7 +18,8 @@ Welcome to the Arduino wiki!
 * Renesas had developed Arduino compatible boards before this partnership establishment.
 * This GitHub contetnts are for these compatible boards.
 * Please refer to the table below that includes Arduino develops official boards.
-  * Portenta C33 is the first boards that mounted Renesas MCU [RA6M5](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m5-200mhz-arm-cortex-m33-trustzone-highest-integration-ethernet-and-can-fd) from Arduino official.
+  * The official Arduino first board that has Renesas MCU [RA6M5](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m5-200mhz-arm-cortex-m33-trustzone-highest-integration-ethernet-and-can-fd)is Portenta C33.
+
 
 | Product Name | MCU | product link | software link | purchase link | setup guide/datasheet |
 |-----|-----|-----|-----|-----|-----|

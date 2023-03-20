@@ -12,10 +12,21 @@ Welcome to the Arduino wiki!
 * The「[RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board)」, mounted with the RL78/G23, is a moderately priced product with good global availability.
 * Moving forward, the Arduino library will continue to be expanded to include a variety of Renesas MCU boards.
 
+## Arduino公式と互換ボード
+* Arduino and Renesas has established partnership since June, 2022.
+  * https://www.renesas.com/about/press-room/renesas-announces-investment-popular-open-source-company-arduino-access-huge-developer-community
+* Renesas had developed Arduino compatible boards before this partnership establishment.
+* This GitHub contetnts are for these compatible boards.
+* Please refer to the table below that includes Arduino develops official boards.
+
+| Product Name | product link | software link | purchase link |
+|-----|-----|-----|-----|
+|Portenta C33| [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [link(now preparing)]() | [link(now preparing)]() |
+
 # List of Supported Boards
-## * [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)
-## * [RL78/G15-20p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g15-20p-fast-prototyping-board)
-## * [RL78/G22-48p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-48p-fast-prototyping-board)
+## [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)
+## [RL78/G15-20p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g15-20p-fast-prototyping-board)
+## [RL78/G22-48p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-48p-fast-prototyping-board)
 
 # Quick Start Guide
 * A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the RL78/G23-64p Fast Prototyping Board right away.

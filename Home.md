@@ -19,9 +19,9 @@ Welcome to the Arduino wiki!
 * This GitHub contetnts are for these compatible boards.
 * Please refer to the table below that includes Arduino develops official boards.
 
-| Product Name | product link | software link | purchase link |
-|-----|-----|-----|-----|
-|Portenta C33| [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [link(now preparing)]() | [link(now preparing)]() |
+| Product Name | product link | software link | purchase link | setup guide/datasheet |
+|-----|-----|-----|-----|-----|
+|Portenta C33| [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [link](https://www.arduino.cc/en/software) | [link(now preparing)]() | [link](https://docs.arduino.cc/hardware/portenta-c33) |
 
 # List of Supported Boards
 ## [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)

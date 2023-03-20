@@ -12,7 +12,7 @@ Welcome to the Arduino wiki!
 * The「[RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board)」, mounted with the RL78/G23, is a moderately priced product with good global availability.
 * Moving forward, the Arduino library will continue to be expanded to include a variety of Renesas MCU boards.
 
-## Arduino公式と互換ボード
+## Arduino official and compatible boards
 * Arduino and Renesas has established partnership since June, 2022.
   * https://www.renesas.com/about/press-room/renesas-announces-investment-popular-open-source-company-arduino-access-huge-developer-community
 * Renesas had developed Arduino compatible boards before this partnership establishment.

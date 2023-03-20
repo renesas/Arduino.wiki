@@ -18,10 +18,11 @@ Welcome to the Arduino wiki!
 * Renesas had developed Arduino compatible boards before this partnership establishment.
 * This GitHub contetnts are for these compatible boards.
 * Please refer to the table below that includes Arduino develops official boards.
+  * Portenta C33 is the first boards that mounted Renesas MCU [RA6M5](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m5-200mhz-arm-cortex-m33-trustzone-highest-integration-ethernet-and-can-fd) from Arduino official.
 
-| Product Name | product link | software link | purchase link | setup guide/datasheet |
-|-----|-----|-----|-----|-----|
-|Portenta C33| [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [link](https://www.arduino.cc/en/software) | [link(now preparing)](https://store-usa.arduino.cc/pages/portenta-c33) | [link](https://docs.arduino.cc/hardware/portenta-c33) |
+| Product Name | MCU | product link | software link | purchase link | setup guide/datasheet |
+|-----|-----|-----|-----|-----|-----|
+|Portenta C33| [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [RA6M5](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m5-200mhz-arm-cortex-m33-trustzone-highest-integration-ethernet-and-can-fd) | [link](https://www.arduino.cc/en/software) | [link(now preparing)](https://store-usa.arduino.cc/pages/portenta-c33) | [link](https://docs.arduino.cc/hardware/portenta-c33) |
 
 # List of Supported Boards
 ## [RL78/G23-64p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards)

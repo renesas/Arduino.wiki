@@ -72,3 +72,16 @@
   * sin()
   * cos()
   * tan()
+
+### 1-11. Wire
+* Wire
+  * begin()
+  * requestFrom()
+  * beginTransmission()
+  * endTransmission()
+  * write()
+  * availableForWrite()
+  * available()
+  * read()
+  * peek()
+  * setClock()

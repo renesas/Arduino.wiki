@@ -37,7 +37,6 @@ void loop() {
 * Connect the PC to the RL78/G23-64p Fast Prototyping Board using a USB cable.
 
 * Use Device Manager to confirm which COM port number has been recognized.
-  * If you don't see the COM port, open-circuit J13 and reconnect USB. 
   * <a href="https://github.com/renesas/Arduino/wiki/data/e_005_windows_device_manager.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/e_005_windows_device_manager.png" width="480px" target="_blank"></a>
 * Configure the COM port number setting in Arduino IDE.
   * ![en_使用ポート](https://github.com/renesas/Arduino/assets/62982027/50e85877-784b-4efb-9db1-7eb05ba626d2)

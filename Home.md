@@ -28,8 +28,8 @@ Welcome to the Arduino wiki!
 # List of Supported Boards
 | Board | IDE 2.0.4 or later | IDE 1.8.19 |
 |-------|-----------|------------|
-|[RL78/G23-64p Fast Prototyping Board](List of Supported Boards)| Library v2.0.0 or later | Library v2.0.0 or later |
-|[RL78/G22 Fast Prototyping Board](List of Supported Boards)| Library v2.0.0 or later | Library v2.0.0 or later |
+|[RL78/G23-64p Fast Prototyping Board](List-of-Supported-Boards)| Library v2.0.0 or later | Library v2.0.0 or later |
+|[RL78/G22 Fast Prototyping Board](List-of-Supported-Boards)| Library v2.0.0 or later | Library v2.0.0 or later |
 |[RL78/G15 Fast Prototyping Board](List-of-Supported-Boards)| Not compatible | Library v1.0.0 or later |
 
 # Quick Start Guide

@@ -40,7 +40,6 @@ void loop() {
 * PCとRL78/G15 Fast Prototyping Board をUSB接続する
 
 * COMポート番号が何番で認識されたかデバイスマネージャで確認する
-  * COMポートが表示されない場合、J13をオープンにして再度USB接続を行う
   * <a href="https://github.com/renesas/Arduino/wiki/data/005_windows_device_manager.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/005_windows_device_manager.png" width="480px" target="_blank"></a>
 * Arduino IDEにCOMポート番号を設定する
   * <a href="https://github.com/renesas/Arduino/wiki/data/006_arduino_ide_serial_port.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/006_arduino_ide_serial_port.png" width="480px" target="_blank"></a>

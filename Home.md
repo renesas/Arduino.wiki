@@ -33,7 +33,7 @@ Welcome to the Arduino wiki!
 |[RL78/G15 Fast Prototyping Board](List-of-Supported-Boards)| Not compatible | Library v1.0.0 or later |
 
 # Quick Start Guide
-* A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the RL78/G23-64p Fast Prototyping Board right away.
+* A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the Fast Prototyping Boards right away.
 * Using the Quick Start Guide for reference, you can start coding for the Arduino environment and run a sample program that flashes LEDs at fixed intervals right away after obtaining the board.
 
 # Sample sketche

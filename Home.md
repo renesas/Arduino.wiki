@@ -6,7 +6,7 @@ Welcome to the Arduino wiki!
 
 # Welcome!
 * [Arduino](https://www.arduino.cc/) system comprises “Arduino board” hardware and “Arduino IDE” software.
-  * Reference: https://en.wikipedia.org/wiki/Arduino
+  * Reference: https://www.arduino.cc/en/Guide/Introduction
 * Information on Arduino systems that run on a variety of Renesas MCU boards is collected here.
 * For example, the 「[RL78/G23](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rl78g23-new-generation-rl78-general-purpose-microcontrollers-further-refined-low-power-performance-and)」Series is the smallest and most energy efficient Renesas product on which Arduino will run.
 * The「[RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board)」, mounted with the RL78/G23, is a moderately priced product with good global availability.

@@ -1,10 +1,10 @@
-# RL78/G22-48p Fast Prototyping Board
+# RL78/G22 Fast Prototyping Board
 ## Description
-* * RL78/G22-48p Fast Prototyping BoardはArduino-Uno互換のインターフェースピンを持つボードである。
+* * RL78/G22 Fast Prototyping BoardはArduino-Uno互換のインターフェースピンを持つボードである。
    <a href="https://user-images.githubusercontent.com/62982027/218657680-8f3009aa-5575-4cf2-a2fa-cdde8da767a7.png" target="_blank"><img src="https://user-images.githubusercontent.com/62982027/218657680-8f3009aa-5575-4cf2-a2fa-cdde8da767a7.png" width="480px" target="_blank"></a>
 
 ## 1. pinlist
-* RL78/G22-48p Fast Prototyping Boardのピンリストを以下に示す。
+* RL78/G22 Fast Prototyping Boardのピンリストを以下に示す。
 
 | RL78/G22  port Number |  Pin Name   | Arduino  Pin Number(Digital IO) | Arduino  Uno I/F | MCU  header | Grove  I/F | Analog  IO | PWM  | Serial      |   Wire   | SPI      | Interrupt | Tone | Pulse | ShiftIn/ShiftOut | LED  | User  Switch |
 | :-------------------: | :---------  | :-----------------------------: | :--------------: | :---------: | :--------: | :--------: | :--: | :--------:  | :------: | :-----:  | :-------: | :--: | :---: | :--------------: | :--: | :----------: |
@@ -62,7 +62,7 @@
 (※1) 外部リファレンス電圧供給端子
 
 ## 2. Functions
-* RL78/G22-48p Fast Prototyping Boardの機能一覧を以下に示す。
+* RL78/G22 Fast Prototyping Boardの機能一覧を以下に示す。
 
 | No.  |      Name       |              Function              |
 | :--: | :-------------: | :--------------------------------: |
@@ -86,7 +86,7 @@
 * [Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)
 
 ### 2-1. Digital IO
-* RL78/G22-48p Fast Prototyping Boardは14本のデジタル入出力を持つ。
+* RL78/G22 Fast Prototyping Boardは14本のデジタル入出力を持つ。
 * デジタルIOを使用する場合、初めにpinMode()でピンディレクションの設定を行う必要がある。
 
 #### <Example>
@@ -111,7 +111,7 @@
    | 0-13          |      |
 
 ### 2-2. Analog IO(Analog Input)
-* RL78/G22-48p Fast Prototyping Boardは6本のアナログ入力ピンを持つ。
+* RL78/G22 Fast Prototyping Boardは6本のアナログ入力ピンを持つ。
 * 入力されたアナログ信号をAD変換し結果としてデジタル値を返す。
 * アナログ入力を使用する場合analogRead()でアナログピン名を指定しデータを読み取る。
 
@@ -134,7 +134,7 @@ val =analogRead(A0);
 | A5               | -    |
 
 ### 2-3. PWM
-* RL78/G22-48p Fast Prototyping Boardは3本のPWM出力ピンを持つ。
+* RL78/G22 Fast Prototyping Boardは3本のPWM出力ピンを持つ。
 * PWM出力を使用する場合analogWrite()でピン名、デューティを指定しPWM出力を行う。
 * PWM出力パルスの周波数を変更する場合はanaglogPinFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
 * PWM出力に対応するピンを以下に示す。
@@ -144,7 +144,7 @@ val =analogRead(A0);
 | 3, 5, 10       | -    |
 
 ### 2-4. Serial(UART)
-* RL78/G22-48p Fast Prototyping BoardはSerial（UART）を1チャネル持つ。
+* RL78/G22 Fast Prototyping BoardはSerial（UART）を1チャネル持つ。
 * 各チャネルのピン割り当てを以下に示す。
 
 | Channel | Transmit pin | Receive pin | memo                                                                        |
@@ -153,7 +153,7 @@ val =analogRead(A0);
 
 
 ### 2-5. Wire(I2C)
-* The RL78/G22-48p Fast Prototyping BoardはWire（I2C)を0チャネル持つ。
+* The RL78/G22 Fast Prototyping BoardはWire（I2C)を0チャネル持つ。
 * 各チャネルのピン割り当てを以下に示す。
 
 | Channel | Data pin | Clock pin | memo                          |
@@ -172,7 +172,7 @@ val =analogRead(A0);
 | 6             | 1              | -    |
 
 ### 2-7. Tone
-* RL78/G22-48p Fast Prototyping Boardはtone出力ピンを3本持つ。
+* RL78/G22 Fast Prototyping Boardはtone出力ピンを3本持つ。
 * Tone出力に対応するピンを以下に示す。
 
 | Tone output pin | memo |
@@ -184,7 +184,7 @@ val =analogRead(A0);
 
 
 ### 2-8. Pulse
-* RL78/G22-48p Fast Prototyping BoardはPulse入出力ピンを3本持つ。
+* RL78/G22 Fast Prototyping BoardはPulse入出力ピンを3本持つ。
 * Pulse入出力に対応するピンを以下に示す。
 
 | Pulse input/output pin | memo |
@@ -196,7 +196,7 @@ val =analogRead(A0);
 
 
 ### 2-9. ShiftIn/ShiftOut
-* RL78/G22-48p Fast Prototyping BoardはShift入出力ピンを40本(20ペア）持つ。
+* RL78/G22 Fast Prototyping BoardはShift入出力ピンを40本(20ペア）持つ。
 * Shift入出力に対応するピンを以下に示す。
 
 | Clock pin        | Data pin         | memo |
@@ -204,7 +204,7 @@ val =analogRead(A0);
 | 0-34, 37-42      | 0-34, 37-42      |      |
 
 ### 2-10. LED
-* RL78/G22-48p Fast Prototyping Boardは2つのLEDが実装されている。
+* RL78/G22 Fast Prototyping Boardは2つのLEDが実装されている。
 * LEDに接続するピンを以下に示す。
 
 | Name | pin  | memo |
@@ -213,7 +213,7 @@ val =analogRead(A0);
 | LED2 | 15   | -    |
 
 ### 2-11. User Switch
-* RL78/G22-48p Fast Prototyping Boardは１つのユーザスイッチが実装されている。
+* RL78/G22 Fast Prototyping Boardは１つのユーザスイッチが実装されている。
 * ユーザスイッチに接続するピンを以下に示す。
 
 | Name | pin  | memo |

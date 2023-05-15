@@ -5,7 +5,7 @@
 * [Schematic](https://www.renesas.com/document/sch/rl78g23-64p-fast-prototyping-board-schematics?language=en&r=1496646)
 * [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK7RLG230CLG000BJ)
 * [Arduino pin list](RL78G23-64pin-Fast-Prototyping-Board)
-* [[API List(RL78G23-64pin)]]
+* [API List](API-List-RL78G23-64pin)
 ## RL78/G22 Fast Prototyping Board
 * [Product](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg220c00000bj-rl78g22-fast-prototyping-board)
 * [Manual](https://www.renesas.com/document/mat/rl78g22-fast-prototyping-board-users-manual)

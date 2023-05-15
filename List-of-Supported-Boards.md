@@ -19,5 +19,5 @@
 * [Schematic](https://www.renesas.com/document/mat/rl78g15-first-prototyping-board-schematic)
 * [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK5RLG150C00000BJ)
 * [Arduino pin list](RL78G15-Fast-Prototyping-Board-pin-list)
-* [[API List(RL78G15-20pin)]]
+* [API List](API-List-RL78G15)
 * [[Specifying the Board Manager File]]

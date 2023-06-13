@@ -30,7 +30,7 @@ Welcome to the Arduino wiki!
 |-------|-----------|------------|
 |[RL78/G23-64p Fast Prototyping Board](List-of-Supported-Boards)| Library v2.0.0 or later | Library v2.0.0 or later |
 |[RL78/G22 Fast Prototyping Board](List-of-Supported-Boards)| Library v2.0.0 or later | Library v2.0.0 or later |
-|[RL78/G15 Fast Prototyping Board](List-of-Supported-Boards)| Not compatible | Library v1.0.0 or later |
+|[RL78/G15 Fast Prototyping Board](List-of-Supported-Boards)| - | Library v1.0.0 or later |
 
 # Quick Start Guide
 * A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the Fast Prototyping Boards right away.

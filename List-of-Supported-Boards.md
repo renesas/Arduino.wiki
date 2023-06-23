@@ -13,13 +13,6 @@
 * [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK7RLG220C00000BJ)
 * [Arduino pin list](RL78G22-Fast-Prototyping-Board-pin-list)
 * [API List](API-List-RL78G22)
-## RL78/G16 Fast Prototyping Board
-* [Product](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk5rlg160c00000bj-rl78g16-fast-prototyping-board)
-* [Manual](https://www.renesas.com/document/mat/rl78g16-fast-prototyping-board-users-manual)
-* [Schematic](https://www.renesas.com/document/mat/rl78g16-fast-prototyping-board-schematic)
-* [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK5RLG160C00000BJ)
-* [Arduino pin list](RL78G16-Fast-Prototyping-Board-pin-list)
-* [API List](API-List-RL78G16)
 ## RL78/G15 Fast Prototyping Board
 * [Product](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk5rlg150c00000bj-rl78g15-fast-prototyping-board)
 * [Manual](https://www.renesas.com/document/mat/rl78g15-fast-prototyping-board-users-manual)

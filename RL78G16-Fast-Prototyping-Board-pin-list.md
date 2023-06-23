@@ -1,7 +1,7 @@
 # RL78/G16 Fast Prototyping Board
 ## Description
 * The RL78/G16 Fast Prototyping Board is provided with interface pins for Arduino Uno conversion.
-   <a href="https://github.com/renesas/Arduino/wiki/data/rl78g16_fpb_pinassignments.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/rl78g16_fpb_pinassignments.png" width="480px" target="_blank"></a>
+    <a href="https://github.com/renesas/Arduino/assets/62982027/3aab4e0e-948c-4ca5-b39d-23d70121ad7f" target="_blank"><img src="https://github.com/renesas/Arduino/assets/62982027/3aab4e0e-948c-4ca5-b39d-23d70121ad7f" width="480px" target="_blank"></a>
 
 ## 1. pinlist
 * A pin list of the RL78/G16 Fast Prototyping Board is shown below.

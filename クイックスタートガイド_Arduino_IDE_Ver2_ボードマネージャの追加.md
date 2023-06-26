@@ -12,7 +12,7 @@
 
 # Fast Prototyping Board用のボードマネージャファイルを指定
 * 「ファイル」→「環境設定」を開き、「追加のボードマネージャのURL:」に以下を指定する
-  * RL78/G16の場合：https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78g16_fpb_bundled.json
+  * RL78/G16の場合：https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json
    ![ver_ボードマネージャ](https://github.com/renesas/Arduino/assets/62982027/ad9103ca-05d9-45df-8205-72ba32007f50)
  
 * ボードマネージャのフォームに「RL78」と入力し検索、「インストール」ボタンを押す

@@ -51,7 +51,7 @@ Note: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Boa
 * The Arduino library includes code for controlling the IIC bus, A/D converter functionality, etc., and using the Arduino IDE you can easily add code referencing the APIs in the[API List](API List)in order to make use of the MCU’s peripheral functions.
 * For example, it is a simple matter to implement extensions such as adding a sensor module to the IIC bus of the RL78/G23-64p Fast Prototyping Board in order to read sensor data. 
 * In the Arduino source code Arduino pin numbers are used to specify which pins on the board are used.
-  * The available Arduino pin numbers differ depending on the board, so refer to “Arduino pin list” under the [Supported Boards](./#%E5%AF%BE%E5%BF%9C%E3%83%9C%E3%83%BC%E3%83%89) item when creating Arduino sketches.
+  * The available Arduino pin numbers differ depending on the board, so refer to “Arduino pin list” under the [Supported Boards](List-of-Supported-Boards) item when creating Arduino sketches.
 * The API List will be expanded further moving forward.
 
 # Detailed Internal Debugging of the Arduino Library

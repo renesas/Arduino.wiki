@@ -75,7 +75,8 @@
   * print()
   * println()
 
-### 1-11. Wire
+## 2. Standard Library
+### 2-1. Wire
 * Wire
   * begin()
   * requestFrom()
@@ -88,7 +89,7 @@
   * onReceive()
   * onRequest()
 
-### 1-12. SD Library File class
+### 2-2. SD Library File class
 * SD Library File class
   * close()
   * available()
@@ -105,7 +106,7 @@
   * openNextFile()
   * rewindDirectory()
 
-### 1-13. SD Library SD class
+### 2-3. SD Library SD class
 * SD Library SD class
   * begin()
   * exists()
@@ -114,7 +115,7 @@
   * remove()
   * rmdir()
 
-### 1-14. RTC Library
+### 2-4. RTC Library
 * RTC Library
   * begin()
   * end()
@@ -128,13 +129,13 @@
   * constantPeriodOn()
   * constantPeriodOff()
 
-### 1-15. Stepper Library
+### 2-5. Stepper Library
 * Stepper Library
   * Stepper()
   * setSpeed()
   * step()
 
-### 1-16. Servo Library
+### 2-6. Servo Library
 * Servo Library
   * attach()
   * write()
@@ -143,18 +144,18 @@
   * attached()
   * detach()
 
-### 1-17. Power Management Library
+### 2-7. Power Management Library
 * Power Management Library
   * setPowerManagementMode()
   * getPowerManagementMode()
 
-### 1-18. Utility library
+### 2-8. Utility library
 * PowerManagement Library
   * softwareReset()
   * getResetFlag()
   * getTemperature()
 
-### 1-19. Ethernet Library
+### 2-9. Ethernet Library
 * Ethernet Library
   * begin()
   * setRstPin()
@@ -203,7 +204,7 @@
   * print()
   * println()
 
-### 1-20. LiquidCrystal Library
+### 2-10. LiquidCrystal Library
 * LiquidCrystal Library
   * begin()
   * clear()
@@ -225,7 +226,7 @@
   * rightToLeft()
   * createChar()
 
-### 1-21. Firmata Library
+### 2-11. Firmata Library
 * Firmata Library
   * begin()
   * begin(long speed)
@@ -256,7 +257,7 @@
   * parse(unsigned char value)
   * isPasingMessage()
 
-### 1-22. SoftwareSerial Library
+### 2-12. SoftwareSerial Library
 * SoftwareSerial Library
   * SoftwareSerial(receivePin, transmitPin)
   * SoftwareSerial(receivePin, transmitPin, inverse_logic)
@@ -276,7 +277,7 @@
   * isListening()
   * overflow()
 
-### 1-23. Periodic Operation Library
+### 2-13. Periodic Operation Library
 * Periodic Operation Library
   * attachIntervalTimerHandler(void(*)(unsigned long) function)
   * detachIntervalTimerHandler()

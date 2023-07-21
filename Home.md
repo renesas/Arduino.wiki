@@ -1,29 +1,14 @@
 Welcome to the Arduino wiki!
 * Following contents include English only.
     * 日本語ページはこちら: [[ホーム]]
-
-----
-
-# Welcome!
+* Information on Arduino systems that run on a variety of RL78 family boards is collected here.
 * [Arduino](https://www.arduino.cc/) system comprises “Arduino board” hardware and “Arduino IDE” software.
   * Reference: https://www.arduino.cc/en/Guide/Introduction
-* Information on Arduino systems that run on a variety of Renesas MCU boards is collected here.
-* For example, the 「[RL78/G23](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rl78g23-new-generation-rl78-general-purpose-microcontrollers-further-refined-low-power-performance-and)」Series is the smallest and most energy efficient Renesas product on which Arduino will run.
-* The「[RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board)」, mounted with the RL78/G23, is a moderately priced product with good global availability.
-* The Arduino library will continue to be expanded to include a variety of Renesas MCU boards.
-
-## Arduino official and compatible boards
-* Arduino and Renesas has established partnership since June, 2022.
-  * https://www.renesas.com/about/press-room/renesas-announces-investment-popular-open-source-company-arduino-access-huge-developer-community
-* Renesas had developed Arduino compatible boards before this partnership establishment.
-* This GitHub contetnts are for these compatible boards.
-* Please refer to the table below that includes Arduino develops official boards.
-  * The official Arduino first board that has Renesas MCU [RA6M5](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m5-200mhz-arm-cortex-m33-trustzone-highest-integration-ethernet-and-can-fd) is Portenta C33.
-
-
-| Product Name | MCU | product link | software link | purchase link | setup guide/datasheet |
-|-----|-----|-----|-----|-----|-----|
-| Portenta C33 | [RA6M5](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m5-200mhz-arm-cortex-m33-trustzone-highest-integration-ethernet-and-can-fd) | [link](https://www.arduino.cc/pro/hardware-product-portenta-c33/) | [link](https://www.arduino.cc/en/software) | [link(now preparing)](https://store-usa.arduino.cc/pages/portenta-c33) | [link](https://docs.arduino.cc/hardware/portenta-c33) |
+----
+# Topics
+* Jul 21, 2023 RL78/G23 Arduino library v.2.1.0 has been released.
+* Jun 23, 2023 RL78/G16 Arduino library v.1.0.0 has been released.
+* Jun 23, 2023 Updated tutorial video.
 
 # List of Supported Boards
 * The table below shows the Fast Prototyping Boards that are compatible with the Arduino IDE.
@@ -47,7 +32,7 @@ Note: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Boa
 * For sample sketches, we publish sketches with specific sensors.
 
 # Tutorial Video
-* [Renesas web site](https://www.renesas.com/us/en/video/rl78-arduino-quick-start-guide)
+* [Renesas web site](https://www.renesas.com/us/en/video/rl78-arduino-quick-start-guide-rl78-arduino-arduino-ide-2-quick-start-guide)
 * [YouTube](https://jpn01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DSbG8hqs5DEg&data=05%7C01%7Cmikiya.kobayashi.df%40renesas.com%7Cbc516e577c1d485f1afd08db04023670%7C53d82571da1947e49cb4625a166a4a2a%7C0%7C0%7C638108179769569758%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=5qRTcpthu3f0E7lbyAIl3jw6%2BOK%2FWNTGDZO9Sfq3Ze4%3D&reserved=0)
 
 # API List

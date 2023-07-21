@@ -11,18 +11,18 @@
 |          P03          |     IO0     |                0                |        〇        |             |     -      |     A0     |  -   |    RXD1    |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
 |          P02          |     IO1     |                1                |        〇        |             |     -      |     A7     |  -   |    TXD1    |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
 |          P43          |     IO2     |                2                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
-|          P42          |     IO3     |                3                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     0     |  〇  |  〇   |        〇        |  -   |      -       |
-|          P77          |     IO4     |                4                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
+|          P42          |     IO3     |                3                |        〇        |             |     -      |     -      |  〇  |     -      |    -     |    -    |     -     |  〇  |  〇   |        〇        |  -   |      -       |
+|          P77          |     IO4     |                4                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     0     |  -   |   -   |        〇        |  -   |      -       |
 |          P41          |     IO5     |                5                |        〇        |             |     -      |     -      |  〇  |     -      |    -     |    -    |     -     |  〇  |  〇   |        〇        |  -   |      -       |
 |          P31          |     IO6     |                6                |        〇        |             |     -      |     -      |  〇  |     -      |    -     |    -    |     1     |  〇  |  〇   |        〇        |  -   |      -       |
 |          P76          |     IO7     |                7                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     2     |  -   |   -   |        〇        |  -   |      -       |
 |          P73          |     IO8     |                8                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
-|          P06          |     IO9     |                9                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  〇  |  〇   |        〇        |  -   |      -       |
+|          P06          |     IO9     |                9                |        〇        |             |     -      |     -      |  〇  |     -      |    -     |    -    |     -     |  〇  |  〇   |        〇        |  -   |      -       |
 |          P05          |    IO10     |               10                |        〇        |             |     -      |     -      |  〇  |     -      |    -     |   SS    |     -     |  〇  |  〇   |        〇        |  -   |      -       |
-|          P51          |    IO11     |               11                |        〇        |             |     -      |     -      |  -   |     -      |    -     |  MOSI   |     3     |  -   |   -   |        〇        |  -   |      -       |
+|          P51          |    IO11     |               11                |        〇        |             |     -      |     -      |  〇  |     -      |    -     |  MOSI   |     3     |  〇  |   -   |        〇        |  -   |      -       |
 |          P50          |    IO12     |               12                |        〇        |             |     -      |     -      |  -   |     -      |    -     |  MISO   |     4     |  -   |   -   |        〇        |  -   |      -       |
 |          P30          |    IO13     |               13                |        〇        |             |     -      |     -      |  -   |     -      |    -     |   SCK   |     5     |  -   |   -   |        〇        |  -   |      -       |
-|          P20          |      -      |               14                |        -         |             |     -      |   〇(※3)   |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        -         |  -   |      -       |
+|          P40          |      -      |               14                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
 |          P52          |      -      |               15                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        | LED2 |      -       |
 |          P53          |      -      |               16                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        | LED1 |      -       |
 |          P54          |      -      |               17                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
@@ -34,7 +34,7 @@
 |          P75          |      -      |               23                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
 |         P121          |      -      |               24                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
 |         P122          |      -      |               25                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
-|         P137          |      -      |               26                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |     SW1      |
+|         P137          |      -      |               26                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     6     |  -   |   -   |        〇        |  -   |     SW1      |
 |         P123          |      -      |               27                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
 |         P124          |      -      |               28                |        -         |     〇      |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
 |         P120          |      -      |               29                |        -         |     〇      |     -      |     A8     |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        〇        |  -   |      -       |
@@ -71,6 +71,7 @@
 |           -           |      -      |               5V                |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        -         |  -   |      -       |
 |          GND          |      -      |               GND               |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        -         |  -   |      -       |
 |           -           |      -      |               VIN               |        〇        |             |     -      |     -      |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        -         |  -   |      -       |
+|          P20          |      -      |               REF               |        〇        |             |     -      |  〇(※3)   |  -   |     -      |    -     |    -    |     -     |  -   |   -   |        -         |  -   |      -       |
 
 * (※1) Connection to USB-serial converter
 * (※2) Connection to Grove connector
@@ -84,13 +85,13 @@
 | :--: | :-------------: | :--------------------------------: |
 |  1   |   Digital IO    |    57 Digital Input/output pins    |
 |  2   |    Analog IO    |        8 Analog Input pins         |
-|  3   |       PWM       |         4 PWM Output pins          |
+|  3   |       PWM       |         6 PWM Output pins          |
 |  4   |  Serial(UART)   |  3 Serial(UART) channels(※1)(※3)   |
 |  5   |    Wire(I2C)    |      2 Wire(I2C) channels(※2)      |
 |  6   |       SPI       |         1 SPI channels(※3)         |
-|  7   |    Interrupt    |          6 Interrupt pins          |
-|  8   |      Tone       |         7 Tone Output pins         |
-|  9   |      Pulse      |     7 Pulse Input/Output pins      |
+|  7   |    Interrupt    |          7 Interrupt pins          |
+|  8   |      Tone       |         6 Tone Output pins         |
+|  9   |      Pulse      |     5 Pulse Input/Output pins      |
 |  10  | ShiftIn/ShitOut |  52(26pair) shiftIn/ShiftOut pins  |
 |  11  |       LED       | 2 on Board LED (pin 15 and pin 16) |
 |  12  |   User Switch   |  1 on Board User Switch (pin 26)   |
@@ -150,17 +151,19 @@ val =analogRead(A0);
 | A5               | -    |
 
 ### 2-3. PWM
-* The RL78/G23-64p Fast Prototyping Board has four PWM output pins.
+* The RL78/G23-64p Fast Prototyping Board has six PWM output pins.
 * To use PWM output, use analogWrite() to specify the pin name and duty, and generate PWM output.
-* To change the PWM output pulse frequency, use analogWritePinFrequency() to set the frequency, then use analogWrite() to generate PWM output.
+* To change the PWM output pulse frequency, use analogWriteFrequency() to set the frequency, then use analogWrite() to generate PWM output.
 * The pins corresponding to PWM output are as follows.
 
 | PWM output pin | memo |
 | -------------- | ---- |
-| 4              | -    |
+| 3              | -    |
 | 5              | -    |
+| 6              | -    |
+| 9              | -    |
 | 10             | -    |
-| 32             | -    |
+| 11             | -    |
 
 ### 2-4. Serial(UART)
 * The RL78/G23-64p Fast Prototyping Board has three serial (UART) channels.
@@ -194,20 +197,21 @@ val =analogRead(A0);
 | SPI   | 10              | 11           | 12          | 13        | Serial1 cannot be used simultaneously with the SPI channel. |
 
 ### 2-7. Interrupt
-* Three channels have six external interrupt pins.
+* Three channels have seven external interrupt pins.
 * The correspondences between external interrupt numbers and pins are as follows.
 
 | Interrupt No. | Interrupt pin | memo |
 | ------------- | ------------- | ---- |
-| 0             | 3             | -    |
+| 0             | 4             | -    |
 | 1             | 6             | -    |
 | 2             | 7             | -    |
 | 3             | 11            | -    |
 | 4             | 12            | -    |
 | 5             | 13            | -    |
+| 6             | 26            | -    |
 
 ### 2-8. Tone
-* The RL78/G23-64p Fast Prototyping Board has seven tone output pins.
+* The RL78/G23-64p Fast Prototyping Board has six tone output pins.
 * The correspondences between tone outputs and pins are as follows.
 
 | Tone output pin | memo |
@@ -217,11 +221,11 @@ val =analogRead(A0);
 | 6               | -    |
 | 9               | -    |
 | 10              | -    |
-| 31              | -    |
-| 32              | -    |
+| 11              | -    |
+
 
 ### 2-9. Pulse
-* The RL78/G23-64p Fast Prototyping Board has seven pulse input/output pins.
+* The RL78/G23-64p Fast Prototyping Board has five pulse input/output pins.
 * The correspondences between pulse inputs/outputs and pins are as follows.
 
 | Pulse input/output pin | memo |
@@ -231,8 +235,6 @@ val =analogRead(A0);
 | 6                      | -    |
 | 9                      | -    |
 | 10                     | -    |
-| 31                     | -    |
-| 32                     | -    |
 
 ### 2-10. ShiftIn/ShiftOut
 * The RL78/G23-64p Fast Prototyping Board has 52 shift input/output pins (26 pairs).

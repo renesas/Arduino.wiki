@@ -33,7 +33,7 @@ Note: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Boa
 
 # Tutorial Video
 * [Renesas web site](https://www.renesas.com/us/en/video/rl78-arduino-quick-start-guide-rl78-arduino-arduino-ide-2-quick-start-guide)
-* [YouTube](https://jpn01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DSbG8hqs5DEg&data=05%7C01%7Cmikiya.kobayashi.df%40renesas.com%7Cbc516e577c1d485f1afd08db04023670%7C53d82571da1947e49cb4625a166a4a2a%7C0%7C0%7C638108179769569758%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=5qRTcpthu3f0E7lbyAIl3jw6%2BOK%2FWNTGDZO9Sfq3Ze4%3D&reserved=0)
+* [YouTube](https://www.youtube.com/watch?v=PY5Yet85XeM)
 
 # API List
 * The Arduino library includes code for controlling the IIC bus, A/D converter functionality, etc., and using the Arduino IDE you can easily add code referencing the APIs in the[API List](API List)in order to make use of the MCU’s peripheral functions.

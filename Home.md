@@ -6,7 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
-* Aug 04, 2023 Updated Sample sketche.
+* Aug 04, 2023 Updated [Sample sketche](https://github.com/renesas/Arduino/wiki/Sample-sketches).
 * Jul 21, 2023 [RL78/G23 Arduino library v.2.1.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.1.0) has been released.
 * Jun 23, 2023 [RL78/G16 Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/tag/rl78-1.0.0) has been released.
 * Jun 23, 2023 Updated tutorial video.

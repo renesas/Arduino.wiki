@@ -1,4 +1,11 @@
 # Supported Boards
+## RL78/G24 Fast Prototyping Board
+* [Product](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg240c00000bj-rl78g24-fast-prototyping-board)
+* [Manual](https://www.renesas.com/document/mat/rl78g24-fast-prototyping-board-users-manual)
+* [Schematic](https://www.renesas.com/document/mat/rl78g24-fast-prototyping-board-schematic)
+* [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK7RLG240C00000BJ)
+* [Arduino pin list](RL78G24-Fast-Prototyping-Board-pin-list)
+* [API List](API-List-RL78G24)
 ## RL78/G23-64p Fast Prototyping Board
 * [Product](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board)
 * [Manual](https://www.renesas.com/document/man/rl78g23-64p-fast-prototyping-board-users-manual?language=en&r=1496646)

@@ -9,7 +9,8 @@
 
 # Specifying the Board Manager File for the Fast Prototyping Board
 * Select File → Preferences and specify the following for Additional Boards Manager URLs:
-  * https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json
+  * For RL78/G24 : https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g24_fpb_index.json
+  * For RL78/G16 : https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json
 ![en_ver_ボードマネージャ](https://github.com/renesas/Arduino/assets/62982027/2c1018de-0c9b-40bf-aff6-2b9386551234)
 
 # Using Boards Manager to Install Tools

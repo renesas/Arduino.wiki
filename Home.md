@@ -6,6 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* Sep 7, 2023 [RL78/G24 Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/tag/rl78-1.0.0) has been released.
 * Aug 04, 2023 Updated [Sample sketche](https://github.com/renesas/Arduino/wiki/Sample-sketches).
 * Jul 21, 2023 [RL78/G23 Arduino library v.2.1.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.1.0) has been released.
 * Jun 23, 2023 [RL78/G16 Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/tag/rl78-1.0.0) has been released.
@@ -18,6 +19,7 @@ Welcome to the Arduino wiki!
 
 | Board | IDE 2.0.4 or later | IDE 1.8.19 |Additional boards manager URL |
 |-------|-----------|------------|------------|
+|[RL78/G24 Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g24-fast-prototyping-board)| Library v1.0.0 or later | Library v1.0.0 or later |[RL78/G24 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g24_fpb_bundled.json)
 |[RL78/G23-64p Fast Prototyping Board](List-of-Supported-Boards)| Library v2.0.0 or later | Library v2.0.0 or later |[RL78/G23-64p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p64_index.json)|
 |[RL78/G22 Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-fast-prototyping-board)| Library v2.0.0 or later | Library v2.0.0 or later |-|
 [RL78/G16 Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g16-fast-prototyping-board)| Library v1.0.0 or later | Library v1.0.0 or later |[RL78/G16 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json)|

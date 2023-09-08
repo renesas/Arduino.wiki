@@ -1,7 +1,7 @@
 # RL78/G24 Fast Prototyping Board
 ## Description
 * The RL78/G24 Fast Prototyping Board is provided with interface pins for Arduino Uno conversion.
-   <a href="https://github.com/renesas/Arduino/wiki/data/e_009_RL78G24_arduino_pin assignments.png" target="_blank"><img src="https://github.com/renesas/Arduino/wiki/data/e_009_RL78G24_arduino_pin assignments.png" width="480px" target="_blank"></a>
+   <a href="https://github.com/renesas/Arduino/assets/62982027/ec12e018-d355-4ada-b22c-765477f79abd" target="_blank"><img src="https://github.com/renesas/Arduino/assets/62982027/ec12e018-d355-4ada-b22c-765477f79abd" width="480px" target="_blank"></a>
 
 ## 1. pinlist
 * A pin list of the RL78/G24 Fast Prototyping Board is shown below.

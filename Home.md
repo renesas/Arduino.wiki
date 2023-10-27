@@ -9,7 +9,7 @@ Welcome to the Arduino wiki!
 * Oct 27, 2023 [RL78/G23 Arduino library v.2.2.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.2.0) has been released.
 * Oct 27, 2023 [RL78/G22 Arduino library v.2.1.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.1.0) has been released.
 * Sep 7, 2023 [RL78/G24 Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/tag/rl78-1.0.0) has been released.
-* Aug 04, 2023 Updated [Sample sketche](https://github.com/renesas/Arduino/wiki/Sample-sketches).
+* Aug 04, 2023 Updated [Sample sketches](https://github.com/renesas/Arduino/wiki/Sample-sketches).
 * [Click here](past-history) for past history
 
 # List of Supported Boards
@@ -31,7 +31,7 @@ Note2: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Bo
 * A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the supported board right away.
 * Using the Quick Start Guide for reference, you can start coding for the Arduino environment and run a sample program that flashes LEDs at fixed intervals right away after obtaining the board.
 
-# Sample sketche
+# Sample sketches
 * Renesas provides [sample sketches](sample-sketches) of each FPB.
 * For sample sketches, we publish sketches with specific sensors.
 

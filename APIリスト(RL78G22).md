@@ -26,11 +26,12 @@
   * shiftIn()
   * shitOutEx()
   * pulseIn()
+  * pulseInLong()
 ### 1-04. Time
 * Time
   * millis()
-  * delay()
   * micros()
+  * delay()
   * delayMicroseconds()
 ### 1-05. Math
 * Math
@@ -38,7 +39,20 @@
   * max()
   * abs()
   * constrain()
-### 1-06. Bits and Bytes Operation
+  * map()
+  * pow()
+  * sqrt()
+  * sq()
+### 1-06. Trigonometry
+* Trigonometry
+  * sin()
+  * cos()
+  * tan()
+### 1-07. Random Numbers
+* Random Numbers
+  * randomSeed()
+  * random()
+### 1-08. Bits and Bytes Operation
 * Bits and Bytes Operation
   * lowByte()
   * highByte()
@@ -47,43 +61,157 @@
   * bitSet()
   * bitClear()
   * bit()
-### 1-07. Random Numbers
-* Random Numbers
-  * randomSeed()
-  * random()
-### 1-08. Interrupt
+### 1-09. Interrupt
 * Interrupt
   * attachInterrupt()
   * detachInterrupt()
   * inturrupts()
   * noInterrupts()
-### 1-09. Hardware serial
+
+### 1-10. Hardware serial
 * Hardware serial
   * begin()
   * end()
   * available()
-  * availableForWrite()
-  * availableForRead()
   * read()
+  * peek()
+  * flush()
   * write()
   * print()
   * println()
+  * availableForWrite()
+  * availableForRead()
 
-### 1-10. Trigonometry
-* Trigonometry
-  * sin()
-  * cos()
-  * tan()
-
-### 1-11. Wire
+## 2. 標準ライブラリ
+### 2-1. Wire
 * Wire
   * begin()
   * requestFrom()
   * beginTransmission()
   * endTransmission()
   * write()
-  * availableForWrite()
+  * available()
+  * read()
+  * setClock()
+  * onReceive()
+  * onRequest()
+
+### 2-2. Ethernet Library
+* Ethernet Library
+  * begin()
+  * setRstPin()
+  * setCsPin()
+  * init()
+  * softreset()
+  * hardreset()
+  * maintain()
+  * WoL()
+  * phyMode()
+  * phyState()
+  * link()
+  * linkReport()
+  * speed()
+  * speedReport()
+  * duplex()
+  * duplexReport()
+  * setRtTimeOut()
+  * getRtTimeOut()
+  * setRtCount()
+  * getRtCount()
+  * macAddress()
+  * macAddressReport()
+  * setHostname()
+  * localIP()
+  * subnetMask()
+  * gatewayIP()
+  * dnsServerIP()
+  * IPAddress()
+* Client Library
+  * connected()
+  * connect()
+  * remoteIP()
+  * remoteMAC()
+  * write()
+  * print()
+  * println()
+  * available()
+  * read()
+  * flush()
+  * stop()
+  * peek()
+  * getSocketNumber()
+  * getSocketMode()
+  * setNoDelayedACK()
+  * getNoDelayedACK()
+* Server Library
+  * begin()
+  * available()
+  * write()
+  * print()
+  * println()
+
+### 2-3. LiquidCrystal Library
+* LiquidCrystal Library
+  * begin()
+  * clear()
+  * home()
+  * setCursor()
+  * write()
+  * print()
+  * cursor()
+  * noCursor()
+  * blink()
+  * noBlink()
+  * display()
+  * noDisplay()
+  * scrollDisplayLeft()
+  * scrollDisplayRight()
+  * autoscroll()
+  * noAutoscroll()
+  * leftToRight()
+  * rightToLeft()
+  * createChar()
+
+
+### 2-4. SoftwareSerial Library
+* SoftwareSerial Library
+  * SoftwareSerial(receivePin, transmitPin)
+  * SoftwareSerial(receivePin, transmitPin, inverse_logic)
+  * begin(long speed)
+  * end()
   * available()
   * read()
   * peek()
-  * setClock()
+  * flush()
+  * write(const char* str)
+  * write(const unsigned char* buf, int len)
+  * print(val)
+  * print(val, format)
+  * println(val)
+  * println(val, format)
+  * listen()
+  * isListening()
+  * overflow()
+
+### 2-5. Periodic Operation Library
+* Periodic Operation Library
+  * attachIntervalTimerHandler(void(*)(unsigned long) function)
+  * detachIntervalTimerHandler()
+  * set(unsigned long ms, void (*function)())
+  * start()
+  * stop()
+  * attachCyclicHandler(unsigned char number, void(*)(unsigned long) function, unsigned int time)
+  * detachCyclicHandler(unsigned char number)
+
+### 2-6. SPI Library
+* SPI Library
+  * SPISettings()
+  * begin()
+  * beginTransaction()
+  * transfer()
+  * transfer16()
+  * endTransaction()
+  * end()
+  * setBitOrdernd()
+  * setDataMode()
+  * setClockDivider()

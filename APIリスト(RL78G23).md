@@ -18,7 +18,6 @@
   * analogRead()
   * analogWrite()
   * analogWriteFrequency()
-  * analogWritePinFrequency()
 ### 1-03. Advanced IO
 * Advanced IO
   * tone()
@@ -27,9 +26,11 @@
   * shiftIn()
   * shitOutEx()
   * pulseIn()
+  * pulseInLong()
 ### 1-04. Time
 * Time
   * millis()
+  * micros()
   * delay()
   * delayMicroseconds()
 ### 1-05. Math
@@ -41,6 +42,7 @@
   * map()
   * pow()
   * sqrt()
+  * sq()
 ### 1-06. Trigonometry
 * Trigonometry
   * sin()
@@ -69,6 +71,7 @@
 ### 1-10. Hardware serial
 * Hardware serial
   * begin()
+  * end()
   * available()
   * read()
   * peek()
@@ -76,6 +79,8 @@
   * write()
   * print()
   * println()
+  * availableForWrite()
+  * availableForRead()
 
 ## 2. 標準ライブラリ
 ### 2-1. Wire
@@ -91,73 +96,7 @@
   * onReceive()
   * onRequest()
 
-### 2-2. SD Library File class
-* SD Library File class
-  * close()
-  * available()
-  * read()
-  * write()
-  * flush()
-  * position()
-  * seek()
-  * print()
-  * println()
-  * size()
-  * name()
-  * isDirectory()
-  * openNextFile()
-  * rewindDirectory()
-
-### 2-3. SD Library SD class
-* SD Library SD class
-  * begin()
-  * exists()
-  * mkdir()
-  * open()
-  * remove()
-  * rmdir()
-
-### 2-4. RTC Library
-* RTC Library
-  * begin()
-  * end()
-  * setDateTime()
-  * getDateTime()
-  * attachAlarmHandler()
-  * setAlarmTime()
-  * alarmOn()
-  * alarmOff()
-  * attachConstantPeriodHandler()
-  * constantPeriodOn()
-  * constantPeriodOff()
-
-### 2-5. Stepper Library
-* Stepper Library
-  * Stepper()
-  * setSpeed()
-  * step()
-
-### 2-6. Servo Library
-* Servo Library
-  * attach()
-  * write()
-  * writeMicoroseconds()
-  * read()
-  * attached()
-  * detach()
-
-### 2-7. Power Management Library
-* Power Management Library
-  * setPowerManagementMode()
-  * getPowerManagementMode()
-
-### 2-8. Utility library
-* PowerManagement Library
-  * softwareReset()
-  * getResetFlag()
-  * getTemperature()
-
-### 2-9. Ethernet Library
+### 2-2. Ethernet Library
 * Ethernet Library
   * begin()
   * setRstPin()
@@ -199,6 +138,11 @@
   * read()
   * flush()
   * stop()
+  * peek()
+  * getSocketNumber()
+  * getSocketMode()
+  * setNoDelayedACK()
+  * getNoDelayedACK()
 * Server Library
   * begin()
   * available()
@@ -206,7 +150,7 @@
   * print()
   * println()
 
-### 2-10. LiquidCrystal Library
+### 2-3. LiquidCrystal Library
 * LiquidCrystal Library
   * begin()
   * clear()
@@ -228,7 +172,7 @@
   * rightToLeft()
   * createChar()
 
-### 2-11. Firmata Library
+### 2-4. Firmata Library
 * Firmata Library
   * begin()
   * begin(long speed)
@@ -259,7 +203,7 @@
   * parse(unsigned char value)
   * isPasingMessage()
 
-### 2-12. SoftwareSerial Library
+### 2-5. SoftwareSerial Library
 * SoftwareSerial Library
   * SoftwareSerial(receivePin, transmitPin)
   * SoftwareSerial(receivePin, transmitPin, inverse_logic)
@@ -279,15 +223,25 @@
   * isListening()
   * overflow()
 
-### 2-13. Periodic Operation Library
+### 2-6. Periodic Operation Library
 * Periodic Operation Library
   * attachIntervalTimerHandler(void(*)(unsigned long) function)
   * detachIntervalTimerHandler()
-  * attachIntervalTimerHandler(void(*)(unsigned long) function, uint16_t interval)
-  * detachMicroIntervalTimerHandler()
   * set(unsigned long ms, void (*function)())
   * start()
   * stop()
   * attachCyclicHandler(unsigned char number, void(*)(unsigned long) function, unsigned int time)
   * detachCyclicHandler(unsigned char number)
-
+  
+### 2-7. SPI Library
+* SPI Library
+  * SPISettings()
+  * begin()
+  * beginTransaction()
+  * transfer()
+  * transfer16()
+  * endTransaction()
+  * end()
+  * setBitOrdernd()
+  * setDataMode()
+  * setClockDivider()

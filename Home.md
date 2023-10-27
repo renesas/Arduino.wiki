@@ -10,7 +10,7 @@ Welcome to the Arduino wiki!
 * Oct 27, 2023 [RL78/G22 Arduino library v.2.1.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.1.0) has been released.
 * Sep 7, 2023 [RL78/G24 Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/tag/rl78-1.0.0) has been released.
 * Aug 04, 2023 Updated [Sample sketche](https://github.com/renesas/Arduino/wiki/Sample-sketches).
-* [Click here](past history) for past history
+* [Click here](past-history) for past history
 
 # List of Supported Boards
 * The table below shows the Fast Prototyping Boards that are compatible with the Arduino IDE.

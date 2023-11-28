@@ -2,8 +2,7 @@
 * Below are notes when using the RL78 Arduino Library.
 * For details, please check the link of each applicable product.
 
-## Notes 
-* All interrupt pins become input ports when attachInterrupt() is executed
+## All interrupt pins become input ports when attachInterrupt() is executed
 * Applicable product
   * RL78/G23-64p Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues)

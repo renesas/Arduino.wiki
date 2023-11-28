@@ -28,7 +28,7 @@ Welcome to the Arduino wiki!
 [RL78/G16](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g16-fast-prototyping-board)| Library v1.0.0 or later | Library v1.0.0 or later |[RL78/G16 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json)|
 [RL78/G15](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g15-fast-prototyping-board)| - | Library v1.0.0 or later |[RL78/G15 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78g15_fpb_p20_bundled.json)|
 
-Note1: Please set "Additional Board Manager URLs" when using the latest version of the library on the RL78/G23-64p Fast Prototyping Board.  
+Note1: Please set "Additional Board Manager URLs" when using the latest version of the library on the RL78/G23-64p and RL78/G22 Fast Prototyping Board.  
 Note2: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Board.
 # Quick Start Guide
 * A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the supported board right away.

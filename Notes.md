@@ -1,4 +1,4 @@
-## Precautions when using the RL78 Arduino Library
+# Precautions when using the RL78 Arduino Library
 * Below are notes when using the RL78 Arduino Library.
 * For details, please check the link of each applicable product.
 

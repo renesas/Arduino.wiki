@@ -6,9 +6,6 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
-* MM DD, 2024 [RL78/G23 Arduino library v.2.3.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.0) has been released.
-* MM DD, 2024 [RL78/G22 Arduino library v.2.2.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.2.0) has been released.
-* MM DD, 2024 [RL78/G15 Arduino library v.1.2.0](https://github.com/renesas/ArduinoCore-rl78g15_fpb/releases/tag/rl78-1.2.0) has been released.
 * Nov 28, 2023 Added the following [notes](notes).
   * Executing analogReference() sets a specific port to analog settings.
   * The return value of the Random() is only 15 bits.

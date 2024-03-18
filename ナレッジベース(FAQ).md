@@ -3,13 +3,9 @@
 
 [[COMポートが表示されない]]
 
-[[SdFatで扱うファイルにタイムスタンプを設定する方法]]
-
 ## RL78/G22 Fast Prototyping Board
 
 [[RL78/G22 Fast Prototyping Boardに正しく書き込みができない]]
-
-[[SdFatで扱うファイルにタイムスタンプを設定する方法]]
 
 ## RL78/G15 Fast Prototyping Board
 [[RL78/G15-20p Fast Prototyping Boardへの書き込み時間が長い]]

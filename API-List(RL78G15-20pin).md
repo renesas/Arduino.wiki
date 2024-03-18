@@ -27,6 +27,7 @@
 ### 1-04. Time
 * Time
   * millis()
+  * micros()
   * delay()
   * delayMicroseconds()
 ### 1-05. Math
@@ -35,7 +36,15 @@
   * max()
   * abs()
   * constrain()
-### 1-06. Bits and Bytes Operation
+  * map()
+  * sqrt()
+  * sq()
+### 1-06. Trigonometry
+* Trigonometry
+  * sin()
+  * cos()
+  * tan()
+### 1-07. Bits and Bytes Operation
 * Bits and Bytes Operation
   * lowByte()
   * highByte()
@@ -44,17 +53,17 @@
   * bitSet()
   * bitClear()
   * bit()
-### 1-07. Random Numbers
+### 1-08. Random Numbers
 * Random Numbers
   * randomSeed()
   * random()
-### 1-08. Interrupt
+### 1-09. Interrupt
 * Interrupt
   * attachInterrupt()
   * detachInterrupt()
   * inturrupts()
   * noInterrupts()
-### 1-09. Hardware serial
+### 1-10. Hardware serial
 * Hardware serial
   * begin()
   * end()
@@ -64,7 +73,7 @@
   * print()
   * println()
 
-### 1-10. Wire
+### 1-11. Wire
 * Wire
   * begin()
   * requestFrom()
@@ -73,6 +82,3 @@
   * write()
   * available()
   * read()
-  * setClock()
-  * onReceive()
-  * onRequest()

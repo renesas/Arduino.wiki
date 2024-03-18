@@ -93,8 +93,6 @@
   * available()
   * read()
   * setClock()
-  * onReceive()
-  * onRequest()
 
 ### 2-2. Ethernet Library
 * Ethernet Library
@@ -172,36 +170,31 @@
   * rightToLeft()
   * createChar()
 
-
 ### 2-4. SoftwareSerial Library
 * SoftwareSerial Library
-  * SoftwareSerial(receivePin, transmitPin)
-  * SoftwareSerial(receivePin, transmitPin, inverse_logic)
-  * begin(long speed)
+  * SoftwareSerial()
+  * begin()
   * end()
   * available()
   * read()
   * peek()
   * flush()
-  * write(const char* str)
-  * write(const unsigned char* buf, int len)
-  * print(val)
-  * print(val, format)
-  * println(val)
-  * println(val, format)
+  * write()
+  * print()
+  * println()
   * listen()
   * isListening()
   * overflow()
 
 ### 2-5. Periodic Operation Library
 * Periodic Operation Library
-  * attachIntervalTimerHandler(void(*)(unsigned long) function)
+  * attachIntervalTimerHandler()
   * detachIntervalTimerHandler()
-  * set(unsigned long ms, void (*function)())
+  * set()
   * start()
   * stop()
-  * attachCyclicHandler(unsigned char number, void(*)(unsigned long) function, unsigned int time)
-  * detachCyclicHandler(unsigned char number)
+  * attachCyclicHandler()
+  * detachCyclicHandler()
 
 ### 2-6. SPI Library
 * SPI Library
@@ -215,3 +208,51 @@
   * setBitOrdernd()
   * setDataMode()
   * setClockDivider()
+
+### 2-7. Power Save Library
+* Power Save Library
+  * setPowerManagementMode()
+  * getPowerManagementMode()
+
+### 2-8. RTC Library
+* RTC Library
+  * begin()
+  * end()
+  * setDateTime()
+  * getDateTime()
+  * attachAlarmHandler()
+  * setAlarmTime()
+  * alarmOn()
+  * alarmOff()
+  * attachConstantPeriodHandler ()
+  * constantPeriodOn()
+  * constantPeriodOff()
+
+### 2-9. Servo Library
+* Servo Library
+  * attach()
+  * write()
+  * writeMicroseconds()
+  * read()
+  * attached()
+  * detach()
+
+### 2-10. Stepper Library
+* Stepper Library
+  * Stepper()
+  * setSpeed()
+  * step()
+
+### 2-11. Utility Library
+* Utility Library
+  * softwareReset()
+  * getResetFlag()
+  * readResetFlag()
+  * getTemperature()
+
+### 2-12. SdFat Library
+* SdFat Library
+  * 以下の手順でご参照ください
+    1. https://github.com/greiman/SdFat/archive/refs/tags/2.2.2.zip をダウンロードする
+    2. ダウンロードしたファイルを解凍後、doc/html.zipを解凍する
+    3. doc/SdFat.htmlを開く

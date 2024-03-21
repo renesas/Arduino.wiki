@@ -77,7 +77,7 @@
 * (※2) Connection to Grove connector
 * (※3) External reference voltage supply pin
 * (※4) The Serial1 (RXD1 or TXD1) channel and SPI channel cannot be used simultaneously.
-* (※5) PWM and Tone and Servo cannot be used simultaneously.
+* (※5) Only one of PWM, Tone, and Servo can be used.
 
 ## 2. Functions
 * The functions of the RL78/G23-64p Fast Prototyping Board are listed below.

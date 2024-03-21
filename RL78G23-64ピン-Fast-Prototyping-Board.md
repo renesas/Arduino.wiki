@@ -77,7 +77,7 @@
 * (※2) Grove コネクタに接続
 * (※3) 外部リファレンス電圧供給端子
 * (※4) Serial1(RXD1,TXD1) channelとSPI channelは同時に使用不可
-* (※5) PWMとToneとServoは同時に使用不可
+* (※5) PWM、Tone、Servo のいずれか 1 つのみ使用可能
 
 ## 2. Functions
 * RL78/G23-64p Fast Prototyping Boardの機能一覧を以下に示す。

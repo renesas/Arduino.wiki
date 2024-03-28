@@ -4,7 +4,7 @@
 
 * 次の手順を実行する:
 
-  * [[GitHub](https://github.com/renesas/Arduino)](https://github.com/renesas/Arduino)に移動する
+  * [GitHub](https://github.com/renesas/Arduino)に移動する
   * post_install.shをダウンロードする  
     ![The "Download raw file" button on github.com](https://support.arduino.cc/hc/article_attachments/9005017123484)
 

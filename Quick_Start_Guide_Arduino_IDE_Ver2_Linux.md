@@ -4,7 +4,7 @@
 
 * Follow these steps:
 
-  * Go to the [[GitHub](https://github.com/renesas/Arduino)](https://github.com/renesas/Arduino).
+  * Go to the [GitHub](https://github.com/renesas/Arduino).
 
   * Download the file to your computer.
 

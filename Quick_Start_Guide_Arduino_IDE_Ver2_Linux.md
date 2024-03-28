@@ -27,18 +27,15 @@
 
 
 # Installing Arduino IDE
-
 * https://www.arduino.cc/en/software
   * Download the version of Arduino IDE that matches the type of PC you are using.
     * The example below describes the procedure for “Linux ZIP file 64 bits (x86-64)”
       * At the time this Quick Start Guide was created, operation had been confirmed with version “Arduino IDE 2.3.2”
 
 # Launching Arduino IDE
-
 * Unzip the ZIP file and double-click the icon to launch the Arduino IDE.
 
 # Using Boards Manager to Install Tools
-
 * Select Board Manager Icon.  
 <img width="369" alt="OpenBoardManeger" src="https://github.com/renesas/Arduino/assets/99001808/fc364324-a65d-4a0d-a74b-dccd6c7b11e7">
 
@@ -47,12 +44,10 @@
 <img width="369" alt="InputBoardManeger" src="https://github.com/renesas/Arduino/assets/99001808/9796787d-e010-44d8-b687-13c330a2083b">
 
 # Writing a sketch to make an LED flash at 1.0-second intervals.
-
 * Select "File" → "Examples" → "01.Basics" → "Blink".  
 <img width="369" alt="SelectBlinkSkech" src="https://github.com/renesas/Arduino/assets/99001808/e2cf5981-29ff-4d1c-85a8-6901ad75e06c">
 
 # Hardware Setup
-
 * Connect the PC to the RL78/G23-64p Fast Prototyping Board using a USB cable.
 
 * Configure the port number setting in Arduino IDE.
@@ -64,7 +59,6 @@
 <img width="558" alt="SelectBoard" src="https://github.com/renesas/Arduino/assets/99001808/d9232337-3b30-4b96-8c47-5fc204b9df67">
 
 # Compiling, Uploading, and Running Sketch
-
 * In Arduino IDE, select "Sketch" → "Upload" to compile and upload the sketch.
 <img width="298" alt="CompileAndUpload" src="https://github.com/renesas/Arduino/assets/99001808/9ce1de60-3bdd-4d81-9301-6d1dcaed025d">
 

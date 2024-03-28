@@ -9,7 +9,7 @@
   * RL78/G22 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues)
 
-## Build error occurs when including Print.h
+## Print.h cannot be included
 * Applicable product
   * RL78/G24 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues)

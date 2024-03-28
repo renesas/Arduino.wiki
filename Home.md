@@ -13,7 +13,7 @@ Welcome to the Arduino wiki!
 * Mar 21, 2024 [RL78/G23 Arduino library v.2.3.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.0) has been released.
 * Mar 21, 2024 [RL78/G22 Arduino library v.2.2.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.2.0) has been released.
 * Mar 21, 2024 Added the following [notes](notes).
-  * Build error occurs when including Print.h
+  * Print.h cannot be included
 * [Click here](past-history) for past history
 
 # List of Supported Boards

@@ -9,7 +9,7 @@ Welcome to the Arduino wiki!
 * Mar 28, 2024 [RL78/G23 Arduino library v.2.3.1](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.1) has been released.
 * Mar 28, 2024 [RL78/G22 Arduino library v.2.2.1](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.2.1) has been released.
 * Mar 28, 2024 Added the following [notes](notes).
-  * Unable to upload during serial communication
+  * Unable to upload during serial communication on Linux
 * Mar 21, 2024 [RL78/G23 Arduino library v.2.3.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.0) has been released.
 * Mar 21, 2024 [RL78/G22 Arduino library v.2.2.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.2.0) has been released.
 * Mar 21, 2024 Added the following [notes](notes).

@@ -1,9 +1,9 @@
 # Introduction
 * This page describes how to operate a sample that displays strings on OLED using [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) as an example.
-* For basic information such as how to install the Arduino IDE and Arduino libraries, and how to write sketches to the board, see [Quick Start Guide](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Quick%20Start%20Guide).
+* For basic information such as how to install the Arduino IDE and Arduino libraries, and how to write sketches to the board, see [Quick Start Guide](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Quick%20Start%20Guide)
 
 # Environments and products
-* This page uses the following environments and products for explanations.
+* This page uses the following environments and products for explanations
   * Arduino IDE 2.3.2
   * Arduino Library v2.3.1
   * U8g2 2.34.22 
@@ -24,7 +24,7 @@
 <img width="960" alt="Select_Sketch" src="https://github.com/renesas/Arduino/assets/99001808/ee6876fd-402d-4836-9304-7d0772afaac7">
 
 * Change the sketch below
-  * Line 159 "//U8G2_SSD1309_128X64_NONAME0_F_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8 );” delete the "//" part at the beginning to remove the comment.
+  * Line 159 "//U8G2_SSD1309_128X64_NONAME0_F_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8 );” delete the "//" part at the beginning to remove the comment
 
 <img width="960" alt="Delete_Comment" src="https://github.com/renesas/Arduino/assets/99001808/a66027a3-b4b6-42b9-9778-53acef20728a">
 
@@ -55,5 +55,5 @@
   * Select "Upload" in the Arduino IDE will start compile and upload
 <img width="960" alt="Upload" src="https://github.com/renesas/Arduino/assets/99001808/4c49f5bf-8de3-41a3-b9cf-45145495e838">
 
-* An OLED string will be displayed as shown below.
+* An OLED string will be displayed as shown below
 ![image](https://github.com/renesas/Arduino/assets/99001808/8f55445d-5135-4844-9c60-48634039447e)

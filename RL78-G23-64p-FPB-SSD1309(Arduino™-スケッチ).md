@@ -1,6 +1,6 @@
 # はじめに
 * 本ページでは[SSD1309](https://www.hpinfotech.ro/SSD1309.pdf)を例としてOLEDに文字列を表示させるサンプルの動作方法を記載します
-* Arduino IDEやArduinoライブラリのインストール方法、スケッチをボードに書き込む方法などの基本情報は[クイックスタートガイド](https://github.com/renesas/Arduino/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%AC%E3%82%A4%E3%83%89)をご覧ください。
+* Arduino IDEやArduinoライブラリのインストール方法、スケッチをボードに書き込む方法などの基本情報は[クイックスタートガイド](https://github.com/renesas/Arduino/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%AC%E3%82%A4%E3%83%89)をご覧ください
 
 # 動作環境と使用製品
 
@@ -29,7 +29,7 @@
   * 159行目「//U8G2_SSD1309_128X64_NONAME0_F_4W_SW_SPI u8g2(U8G2_R0, /* clock=*/ 13, /* data=*/ 11, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);」先頭の「//」部分を削除し、コメントアウトを外す
 ![image](https://github.com/renesas/Arduino/assets/99001808/358760e1-ff33-4143-a257-9c928834e95d)
 
-  * 371行目「u8g2.drawStr(0,10,"Hello World!"); 」内の「"Hello World!"」→「"RL78/G23 and SSD1309"」に変更。
+  * 371行目「u8g2.drawStr(0,10,"Hello World!"); 」内の「"Hello World!"」→「"RL78/G23 and SSD1309"」に変更
   * 次の行に「u8g2.drawStr(0,20,"RENESAS!");」を入力
 ![image](https://github.com/renesas/Arduino/assets/99001808/a4ecbf85-aa19-47b8-946f-7e3c0c8323dd)
 
@@ -53,9 +53,9 @@
 ![image](https://github.com/renesas/Arduino/assets/99001808/282a1157-96b7-4179-8119-a01bcb45834c)
 
 # コンパイル・書き込み・文字列表示
-* コンパイルと書き込みを行います。
-  * Arduino IDE上で「書き込み」を選択すると、コンパイルと書き込みが開始されます。
+* コンパイルと書き込みを行います
+  * Arduino IDE上で「書き込み」を選択すると、コンパイルと書き込みが開始されます
 ![image](https://github.com/renesas/Arduino/assets/99001808/81b28dec-c908-4da8-8dc9-cdc16c8316f6)
 
-* 以下の通りOLEDの文字列が表示されます。
+* 以下の通りOLEDの文字列が表示されます
 ![image](https://github.com/renesas/Arduino/assets/99001808/06ced49d-be5f-456c-bd93-775942857e8e)

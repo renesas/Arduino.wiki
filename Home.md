@@ -6,7 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
-* Apr 22, 2024 [sample sketch using RL78/G23-64p FPB and OLED](https://github.com/renesas/Arduino/wiki/RL78-G23-64p-FPB-SSD1309-(Arduino%E2%84%A2-Sketch)) has been released.
+* Apr 22, 2024 [Sample sketch using RL78/G23-64p FPB and OLED](https://github.com/renesas/Arduino/wiki/RL78-G23-64p-FPB-SSD1309-(Arduino%E2%84%A2-Sketch)) has been released.
 * Mar 28, 2024 [RL78/G23 Arduino library v.2.3.1](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.1) has been released.
 * Mar 28, 2024 [RL78/G22 Arduino library v.2.2.1](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.2.1) has been released.
 * Mar 28, 2024 Added the following [notes](notes).

@@ -30,6 +30,7 @@
 
   * Line 371 change "Hello World!" in "u8g2.drawStr(0,10,"Hello World!");" to "RL78/G23 and SSD1309"
   * Write "u8g2.drawStr(0,20,"RENESAS!");" next line
+
 <img width="960" alt="Write_Code" src="https://github.com/renesas/Arduino/assets/99001808/824e27ba-1b81-447a-9590-9e871a6e0399">
 
 # Pin connection

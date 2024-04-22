@@ -1,5 +1,5 @@
 # Introduction
-* This page describes how to operate a sample that displays strings on OLED using [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) as an example.
+* This page describes how to operate a sample that displays strings on OLED using [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) as an example
 * For basic information such as how to install the Arduino IDE and Arduino libraries, and how to write sketches to the board, see [Quick Start Guide](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Quick%20Start%20Guide)
 
 # Environments and products

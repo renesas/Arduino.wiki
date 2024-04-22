@@ -13,3 +13,6 @@
 * As shown in the figure below, select "Application Note" in the Documentation category, or select "Application Example" in the Sample code category and search to see the sample sketches that can be downloaded.  
 
 <img width="1520" alt="英_RL78G23_Motor Shield Rev3" src="https://github.com/renesas/Arduino/assets/99001808/ee52fef0-7d5d-472f-b91b-4b8981c1ae1d">
+
+## RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)
+With [[RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)]], you can run a sample that displays a string on the OLED screen of SSD1309.

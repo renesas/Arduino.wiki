@@ -46,11 +46,11 @@
 | RES         | 8                            |
 | SDA         | 11                           |
 | SCL         | 13                           |
-| VCC         | 5V                           |
+| VCC         | 3V3                           |
 | GND         | GND                          |
   
 ■SSD1309とRL78/G23-64p FPBの接続図  
-![image](https://github.com/renesas/Arduino/assets/99001808/282a1157-96b7-4179-8119-a01bcb45834c)
+![image](https://github.com/renesas/Arduino/assets/99001808/710b1c24-d8e5-4596-a08b-c1a6acbf147c)
 
 # コンパイル・書き込み・文字列表示
 * コンパイルと書き込みを行います

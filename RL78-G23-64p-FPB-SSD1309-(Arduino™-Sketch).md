@@ -45,11 +45,11 @@
 | RES         | 8                            |
 | SDA         | 11                           |
 | SCL         | 13                           |
-| VCC         | 5V                           |
+| VCC         | 3V3                           |
 | GND         | GND                          |
   
 ■Connection diagram of SSD1309 and RL78/G23-64p FPB 
-![image](https://github.com/renesas/Arduino/assets/99001808/5bd59763-a319-4168-8fbd-bb9c3f141a7a)
+![image](https://github.com/renesas/Arduino/assets/99001808/26ca60d1-c2d5-413c-b814-9b81f17814ad)
 
 # Compile, upload and string display
 * Compile and upload

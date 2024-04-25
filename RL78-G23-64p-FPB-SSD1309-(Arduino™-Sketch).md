@@ -8,7 +8,7 @@
   * Arduino Library v2.3.1
   * U8g2 2.34.22 
   * [RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board-rl78g23-64p-fpb)
-  * [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf)
+  * [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) (Operating voltage: 5V)
 
 # Install U8g2
 * Start Arduino IDE and select the library icon

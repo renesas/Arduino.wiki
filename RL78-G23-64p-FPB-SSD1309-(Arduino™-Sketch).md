@@ -9,6 +9,8 @@
   * U8g2 2.34.22 
   * [RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board-rl78g23-64p-fpb)
   * [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) (Operating voltage: 5V)
+    * If you use one with an operating voltage of 3.3V, you need to change the drive voltage.
+    * For information on how to change the drive voltage, see [How to drive the board's port output to 3.3V].
 
 # Install U8g2
 * Start Arduino IDE and select the library icon
@@ -34,7 +36,8 @@
 <img width="960" alt="Write_Code" src="https://github.com/renesas/Arduino/assets/99001808/824e27ba-1b81-447a-9590-9e871a6e0399">
 
 # Pin connection
-* Connect the pins of RL78/G23-64p FPB and SSD1309 as shown below  
+* Connect the pins of RL78/G23-64p FPB and SSD1309 as shown below
+  * If you are using an SSD1309 with an operating voltage of 3.3V, connect VCC to the 3V3 pin of the FPB.  
 
 ■SSD1309 and RL78/G23-64p FPB pin correspondence table
 

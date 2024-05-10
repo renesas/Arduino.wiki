@@ -10,7 +10,7 @@
   * [RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board-rl78g23-64p-fpb)
   * [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) (Operating voltage: 5V)
     * If you use one with an operating voltage of 3.3V, you need to change the drive voltage.
-    * For information on how to change the drive voltage, see [How to drive the board's port output to 3.3V].
+    * For information on how to change the drive voltage, see [[How to drive the board's port output to 3.3V]].
 
 # Install U8g2
 * Start Arduino IDE and select the library icon

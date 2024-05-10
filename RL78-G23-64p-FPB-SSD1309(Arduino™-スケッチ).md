@@ -10,6 +10,8 @@
   * U8g2 2.34.22 
   * [RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board-rl78g23-64p-fpb)
   * [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) (動作電圧：5V)
+    * 動作電圧が3.3Vの物を使用する場合、駆動電圧を変更する必要があります
+    * 駆動電圧を変更する方法については[[ボードのポート出力を3.3V駆動にする方法]]をご参照ください
 
 # U8g2をインストール
 
@@ -36,6 +38,7 @@
 # ピン接続
 
 * RL78/G23-64p FPBとSSD1309のピンを以下のように接続する
+  * 動作電圧が3.3VのSSD1309を使用する場合、VCCはFPBの3V3ピンに接続する
 
 ■SSD1309とRL78/G23-64p FPBのピン対応表
 

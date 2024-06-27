@@ -85,3 +85,6 @@
   * write()
   * available()
   * read()
+  * setClock()
+  * onReceive()
+  * onRequest()

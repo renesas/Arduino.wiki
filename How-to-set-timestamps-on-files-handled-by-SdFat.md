@@ -17,6 +17,12 @@
   * RL78/G22 Arduino library: v2.2.0
   * SdFat library: v2.2.2
 
+  [Operating environment3]
+  * ArduinoIDE: v2.3.2
+  * Board: RL78/G23-128p Fast Prototyping Board
+  * RL78/G23-128p Arduino library: v1.0.0
+  * SdFat library: v2.2.2
+
 # Procedure for setting timestamps using the RTC library
 * Include the header files of the libraries to be used
 ```*.c

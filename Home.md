@@ -6,6 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* June 28, 2024 [RL78/G23-128p Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.0.0) has been released.
 * May 31, 2024 [RL78/G15 Arduino library v.1.2.0](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/tag/rl78-1.2.0) has been released.
 * Apr 22, 2024 [Sample sketch using RL78/G23-64p FPB and OLED](https://github.com/renesas/Arduino/wiki/RL78-G23-64p-FPB-SSD1309-(Arduino%E2%84%A2-Sketch)) has been released.
 * Mar 28, 2024 [RL78/G23 Arduino library v.2.3.1](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.1) has been released.
@@ -26,7 +27,8 @@ Welcome to the Arduino wiki!
 | Fast Prototyping Board | Supproted OS |Additional boards manager URL |
 |-------|-----------|------------|
 |[RL78/G24](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g24-fast-prototyping-board)| Windows 10 or later |[RL78/G24 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g24_fpb_index.json)
-|[RL78/G23-64p](List-of-Supported-Boards)| Windows 10 or later<br>Ubuntu 18.04 or later |[RL78/G23-64p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p64_index.json)|
+|[RL78/G23-128p](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g23-128p-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 18.04 or later |[RL78/G23-128p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p128_index.json)|
+|[RL78/G23-64p](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g23-64p-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 18.04 or later |[RL78/G23-64p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p64_index.json)|
 |[RL78/G22](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 18.04 or later |[RL78/G22 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g22_fpb_index.json)|
 [RL78/G16](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g16-fast-prototyping-board)| Windows 10 or later |[RL78/G16 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json)|
 [RL78/G15](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g15-fast-prototyping-board)| Windows 10 or later |[RL78/G15 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78g15_fpb_p20_bundled.json)|

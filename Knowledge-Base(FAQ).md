@@ -2,6 +2,11 @@
 
 [[How to drive the board's port output to 3.3V]]
 
+## RL78/G23-128p Fast Prototyping Board
+[[How-to-set-timestamps-on-files-handled-by-SdFat]]
+
+[[How to drive the board's port output to 3.3V]]
+
 ## RL78/G23-64p Fast Prototyping Board
 [[Cannot write to RL78/G23-64p Fast Prototyping Board correctly]]
 

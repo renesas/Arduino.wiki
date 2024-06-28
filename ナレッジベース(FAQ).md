@@ -1,6 +1,11 @@
 ## RL78/G24 Fast Prototyping Board
 [[ボードのポート出力を3.3V駆動にする方法]]
 
+## RL78/G23-128p Fast Prototyping Board
+[[SdFatで扱うファイルにタイムスタンプを設定する方法]]
+
+[[ボードのポート出力を3.3V駆動にする方法]]
+
 ## RL78/G23-64p Fast Prototyping Board
 [[RL78/G23-64p Fast Prototyping Boardに正しく書き込みができない]]
 

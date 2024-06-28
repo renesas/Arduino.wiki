@@ -1,6 +1,6 @@
 # Introduction
-* This page describes how to operate a sample that displays strings on OLED using [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) as an example
-* For basic information such as how to install the Arduino IDE and Arduino libraries, and how to write sketches to the board, see [Quick Start Guide](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Quick%20Start%20Guide)
+* This page describes how to operate a sample that displays strings on OLED using [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) as an example.
+* For basic information such as how to install the Arduino IDE and Arduino libraries, and how to write sketches to the board, see [Quick Start Guide](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Quick%20Start%20Guide).
 
 # Environments and products
 * This page uses the following environments and products for explanations
@@ -10,7 +10,8 @@
   * [RL78/G23-64p Fast Prototyping Board](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230clg000bj-rl78g23-64p-fast-prototyping-board-rl78g23-64p-fpb)
   * [SSD1309](https://www.hpinfotech.ro/SSD1309.pdf) (Operating voltage: 5V)
     * If you use SSD1309 with an operating voltage of 3.3V, you need to change the drive voltage.
-    * For information on how to change the drive voltage, see [[How to drive the board's port output to 3.3V]].
+    * Please see below for instructions on how to change the drive voltage.  
+[[How to drive the board's port output to 3.3V]].
 
 # Install U8g2
 * Start Arduino IDE and select the library icon

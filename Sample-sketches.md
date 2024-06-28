@@ -15,4 +15,5 @@
 <img width="1520" alt="英_RL78G23_Motor Shield Rev3" src="https://github.com/renesas/Arduino/assets/99001808/ee52fef0-7d5d-472f-b91b-4b8981c1ae1d">
 
 ## RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)
-With [[RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)]], you can run a sample that displays a string on the OLED screen of SSD1309.
+* The link below explains how to run a sample that displays a string on the LCD screen of SSD1309.  
+[[RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)]]

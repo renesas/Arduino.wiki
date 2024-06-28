@@ -17,6 +17,12 @@
   * RL78/G22 Arduinoライブラリ: v2.2.0
   * SdFatライブラリ: v2.2.2
 
+  【動作環境3】
+  * ArduinoIDE: v2.3.2
+  * ボード: RL78/G23-128p Fast Prototyping Board
+  * RL78/G23-128p Arduinoライブラリ: v1.0.0
+  * SdFatライブラリ: v2.2.2
+
 # RTCライブラリを用いてタイムスタンプを設定する手順
 * 使用するライブラリのヘッダファイルをインクルードする
 ```*.c

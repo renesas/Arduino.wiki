@@ -3,7 +3,7 @@
 * For basic information such as how to install the Arduino IDE and Arduino libraries, and how to write sketches to the board, see [Quick Start Guide](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Quick%20Start%20Guide).
 
 # Environments and products
-* This page uses the following environments and products for explanations
+* This page uses the following environments and products for explanations.
   * Arduino IDE 2.3.2
   * Arduino Library v2.3.1
   * U8g2 2.34.22 

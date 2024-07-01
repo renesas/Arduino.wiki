@@ -40,8 +40,9 @@
 <img width="369" alt="OpenBoardManeger" src="https://github.com/renesas/Arduino/assets/99001808/fc364324-a65d-4a0d-a74b-dccd6c7b11e7">
 
 * In the text entry box, enter "rl78" and perform a search, then click the Install button.  
-* The compiler, Arduino library for Fast Prototyping Board, and board programming tool are downloaded and installed in Arduino IDE.
 <img width="369" alt="InputBoardManeger" src="https://github.com/renesas/Arduino/assets/99001808/9796787d-e010-44d8-b687-13c330a2083b">
+
+* The compiler, Arduino library for Fast Prototyping Board, and board programming tool are downloaded and installed in Arduino IDE.
 
 # Writing a sketch to make an LED flash at 1.0-second intervals.
 * Select "File" → "Examples" → "01.Basics" → "Blink".  

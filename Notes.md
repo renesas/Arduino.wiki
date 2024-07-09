@@ -50,7 +50,7 @@
   * RL78/G15 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/issues)
 
-## Not change the input settings when analogRead() is called.
+## Not change the input settings when analogRead() is called
 * Applicable product
   * RL78/G24 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues)

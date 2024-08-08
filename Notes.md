@@ -67,3 +67,31 @@
 * Applicable product
   * RL78/G23-64p Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues)
+
+## Some pins cannot be used as transmit pins in SoftwareSerial
+* Applicable product
+  * RL78/G23-64p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues)
+  * RL78/G22 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues)
+
+## Calling pinMode() does not allow for the digital output setting
+* Applicable product
+  * RL78/G24 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues)
+  * RL78/G22 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues)
+
+## Calling digitalRead() does not read the input value
+* Applicable product
+  * RL78/G24 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues)
+  * RL78/G22 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues)
+
+## SCL and SDA cannot be used in pinMode() and digitalRead()
+* Applicable product
+  * RL78/G24 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues)
+  * RL78/G16 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues)

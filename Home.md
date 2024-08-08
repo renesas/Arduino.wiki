@@ -6,6 +6,12 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* Aug 8, 2024 [RL78/G22 Arduino library v.2.3.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.3.0) has been released.
+* Aug 8, 2024 Added the following [notes](notes).
+  * Some pins cannot be used as transmit pins in SoftwareSerial.
+  * Calling pinMode() does not allow for the digital output setting.
+  * Calling digitalRead() does not read the input value.
+  * SCL and SDA cannot be used in pinMode() and digitalRead().
 * Jul 11, 2024 [RL78/G23 Arduino library v.2.3.2](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.2) has been released.
 * Jul 3, 2024 Added the following [notes](notes).
   * LED doesn't blink when using the sample sketch "blink".

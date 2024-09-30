@@ -7,6 +7,8 @@
 
 [[How to drive the board's port output to 3.3V]]
 
+[[Verify/Compile with SdFat and Stepper libraries will result in an error]]
+
 ## RL78/G23-64p Fast Prototyping Board
 [[Cannot write to RL78/G23-64p Fast Prototyping Board correctly]]
 
@@ -16,6 +18,8 @@
 
 [[How to drive the board's port output to 3.3V]]
 
+[[Verify/Compile with SdFat and Stepper libraries will result in an error]]
+
 ## RL78/G22 Fast Prototyping Board
 
 [[Cannot write to RL78G22 Fast Prototyping Board correctly]]
@@ -23,6 +27,8 @@
 [[How-to-set-timestamps-on-files-handled-by-SdFat]]
 
 [[How to drive the board's port output to 3.3V]]
+
+[[Verify/Compile with SdFat and Stepper libraries will result in an error]]
 
 ## RL78/G16 Fast Prototyping Board
 

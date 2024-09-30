@@ -70,6 +70,8 @@
 
 ## Some pins cannot be used as transmit pins in SoftwareSerial
 * Applicable product
+  * RL78/G23-128p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues)
   * RL78/G23-64p Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues)
   * RL78/G22 Fast Prototyping Board Arduino Library

@@ -8,7 +8,7 @@ Welcome to the Arduino wiki!
 # Topics
 * Oct 31, 2024 [RL78/G23-64p Arduino library v.2.4.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.4.0) has been released.
 * Oct 31, 2024 [RL78/G22 Arduino library v.2.4.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.4.0) has been released.
-* Oct 31, 2024 [RL78/G15 Arduino library v.1.2.1](https://github.com/renesas/ArduinoCore-rl78g15_fpb/releases/tag/rl78-1.2.1) has been released.
+* Oct 31, 2024 [RL78/G15 Arduino library v.1.2.1](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/tag/rl78-1.2.1) has been released.
 * Oct 31, 2024 Added the following [notes](notes).
   * Verify/Compile with Trigonometric functions  library will result in an error.
 * Sep 30, 2024 [RL78/G23-128p Arduino library v.1.1.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.1.0) has been released.

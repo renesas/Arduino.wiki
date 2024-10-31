@@ -101,4 +101,4 @@
 ## Verify/Compile with Trigonometric functions  library will result in an error
 * Applicable product
   * RL78/G15 Fast Prototyping Board Arduino Library
-[Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb/issues)
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/issues)

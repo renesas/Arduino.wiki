@@ -97,3 +97,8 @@
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues)
   * RL78/G16 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues)
+
+## Verify/Compile with Trigonometric functions  library will result in an error
+* Applicable product
+  * RL78/G15 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb/issues)

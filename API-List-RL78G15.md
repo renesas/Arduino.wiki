@@ -39,12 +39,7 @@
   * map()
   * sqrt()
   * sq()
-### 1-06. Trigonometry
-* Trigonometry
-  * sin()
-  * cos()
-  * tan()
-### 1-07. Bits and Bytes Operation
+### 1-06. Bits and Bytes Operation
 * Bits and Bytes Operation
   * lowByte()
   * highByte()
@@ -53,17 +48,17 @@
   * bitSet()
   * bitClear()
   * bit()
-### 1-08. Random Numbers
+### 1-07. Random Numbers
 * Random Numbers
   * randomSeed()
   * random()
-### 1-09. Interrupt
+### 1-08. Interrupt
 * Interrupt
   * attachInterrupt()
   * detachInterrupt()
   * inturrupts()
   * noInterrupts()
-### 1-10. Hardware serial
+### 1-09. Hardware serial
 * Hardware serial
   * begin()
   * end()

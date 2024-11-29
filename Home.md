@@ -6,30 +6,12 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* Nov 28, 2024 Added "[How to migrate from Arduino IDE to e2 studio](How-to-migrate-from-ArduinoIDE-to-e2studio)"
 * Oct 31, 2024 [RL78/G23-64p Arduino library v.2.4.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.4.0) has been released.
 * Oct 31, 2024 [RL78/G22 Arduino library v.2.4.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.4.0) has been released.
 * Oct 31, 2024 [RL78/G15 Arduino library v.1.2.1](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/tag/rl78-1.2.1) has been released.
 * Oct 31, 2024 Added the following [notes](notes).
   * Verify/Compile with Trigonometric functions  library will result in an error.
-* Sep 30, 2024 [RL78/G23-128p Arduino library v.1.1.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.1.0) has been released.
-* Sep 30, 2024 [RL78/G24 Arduino library v.1.1.0](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/tag/rl78-1.1.0) has been released.
-* Sep 30, 2024 [RL78/G16 Arduino library v.1.1.0](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/tag/rl78-1.1.0) has been released.
-* Sep 30, 2024 Added the following [notes](notes).
-  * Some pins cannot be used as transmit pins in SoftwareSerial.
-* Aug 8, 2024 [RL78/G22 Arduino library v.2.3.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.3.0) has been released.
-* Aug 8, 2024 Added the following [notes](notes).
-  * Some pins cannot be used as transmit pins in SoftwareSerial.
-  * Calling pinMode() does not allow for the digital output setting.
-  * Calling digitalRead() does not read the input value.
-  * SCL and SDA cannot be used in pinMode() and digitalRead().
-* Jul 11, 2024 [RL78/G23 Arduino library v.2.3.2](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.3.2) has been released.
-* Jul 3, 2024 Added the following [notes](notes).
-  * LED doesn't blink when using the sample sketch "blink".
-  * Not change the input settings when analogRead() is called.
-  * PWM waveform is not output when analogWrite() is called.
-* June 28, 2024 [RL78/G23-128p Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.0.0) has been released.
-* May 31, 2024 [RL78/G15 Arduino library v.1.2.0](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/tag/rl78-1.2.0) has been released.
-* Apr 22, 2024 [Sample sketch using RL78/G23-64p FPB and OLED](https://github.com/renesas/Arduino/wiki/RL78-G23-64p-FPB-SSD1309-(Arduino%E2%84%A2-Sketch)) has been released.
 * [Click here](past-history) for past history
 
 # List of Supported Boards
@@ -67,10 +49,9 @@ Note2: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Bo
   * The available Arduino pin numbers differ depending on the board, so refer to “Arduino pin list” under the [Supported Boards](List-of-Supported-Boards) item when creating Arduino sketches.
 * The API List will be expanded further moving forward.
 
-# Detailed Internal Debugging of the Arduino Library
-* You can use e2 studio to carry out detailed internal debugging of the Arduino library.
-  * Refer to the following for instructions on how to proceed.
-    * [Under construction.]
+# If you want to debug a program created with Arduino IDE.
+* Debugger functions such as step execution and checking the value of variables are available using e2 studio.
+  *  Please refer to this page for [How to migrate from Arduino IDE to e2 studio](How-to-migrate-from-ArduinoIDE-to-e2studio)
 
 # Knowledge Base(FAQ)
 * [[Knowledge Base(FAQ)]]

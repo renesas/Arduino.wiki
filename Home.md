@@ -6,6 +6,9 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* Nov 12, 2024 Add the following to the [[Sample sketches]]
+  * RL78/G23 GNSS Data Logger Sample Sketch (Arduino™ Sketch)
+  * RL78/G23 Timer Sample sketch (Arduino™ sketch)
 * Nov 28, 2024 Added "[How to migrate from Arduino IDE to e2 studio](How-to-migrate-from-ArduinoIDE-to-e2studio)"
 * Oct 31, 2024 [RL78/G23-64p Arduino library v.2.4.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.4.0) has been released.
 * Oct 31, 2024 [RL78/G22 Arduino library v.2.4.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.4.0) has been released.

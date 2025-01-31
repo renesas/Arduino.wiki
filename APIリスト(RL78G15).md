@@ -24,7 +24,7 @@
   * noTone()
   * shiftOut()
   * shiftIn()
-  * shitOutEx()
+  * shiftOutEx()
   * pulseIn()
 ### 1-04. Time
 * Time
@@ -78,8 +78,8 @@
   * beginTransmission()
   * endTransmission()
   * write()
+  * availableForWrite()
   * available()
   * read()
+  * peek()
   * setClock()
-  * onReceive()
-  * onRequest()

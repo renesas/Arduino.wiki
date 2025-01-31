@@ -22,13 +22,13 @@
   * noTone()
   * shiftOut()
   * shiftIn()
-  * shitOutEx()
+  * shiftOutEx()
   * pulseIn()
 ### 1-04. Time
 * Time
   * millis()
-  * delay()
   * micros()
+  * delay()
   * delayMicroseconds()
 ### 1-05. Math
 * Math
@@ -36,11 +36,20 @@
   * max()
   * abs()
   * constrain()
+  * map()
   * pow()
   * sqrt()
   * sq()
-  * map()
-### 1-06. Bits and Bytes Operation
+### 1-06. Trigonometry
+* Trigonometry
+  * sin()
+  * cos()
+  * tan()
+### 1-07. Random Numbers
+* Random Numbers
+  * randomSeed()
+  * random()
+### 1-08. Bits and Bytes Operation
 * Bits and Bytes Operation
   * lowByte()
   * highByte()
@@ -49,33 +58,26 @@
   * bitSet()
   * bitClear()
   * bit()
-### 1-07. Random Numbers
-* Random Numbers
-  * randomSeed()
-  * random()
-### 1-08. Interrupt
+### 1-09. Interrupt
 * Interrupt
   * attachInterrupt()
   * detachInterrupt()
   * inturrupts()
   * noInterrupts()
-### 1-09. Hardware serial
+
+### 1-10. Hardware serial
 * Hardware serial
   * begin()
   * end()
   * available()
-  * availableForWrite()
-  * availableForRead()
   * read()
+  * peek()
+  * flush()
   * write()
   * print()
   * println()
-
-### 1-10. Trigonometry
-* Trigonometry
-  * sin()
-  * cos()
-  * tan()
+  * availableForWrite()
+  * availableForRead()
 
 ## 2. Standard Library
 ### 2-1. Wire
@@ -91,8 +93,31 @@
   * peek()
   * setClock()
 
-### 2-2. SoftwareSerial Library
+### 2-2. LiquidCrystal Library
+* LiquidCrystal Library
+  * begin()
+  * clear()
+  * home()
+  * setCursor()
+  * write()
+  * print()
+  * cursor()
+  * noCursor()
+  * blink()
+  * noBlink()
+  * display()
+  * noDisplay()
+  * scrollDisplayLeft()
+  * scrollDisplayRight()
+  * autoscroll()
+  * noAutoscroll()
+  * leftToRight()
+  * rightToLeft()
+  * createChar()
+
+### 2-3. SoftwareSerial Library
 * SoftwareSerial Library
+  * SoftwareSerial()
   * begin()
   * end()
   * available()
@@ -105,3 +130,67 @@
   * listen()
   * isListening()
   * overflow()
+
+### 2-4. Periodic Operation Library
+* Periodic Operation Library
+  * attachIntervalTimerHandler()
+  * detachIntervalTimerHandler()
+  * set()
+  * start()
+  * stop()
+  * attachCyclicHandler()
+  * detachCyclicHandler()
+  
+### 2-5. SPI Library
+* SPI Library
+  * SPISettings()
+  * begin()
+  * beginTransaction()
+  * transfer()
+  * transfer16()
+  * endTransaction()
+  * end()
+  * setBitOrder()
+  * setDataMode()
+  * setClockDivider()
+
+### 2-6. Power Save Library
+* Power Save Library
+  * setPowerManagementMode()
+  * getPowerManagementMode()
+
+### 2-7. RTC Library
+* RTC Library
+  * begin()
+  * end()
+  * setDateTime()
+  * getDateTime()
+  * attachAlarmHandler()
+  * setAlarmTime()
+  * alarmOn()
+  * alarmOff()
+  * attachConstantPeriodHandler ()
+  * constantPeriodOn()
+  * constantPeriodOff()
+
+### 2-8. Servo Library
+* Servo Library
+  * attach()
+  * write()
+  * writeMicroseconds()
+  * read()
+  * attached()
+  * detach()
+
+### 2-9. Stepper Library
+* Stepper Library
+  * Stepper()
+  * setSpeed()
+  * step()
+
+### 2-10. Utility Library
+* Utility Library
+  * softwareReset()
+  * getResetFlag()
+  * readResetFlag()
+  * getTemperature()

@@ -16,12 +16,12 @@
 
   | Fast Prototyping Board | e2 studioのプロジェクト | 動作確認したLLVMコンパイラのバージョン |
   |-------|-------|-------|
-  |RL78/G24|[RL78/G24のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/download/rl78-1.1.0/RL78G24_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
-  |RL78/G23-128p|[RL78/G23-128pのプロジェクト](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/download/rl78-1.1.0/RL78G23_128p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
-  |RL78/G23-64p|[RL78/G23-64pのプロジェクト](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/download/rl78-2.4.0/RL78G23_64p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
-  |RL78/G22|[RL78/G22のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/download/rl78-2.4.0/RL78G22_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
-  |RL78/G16|[RL78/G16のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/download/rl78-1.1.0/RL78G16_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
-  |RL78/G15|[RL78/G15のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/download/rl78-1.2.1/RL78G15_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
+  |RL78/G24|[RL78/G24のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/download/rl78-1.2.0/RL78G24_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
+  |RL78/G23-128p|[RL78/G23-128pのプロジェクト](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/download/rl78-1.2.0/RL78G23_128p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
+  |RL78/G23-64p|[RL78/G23-64pのプロジェクト](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/download/rl78-2.4.1/RL78G23_64p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
+  |RL78/G22|[RL78/G22のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/download/rl78-2.4.1/RL78G22_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
+  |RL78/G16|[RL78/G16のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/download/rl78-1.2.0/RL78G16_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
+  |RL78/G15|[RL78/G15のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/download/rl78-1.2.2/RL78G15_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
 
     *  e2 studioをインストールしていない場合は、下記サイトからダウンロード可能です。  
        *  https://www.renesas.com/ja/software-tool/e-studio#downloads
@@ -35,7 +35,8 @@
     * <img src="./data/a_001_Migration_from_arduinoide_to_e2studio.png" width="350">
 
 # LLVMコンパイラのバージョンを変更する手順
-* インポートしたプロジェクトを右クリックし、[プロパティ] → [設定] → [Toolchain]の順でクリックします。
+* インポートしたプロジェクトを右クリックし、[プロパティ]をクリックしてプロパティウィンドウを表示します。
+* プロパティウィンドウから[C/C++ ビルド] → [設定] → [Toolchain]の順でクリックします。
 * [ツールチェーンの変更]からLLVMコンパイラのバージョンを変更し、[適用して閉じる]をクリックします。
   * <img src="./data/a_002_Migration_from_arduinoide_to_e2studio.png" width="350">
 

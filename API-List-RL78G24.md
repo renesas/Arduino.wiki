@@ -22,7 +22,7 @@
   * noTone()
   * shiftOut()
   * shiftIn()
-  * shitOutEx()
+  * shiftOutEx()
   * pulseIn()
   * pulseInLong()
 ### 1-04. Time
@@ -88,6 +88,200 @@
   * beginTransmission()
   * endTransmission()
   * write()
+  * availableForWrite()
   * available()
   * read()
+  * peek()
   * setClock()
+
+### 2-2. Ethernet Library
+* Ethernet Library
+  * begin()
+  * setRstPin()
+  * setCsPin()
+  * init()
+  * softreset()
+  * hardreset()
+  * maintain()
+  * WoL()
+  * phyMode()
+  * phyState()
+  * link()
+  * linkReport()
+  * speed()
+  * speedReport()
+  * duplex()
+  * duplexReport()
+  * setRtTimeOut()
+  * getRtTimeOut()
+  * setRtCount()
+  * getRtCount()
+  * macAddress()
+  * macAddressReport()
+  * setHostname()
+  * localIP()
+  * subnetMask()
+  * gatewayIP()
+  * dnsServerIP()
+  * IPAddress()
+* Client Library
+  * connected()
+  * connect()
+  * remoteIP()
+  * remoteMAC()
+  * write()
+  * print()
+  * println()
+  * available()
+  * read()
+  * flush()
+  * stop()
+  * peek()
+  * getSocketNumber()
+  * getSocketMode()
+  * setNoDelayedACK()
+  * getNoDelayedACK()
+* Server Library
+  * begin()
+  * available()
+  * write()
+  * print()
+  * println()
+
+### 2-3. LiquidCrystal Library
+* LiquidCrystal Library
+  * begin()
+  * clear()
+  * home()
+  * setCursor()
+  * write()
+  * print()
+  * cursor()
+  * noCursor()
+  * blink()
+  * noBlink()
+  * display()
+  * noDisplay()
+  * scrollDisplayLeft()
+  * scrollDisplayRight()
+  * autoscroll()
+  * noAutoscroll()
+  * leftToRight()
+  * rightToLeft()
+  * createChar()
+
+### 2-4. Firmata Library
+* Firmata Library
+  * begin()
+  * printVersion()
+  * blinkVersion()
+  * printFirmwareVersion()
+  * setFirmwareVersion()
+  * setFirmwareNameAndVersion()
+  * sendAnalog()
+  * sendDigitalPort()
+  * sendString()
+  * sendString()
+  * sendSysex()
+  * write()
+  * available()
+  * processInput()
+  * attach()
+  * detach()
+  * sendValueAsTwo7bitBytes()
+  *.startSysex()
+  * endSysex()
+  * getPinMode()
+  * setPinMode()
+  * getPinState()
+  * setPinState()
+  * disableBlinkVersion()
+  * parse()
+  * isPasingMessage()
+
+### 2-5. SoftwareSerial Library
+* SoftwareSerial Library
+  * SoftwareSerial()
+  * begin()
+  * end()
+  * available()
+  * read()
+  * peek()
+  * flush()
+  * write()
+  * print()
+  * println()
+  * listen()
+  * isListening()
+  * overflow()
+
+### 2-6. Periodic Operation Library
+* Periodic Operation Library
+  * attachIntervalTimerHandler()
+  * detachIntervalTimerHandler()
+  * set()
+  * start()
+  * stop()
+  * attachCyclicHandler()
+  * detachCyclicHandler()
+  
+### 2-7. SPI Library
+* SPI Library
+  * SPISettings()
+  * begin()
+  * beginTransaction()
+  * transfer()
+  * transfer16()
+  * endTransaction()
+  * end()
+  * setBitOrder()
+  * setDataMode()
+  * setClockDivider()
+
+### 2-8. Power Save Library
+* Power Save Library
+  * setPowerManagementMode()
+  * getPowerManagementMode()
+
+### 2-9. RTC Library
+* RTC Library
+  * begin()
+  * end()
+  * setDateTime()
+  * getDateTime()
+  * attachAlarmHandler()
+  * setAlarmTime()
+  * alarmOn()
+  * alarmOff()
+  * attachConstantPeriodHandler ()
+  * constantPeriodOn()
+  * constantPeriodOff()
+
+### 2-10. Servo Library
+* Servo Library
+  * attach()
+  * write()
+  * writeMicroseconds()
+  * read()
+  * attached()
+  * detach()
+
+### 2-11. Stepper Library
+* Stepper Library
+  * Stepper()
+  * setSpeed()
+  * step()
+
+### 2-12. Utility Library
+* Utility Library
+  * softwareReset()
+  * getResetFlag()
+  * readResetFlag()
+  * getTemperature()
+
+### 2-13. SdFat Library
+* SdFat Library
+  * Please refer to the following steps
+    1. Download https://github.com/greiman/SdFat/archive/refs/tags/2.2.2.zip
+    2. After unzip the downloaded file, unzip doc/html.zip
+    3. Open doc/SdFat.html

@@ -25,7 +25,7 @@
   * noTone()
   * shiftOut()
   * shiftIn()
-  * shitOutEx()
+  * shiftOutEx()
   * pulseIn()
 ### 1-04. Time
 * Time

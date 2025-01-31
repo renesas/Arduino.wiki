@@ -102,3 +102,18 @@
 * Applicable product
   * RL78/G15 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/issues)
+
+## Including certain header files causes build errors due to duplicate functions
+* Applicable product
+  * RL78/G24 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues)
+  * RL78/G23-128p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues)
+  * RL78/G23-64p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues)
+  * RL78/G22 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues)
+  * RL78/G16 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues)
+  * RL78/G15 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/issues)

@@ -24,7 +24,7 @@
   * noTone()
   * shiftOut()
   * shiftIn()
-  * shitOutEx()
+  * shiftOutEx()
   * pulseIn()
   * pulseInLong()
 ### 1-04. Time
@@ -90,8 +90,10 @@
   * beginTransmission()
   * endTransmission()
   * write()
+  * availableForWrite()
   * available()
   * read()
+  * peek()
   * setClock()
 
 ### 2-2. Ethernet Library
@@ -205,7 +207,7 @@
   * transfer16()
   * endTransaction()
   * end()
-  * setBitOrdernd()
+  * setBitOrder()
   * setDataMode()
   * setClockDivider()
 

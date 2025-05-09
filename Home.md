@@ -6,6 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* May 9, 2025 [RL78/G22 Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.5.0)has been released.
 * Jan 31, 2025 [RL78/G24 Arduino library v.1.2.0](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/tag/rl78-1.2.0) has been released.
 * Jan 31, 2025 [RL78/G23-128p Arduino library v.1.2.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.2.0) has been released.
 * Jan 31, 2025 [RL78/G23-64p Arduino library v.2.4.1](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.4.1) has been released.

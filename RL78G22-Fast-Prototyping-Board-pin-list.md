@@ -24,8 +24,8 @@
 |          P15          |         13       |               13                |        〇        |     〇      |    〇     |     -      |     -      |  -   |     -       |    -     |    SCK   |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
 |          P62          |        -         |               14                |        -         |     〇      |    -      |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    | LED1 |      -       |
 |          P63          |        -         |               15                |        -         |     〇      |    -      |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    | LED2 |      -       |
-|          P75          |        -         |               16                |        -         |     〇      |    〇     |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
-|          P74          |        -         |               17                |        -         |     〇      |    〇     |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
+|          P75          |        -         |               16                |        -         |     〇      |    〇     |     -      |     -      |  -   |     -       |   SCL1   |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
+|          P74          |        -         |               17                |        -         |     〇      |    〇     |     -      |     -      |  -   |     -       |   SDA1   |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
 |          P73          |        -         |               18                |        -         |     〇      |    〇     |     -      |     -      |  -   |     -       |    -     |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
 |          P72          |        -         |               19                |        -         |     〇      |    〇     |     -      |     -      |  -   |   TxDA0     |    -     |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
 |          P71          |        -         |               20                |        -         |     〇      |    〇     |     -      |     -      |  -   |   RxDA0     |    -     |    -     |     -     |  -   |    〇   |    〇   |    〇    |   〇   |   〇    |  -   |      -       |
@@ -73,7 +73,7 @@
 |  3   | PWM             | 4 PWM output pins(※3)                                                        |
 |  4   | Serial(UART)    | 4 Serial(UART) channels(※1)(※2)                                             |
 |  5   | SoftwareSerial  | 4 RX pins / 31 TX pins                                                        |
-|  6   | Wire(I2C)       | 1 Wire(I2C) channel                                                           |
+|  6   | Wire(I2C)       | 2 Wire(I2C) channel                                                           |
 |  7   | SPI             | 1 SPI channel(※2)                                                            |
 |  8   | Interrupt       | 4 Interrupt pins                                                              |
 |  9   | Tone            | 4 Tone output pins(※3)                                                       |
@@ -177,12 +177,13 @@ val =analogRead(A0);
 | 2, 3, 10, 32 | 0-7, 9-25, 28, 29, 33, 34, 38, 39 | -    |
 
 ### 2-6. Wire(I2C)
-* The RL78/G22 Fast Prototyping Board has 1 wire (I2C) channel.
+* The RL78/G22 Fast Prototyping Board has 2 wire (I2C) channel.
 * The pin assignments of the channels are as follows.
 
-| Channel | Data pin | Clock pin | memo                          |
-| ------- | -------- | --------- | ----------------------------- |
-| Wire    | 37(SDA)  | 36(SCL)   | -                             |
+| Channel  | Data pin  | Clock pin  | memo                          |
+| -------  | --------  | ---------  | ----------------------------- |
+| Wire    | 37(SDA0)  | 36(SCL0)   | -                             |
+| Wire1    | 17(SDA1)  | 16(SCL1)   | Connected to Pmod1 I/F.                             |
 
 ### 2-7. SPI
 * The RL78/G22 Fast Prototyping Board has 1 SPI channel.

@@ -1,20 +1,20 @@
 # 概要
-* Arduino IDEではステップ実行や任意の変数の値を確認するなどのデバッガ機能を使用できませんが、e2 studioに移行することでデバッガ機能を使用可能です。
-* 本ガイドではArduino IDEからe2 studioに移行し、デバッガを起動する方法を解説します。
+* Arduino IDEではステップ実行や任意の変数の値を確認するなどのデバッガ機能を使用できませんが、e<sup>2</sup> studioに移行することでデバッガ機能を使用可能です。
+* 本ガイドではArduino IDEからe<sup>2</sup> studioに移行し、デバッガを起動する方法を解説します。
 
 # 動作環境
 * 本ガイド作成時の動作環境を以下に示す。
-  * e2 studio : 2024-10
+  * e<sup>2</sup> studio : 2024-10
   * Arduino IDE : v2.3.3
   * LLVMコンパイラ : 17.0.1.202406
   * RL78/G23 Arduinoライブラリ : v2.4.0
   * SdFatライブラリ : v2.2.2
   * Stepperライブラリ : v1.1.3
 
-# e2 studioで作られたプロジェクトのダウンロード手順
+# e<sup>2</sup> studioで作られたプロジェクトのダウンロード手順
 * 下記からArduino IDEに対応しているFast Prototyping Boardのプロジェクトをダウンロードしてください。  
 
-  | Fast Prototyping Board | e2 studioのプロジェクト | 動作確認したLLVMコンパイラのバージョン |
+  | Fast Prototyping Board | e<sup>2</sup> studioのプロジェクト | 動作確認したLLVMコンパイラのバージョン |
   |-------|-------|-------|
   |RL78/G24|[RL78/G24のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/download/rl78-1.2.0/RL78G24_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
   |RL78/G23-128p|[RL78/G23-128pのプロジェクト](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/download/rl78-1.2.0/RL78G23_128p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
@@ -23,14 +23,14 @@
   |RL78/G16|[RL78/G16のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/download/rl78-1.2.0/RL78G16_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
   |RL78/G15|[RL78/G15のプロジェクト](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/download/rl78-1.2.2/RL78G15_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
 
-    *  e2 studioをインストールしていない場合は、下記サイトからダウンロード可能です。  
+    *  e<sup>2</sup> studioをインストールしていない場合は、下記サイトからダウンロード可能です。  
        *  https://www.renesas.com/ja/software-tool/e-studio#downloads
 
     *  動作確認したバージョンのLLVMコンパイラをインストールしていない場合は、下記サイトからダウンロード可能です。  
        *  https://llvm-gcc-renesas.com/ja/rl78/rl78-download-toolchains/
 
 # ダウンロードしたプロジェクトをインポートする手順
-* e2 studioのメニューバーから[ファイル] → [インポート] → [既存プロジェクトをワークスペースへ] → [次へ(N)>] の順でクリックしてください。
+* e<sup>2</sup> studioのメニューバーから[ファイル] → [インポート] → [既存プロジェクトをワークスペースへ] → [次へ(N)>] の順でクリックしてください。
 * [アーカイブ・ファイルの選択(A):]に切り替え、[参照(R)]をクリックし、ダウンロードしたプロジェクトを開いた後、[終了(F)]をクリックすることでプロジェクトをインポートします。
     * <img src="./data/a_001_Migration_from_arduinoide_to_e2studio.png" width="350">
 

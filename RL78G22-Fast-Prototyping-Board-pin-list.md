@@ -73,7 +73,7 @@
 |  3   | PWM             | 4 PWM output pins(※3)                                                        |
 |  4   | Serial(UART)    | 4 Serial(UART) channels(※1)(※2)                                             |
 |  5   | SoftwareSerial  | 4 RX pins / 31 TX pins                                                        |
-|  6   | Wire(I2C)       | 2 Wire(I2C) channel                                                           |
+|  6   | Wire(I2C)       | 2 Wire(I2C) channels                                                           |
 |  7   | SPI             | 1 SPI channel(※2)                                                            |
 |  8   | Interrupt       | 4 Interrupt pins                                                              |
 |  9   | Tone            | 4 Tone output pins(※3)                                                       |
@@ -177,7 +177,7 @@ val =analogRead(A0);
 | 2, 3, 10, 32 | 0-7, 9-25, 28, 29, 33, 34, 38, 39 | -    |
 
 ### 2-6. Wire(I2C)
-* The RL78/G22 Fast Prototyping Board has 2 wire (I2C) channel.
+* The RL78/G22 Fast Prototyping Board has 2 wire (I2C) channels.
 * The pin assignments of the channels are as follows.
 
 | Channel  | Data pin  | Clock pin  | memo                          |

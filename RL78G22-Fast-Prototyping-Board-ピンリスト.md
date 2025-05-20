@@ -73,7 +73,7 @@
 |  3   | PWM             | 4 PWM output pins(※3)                                                        |
 |  4   | Serial(UART)    | 4 Serial(UART) channels(※1)(※2)                                             |
 |  5   | SoftwareSerial  | 4 RX pins / 31 TX pins                                                        |
-|  6   | Wire(I2C)       | 2 Wire(I2C) channel                                                           |
+|  6   | Wire(I2C)       | 2 Wire(I2C) channels                                                           |
 |  7   | SPI             | 1 SPI channel(※2)                                                            |
 |  8   | Interrupt       | 4 Interrupt pins                                                              |
 |  9   | Tone            | 4 Tone output pins(※3)                                                       |

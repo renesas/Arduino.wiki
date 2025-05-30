@@ -85,6 +85,7 @@
 * The RL78/G15 Fast Prototyping Board has 3 analog input pins.
 * Analog input signals are A/D converted and the resulting digital values are returned.
 * To use analog input, use analogRead() to specify the analog pin name and read the data.
+* analogReference(INTERNAL) and analogReference(EXTERNAL) is not supported.
 
 #### <Example>
 * Use A0 pin 
@@ -103,6 +104,7 @@ val =analogRead(A0);
 * The RL78/G15 Fast Prototyping Board has 1 PWM output pin.
 * To use PWM output, use analogWrite() to specify the pin name and duty, and generate PWM output.
 * To change the PWM output pulse frequency, use analogWriteFrequency() to set the frequency, then use analogWrite() to generate PWM output.
+* The range of frequencies that can be set with analogWriteFrequency() is 500 Hz to 8 MHz, and analogWrite() cannot control the duty ratio in detail at high frequencies.
 * The pin corresponding to PWM output are as follows.
 
 | PWM output pin | memo |
@@ -139,6 +141,7 @@ val =analogRead(A0);
 
 ### 2-7. Tone
 * The RL78/G15 Fast Prototyping Board has 3 tone output pins.
+* The range of frequencies that can be set with Tone() is from 500 Hz to 65535 Hz.
 * The correspondences between tone outputs and pins are as follows.
 
 | Tone output pin | memo |
@@ -147,6 +150,9 @@ val =analogRead(A0);
 
 ### 2-8. PulseIn
 * The RL78/G15 Fast Prototyping Board has 1 pulse input pin corresponding to pulseIn().
+* The default time before timeout is 65535 us and can be set from 2 us to 65535 us.
+* Measurable pulse length is 1 us to 131072 us.
+* Pulse measurement is not available when interrupt processing is disabled.
 * The pin corresponding to pulseIn() are as follows.
 
 | Pulse input pin | memo |
@@ -162,8 +168,8 @@ val =analogRead(A0);
 | 0, 1, 3, 4, 7, 13-16, 18, 19 | 0-4, 7, 13-16, 18, 19 | -    |
 
 ### 2-10. ShiftOut
-* The RL78/G15 Fast Prototyping Board has 11 clock output pins and 11 data output pins corresponding to shiftOut().
-* The pins corresponding to shiftOut() are as follows.
+* The RL78/G15 Fast Prototyping Board has 11 clock output pins and 11 data output pins corresponding to shiftOut() and shiftOutEx().
+* The pins corresponding to shiftOut() and shiftOutEx() are as follows.
 
 | Clock pin        | Data pin         | memo |
 | ---------------------------- | ---------------------------- | ---- |

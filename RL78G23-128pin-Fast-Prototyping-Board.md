@@ -154,12 +154,13 @@
 |  8   |     Interrupt     |          9 Interrupt pins               |
 |  9   | Tone              | 12 Tone output pins(※6)(※8)                                                    |
 |  10  | PulseIn           | 111 Pulse input pins                                                             |
-|  11  | ShiftIn           | 107 Clock output pins / 111 Data input pins                                      |
-|  12  | ShiftOut          | 107 Clock output pins / 107 Data output pins                                     |
-|  13  | Servo             | 107 Servo output pins(※7)(※8)                                                  |
-|  14  | Stepper           | 107 Stepper output pins                                                          |
-|  15  | LED               | 2 on Board LED (pin 31 and pin 32)(※9)                                          |
-|  16  | User Switch       | 1 on Board User Switch (pin 61)(※10)                                            |
+|  11  | PulseInLong       | 111 Pulse input pins                                                             |
+|  12  | ShiftIn           | 107 Clock output pins / 111 Data input pins                                      |
+|  13  | ShiftOut          | 107 Clock output pins / 107 Data output pins                                     |
+|  14  | Servo             | 107 Servo output pins(※7)(※8)                                                  |
+|  15  | Stepper           | 107 Stepper output pins                                                          |
+|  16  | LED               | 2 on Board LED (pin 31 and pin 32)(※9)                                          |
+|  17  | User Switch       | 1 on Board User Switch (pin 61)(※10)                                            |
 
 * (※1)  Serial(RxD0, TxD0) connects to a Micro-USB connector via a USB-serial converter.
 * (※2)  Serial cannot be used simultaneously with the Wire3 channel. 
@@ -171,6 +172,15 @@
 * (※8) If there are more than 25 pins using Servo, simultaneous use of Servo/Tone using pin 2 is not possible.
 * (※9)  LED1 (pin 31) and LED2 (pin 32) are pulled up on the circuit.
 * (※10) User Switch (pin 61) is pulled up on the circuit.
+* Maximum number of functions that can be registered with attachCyclicHandler() is 8.
+* RTC and snooze mode cannot be used simultaneously.
+* The combination of reset factors and return values obtained by getResetFlag() are as follows.
+
+  | Reset factor                      | Rutern value | memo                                                                                                     |
+  | --------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------- |
+  | External reset or Power on reset  | 0x00         | -                                                                                                        |
+  | Low voltage detection             | 0x01         | The voltage detection level is 1.65 V on the falling edge and 1.69 V on the rising edge.                 |
+  | Illegal instruction               | 0x80         | -                                                                                                        |
 
 * Refer to the following link for reference on the various functions.
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
@@ -212,6 +222,7 @@
 * Analog input signals are A/D converted and the resulting digital values are returned.
 * To use analog input, use analogRead() to specify the analog pin name and read the data.
 * The reference voltage used for analog input is 5V by default. When analogReference(INTERNAL) is called, the reference voltage is the internal reference voltage (1.48V).
+* analogReference(EXTERNAL) is not supported.
 
 #### <Example>
 * Use A0 pin
@@ -230,6 +241,7 @@ val =analogRead(A0);
 * The RL78/G23-128p Fast Prototyping Board has 11 PWM output pins.
 * To use PWM output, use analogWrite() to specify the pin name and duty, and generate PWM output.
 * To change the PWM output pulse frequency, use analogWriteFrequency() to set the frequency, then use analogWrite() to generate PWM output.
+* The range of frequencies that can be set with analogWriteFrequency() is 500 Hz to 8 MHz, and analogWrite() cannot control the duty ratio in detail at high frequencies.
 * The pins corresponding to PWM output are as follows.
 
 | PWM output pin | memo |
@@ -247,12 +259,14 @@ val =analogRead(A0);
 | Serial  | 40           | 41          | Serial  cannot be used simultaneously with the Wire3 channel. Connect to Micro USB port via USB-Serial Converter when J17 is open-circuit. |
 | Serial1 | 1            | 0           | -                                                                           |
 | Serial2 | 18           | 19          | Serial2 cannot be used simultaneously with the Wire2 channel.                                                                              |
-| Serial3 | 16           | 17          | Serial3 cannot be used simultaneously with the Wire4 channel.                                                                              |
-| Serial4 | 14           | 15          | Serial4 cannot be used simultaneously with the SPI channel.                 |
+| Serial3 | 16           | 17          | Connected to Pmod1 I/F. Serial3 cannot be used simultaneously with the Wire4 channel.                                                      |
+| Serial4 | 14           | 15          | Connected to Pmod1 I/F. Serial4 cannot be used simultaneously with the SPI channel.                                                        |
 | Serial5 | 102          | 101         | Connected to Grove5 I/F.                                                                                                                   |
 
 ### 2-5. SoftwareSerial
 * The RL78/G23-128p Fast Prototyping Board has 9 RX pins and 107 TX pins for SoftwareSerial.
+* The receive buffer size is 256 bytes.
+* The baud rates that can be set are 4800, 9600, 19200, 38400, 57600, and 115200 bps.
 * The pins corresponding to SoftwareSerial are listed below.
 
 | RX pin                  | TX pin                                               | memo |
@@ -273,6 +287,7 @@ val =analogRead(A0);
 
 ### 2-7. SPI
 * The RL78/G23-128p Fast Prototyping Board has one SPI channel.
+* The configurable clock frequency range is 125 kHz to 8 MHz.
 * The pin assignment of the channel is as follows.
 
 | Channel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                                        |
@@ -297,6 +312,7 @@ val =analogRead(A0);
 
 ### 2-9. Tone
 * The RL78/G23-128p Fast Prototyping Board has 12 tone output pins.
+* The range of frequencies that can be set with Tone() is from 500 Hz to 65535 Hz.
 * The correspondences between tone outputs and pins are as follows.
 
 | Tone output pin | memo |
@@ -305,13 +321,25 @@ val =analogRead(A0);
 
 ### 2-10. PulseIn
 * The RL78/G23-128p Fast Prototyping Board has 111 pulse input pins corresponding to pulseIn().
+* The default time until timeout is 1 second and can be set in the range of unsigned long type.
+* If measurement is made while using functions with interrupts such as HardwareSerial, the error with the actual pulse width may be large.
 * The pins corresponding to pulseIn() are as follows.
 
 | Pulse input pin                                  | memo |
 | ----------------------------------------- | ---- |
 | 0-21, 23, 25-29, 31-56, 59, 61-71, 74-118 | -    |
 
-### 2-11. ShiftIn
+### 2-11. PulseInLong
+* The RL78/G23-128p Fast Prototyping Board has 111 pulse input pins corresponding to pulseInLong().
+* The time until timeout is set to 1 second by default, within the range of unsigned long type.
+* Pulse measurement is not available when interrupt processing is disabled.
+* The pins corresponding to pulseInLong() are as follows.
+
+| Pulse input pin                           | memo |
+| ----------------------------------------- | ---- |
+| 0-21, 23, 25-29, 31-56, 59, 61-71, 74-118 | -    |
+
+### 2-12. ShiftIn
 * The RL78/G23-128p Fast Prototyping Board has 107 clock output pins and 111 data input pins corresponding to shiftIn().
 * The pins corresponding to shiftIn() are as follows.
 
@@ -319,23 +347,24 @@ val =analogRead(A0);
 | ---------------------------------------------------- | ------------------------------------------ | ---- |
 | 0-19, 23, 25-29, 31-56, 58, 59, 62-71, 74-89, 92-118 | 0-21, 23, 25-29, 31-56, 59, 61-71, 74-118  | -    |
 
-### 2-12. ShiftOut
-* The RL78/G23-128p Fast Prototyping Board has 107 clock output pins and 107 data output pins corresponding to shiftOut().
-* The pins corresponding to shiftOut() are as follows.
+### 2-13. ShiftOut
+* The RL78/G23-128p Fast Prototyping Board has 107 clock output pins and 107 data output pins corresponding to shiftOut() and shiftOutEx().
+* The pins corresponding to shiftOut() and shiftOutEx() are as follows.
 
 | Clock pin                                            | Data pin                                              | memo |
 | ---------------------------------------------------- | ----------------------------------------------------- | ---- |
 | 0-19, 23, 25-29, 31-56, 58, 59, 62-71, 74-89, 92-118 | 0-19, 23, 25-29, 31-56, 58, 59, 62-71, 74-89, 92-118  | -    |
 
-### 2-13. Servo
+### 2-14. Servo
 * The RL78/G23-128p Fast Prototyping Board has 107 Servo output pins.
+* The number of pins that can be used simultaneously is limited to 36.
 * The correspondences between Servo output pins are as follows.
 
 | Servo output pin                                     | memo |
 | ---------------------------------------------------- | ---- |
 | 0-19, 23, 25-29, 31-56, 58, 59, 62-71, 74-89, 92-118 | -    |
 
-### 2-14. Stepper
+### 2-15. Stepper
 * The RL78/G23-128p Fast Prototyping Board has 107 Stepper output pins.
 * The correspondences between Stepper output pins are as follows.
 
@@ -343,7 +372,7 @@ val =analogRead(A0);
 | ---------------------------------------------------- | ---- |
 | 0-19, 23, 25-29, 31-56, 58, 59, 62-71, 74-89, 92-118 | -    |
 
-### 2-15. LED
+### 2-16. LED
 * The RL78/G23-128p Fast Prototyping Board has two LEDs mounted on it.
 * The pins connected to the LEDs are as follows.
 
@@ -352,7 +381,7 @@ val =analogRead(A0);
 | LED1 | 31   | -    |
 | LED2 | 32   | -    |
 
-### 2-16. User Switch
+### 2-17. User Switch
 * The RL78/G23-128p Fast Prototyping Board has one user switch.
 * The pin connected to the user switch is as follows.
 

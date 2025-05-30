@@ -62,6 +62,15 @@
 * (※1) Serial(RxD0, TxD0) connects to a USB Type-C connector via a USB-serial converter.   
 * (※2) LED1 (pin 16) and LED2 (pin 18) are pulled up on the circuit.
 * (※3) User Switch (pin 15) is pulled up on the circuit.
+* Maximum number of functions that can be registered with attachCyclicHandler() is 4.
+* setPowerManagementMode(PM_SNOOZE_MODE) is not supported.
+* The combination of reset factors and return values obtained by getResetFlag() are as follows.
+
+  | Reset factor                      | Rutern value | memo                                                                                                     |
+  | --------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------- |
+  | External reset or Power on reset  | 0x00         | -                                                                                                        |
+  | Low voltage detection             | 0x01         | The voltage detection level is 2.11 V on the falling edge and 2.16 V on the rising edge.                 |
+  | Illegal instruction               | 0x80         | -                                                                                                        |
 
 * Refer to the following link for reference on the various functions.
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
@@ -102,6 +111,7 @@
 * The RL78/G16 Fast Prototyping Board has 1 analog input pin.
 * Analog input signals are A/D converted and the resulting digital values are returned.
 * To use analog input, use analogRead() to specify the analog pin name and read the data.
+* analogReference(INTERNAL) and analogReference(EXTERNAL) is not supported.
 
 #### <Example>
 * Use A0 pin 
@@ -120,6 +130,7 @@ val =analogRead(A0);
 * The RL78/G16 Fast Prototyping Board has 2 PWM output pins.
 * To use PWM output, use analogWrite() to specify the pin name and duty, and generate PWM output.
 * To change the PWM output pulse frequency, use analogWriteFrequency() to set the frequency, then use analogWrite() to generate PWM output.
+* The range of frequencies that can be set with analogWriteFrequency() is 500 Hz to 8 MHz, and analogWrite() cannot control the duty ratio in detail at high frequencies.
 * The pins corresponding to PWM output are as follows.
 
 | PWM output pin | memo |
@@ -138,6 +149,8 @@ val =analogRead(A0);
 
 ### 2-5. SoftwareSerial
 * The RL78/G16 Fast Prototyping Board has 7 RX pins and 18 TX pins for SoftwareSerial.
+* The receive buffer size is 32 bytes.
+* The baud rates that can be set are 2400, 4800, 9600, 19200, 38400, and 57600 bps.
 * The pins corresponding to SoftwareSerial are listed below.
 
 | RX pin             | TX pin                   | memo |
@@ -154,6 +167,7 @@ val =analogRead(A0);
 
 ### 2-7. SPI
 * The RL78/G16 Fast Prototyping Board has 1 SPI channel.
+* The configurable clock frequency range is 62500 kHz to 4 MHz.
 * The pin assignment of the channel is as follows.
 
 | Channel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo  |
@@ -176,6 +190,7 @@ val =analogRead(A0);
 
 ### 2-9. Tone
 * The RL78/G16 Fast Prototyping Board has 3 tone output pins.
+* The range of frequencies that can be set with Tone() is from 500 Hz to 65535 Hz.
 * The correspondences between tone outputs and pins are as follows.
 
 | Tone output pin | memo |
@@ -184,6 +199,9 @@ val =analogRead(A0);
 
 ### 2-10. PulseIn
 * The RL78/G16 Fast Prototyping Board has 2 pulse input pins corresponding to pulseIn().
+* The default time before timeout is 65535 us and can be set from 2 us to 65535 us.
+* Measurable pulse length is 1 us to 131072 us.
+* Pulse measurement is not available when interrupt processing is disabled.
 * The pins corresponding to pulseIn() are as follows.
 
 | Pulse input pin | memo |
@@ -199,8 +217,8 @@ val =analogRead(A0);
 | 0-6, 8, 11-14, 16-20, 23 | 0-6, 8, 11-23 | -    |
 
 ### 2-12. ShiftOut
-* The RL78/G16 Fast Prototyping Board has 18 clock output pins and 18 data output pins corresponding to shiftOut().
-* The pins corresponding to shiftOut() are as follows.
+* The RL78/G16 Fast Prototyping Board has 18 clock output pins and 18 data output pins corresponding to shiftOut() and shiftOutEx().
+* The pins corresponding to shiftOut() and shiftOutEx() are as follows.
 
 | Clock pin        | Data pin         | memo |
 | ------------------------ | ------------------------ | ---- |
@@ -208,6 +226,7 @@ val =analogRead(A0);
 
 ### 2-13. Servo
 * The RL78/G16 Fast Prototyping Board has 18 Servo output pins.
+* The number of pins that can be used simultaneously is limited to 12.
 * The correspondences between Servo output pins are as follows.
 
 | Servo output pin          | memo |

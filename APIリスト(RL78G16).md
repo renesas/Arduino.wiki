@@ -94,9 +94,11 @@
   * read()
   * peek()
   * setClock()
+  * flush()
 
 ### 2-2. LiquidCrystal Library
 * LiquidCrystal Library
+  * LiquidCrystal()
   * begin()
   * clear()
   * home()
@@ -194,5 +196,4 @@
 * Utility Library
   * softwareReset()
   * getResetFlag()
-  * readResetFlag()
   * getTemperature()

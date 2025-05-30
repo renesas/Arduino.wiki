@@ -93,9 +93,13 @@
   * read()
   * peek()
   * setClock()
+  * flush()
 
 ### 2-2. Ethernet Library
 * Ethernet Library
+  * EthernetClient()
+  * if (client)
+  * EthernetServer()
   * begin()
   * setRstPin()
   * setCsPin()
@@ -150,6 +154,7 @@
 
 ### 2-3. LiquidCrystal Library
 * LiquidCrystal Library
+  * LiquidCrystal()
   * begin()
   * clear()
   * home()
@@ -247,7 +252,6 @@
 * Utility Library
   * softwareReset()
   * getResetFlag()
-  * readResetFlag()
   * getTemperature()
 
 ### 2-12. SdFat Library

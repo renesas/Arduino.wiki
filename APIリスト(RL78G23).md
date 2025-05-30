@@ -95,9 +95,13 @@
   * read()
   * peek()
   * setClock()
+  * flush()
 
 ### 2-2. Ethernet Library
 * Ethernet Library
+  * EthernetClient()
+  * if (client)
+  * EthernetServer()
   * begin()
   * setRstPin()
   * setCsPin()
@@ -152,6 +156,7 @@
 
 ### 2-3. LiquidCrystal Library
 * LiquidCrystal Library
+  * LiquidCrystal()
   * begin()
   * clear()
   * home()
@@ -191,7 +196,7 @@
   * attach()
   * detach()
   * sendValueAsTwo7bitBytes()
-  *.startSysex()
+  * startSysex()
   * endSysex()
   * getPinMode()
   * setPinMode()
@@ -278,7 +283,6 @@
 * Utility Library
   * softwareReset()
   * getResetFlag()
-  * readResetFlag()
   * getTemperature()
 
 ### 2-13. SdFat Library
@@ -287,3 +291,16 @@
     1. https://github.com/greiman/SdFat/archive/refs/tags/2.2.2.zip をダウンロードする
     2. ダウンロードしたファイルを解凍後、doc/html.zipを解凍する
     3. doc/SdFat.htmlを開く
+
+
+## 3. Digital Port用マクロ
+* 各マクロのリファレンスは[Digital Port用マクロ Reference](デジタルポート用のマクロ)を参照ください。
+  * digitalPinToPort()
+  * digitalPinToBitMask()
+  * portOutputRegister()
+  * portInputRegister()
+  * portModeRegister()
+
+
+
+

@@ -78,18 +78,28 @@
 |  8   | Interrupt       | 4 Interrupt pins                                                              |
 |  9   | Tone            | 4 Tone output pins(※3)                                                       |
 |  10  | PulseIn         | 33 Pulse Input pins                                                           |
-|  11  | ShiftIn         | 31 Clock output pins / 33 Data input pins                                     |
-|  12  | ShiftOut        | 31 Clock output pins / 31 Data output pins                                    |
-|  13  | Servo           | 31 Servo output pins                                                          |
-|  14  | Stepper         | 31 Stepper output pins                                                        |
-|  15  | LED             | 2 on Board LED (pin 14 and pin 15)(※4)                                       |
-|  16  | User Switch     | 1 on Board User Switch (pin 32)(※5)                                          |
+|  11  | PulseInLong     | 33 Pulse Input pins                                                           |
+|  12  | ShiftIn         | 31 Clock output pins / 33 Data input pins                                     |
+|  13  | ShiftOut        | 31 Clock output pins / 31 Data output pins                                    |
+|  14  | Servo           | 31 Servo output pins                                                          |
+|  15  | Stepper         | 31 Stepper output pins                                                        |
+|  16  | LED             | 2 on Board LED (pin 14 and pin 15)(※4)                                       |
+|  17  | User Switch     | 1 on Board User Switch (pin 32)(※5)                                          |
 
 * (※1) Serial(RxD0, TxD0)はUSB-シリアル変換器を介してMicro-USBコネクタに接続
 * (※2) Serial2とSPIは同時使用不可
 * (※3) PWMとToneは同時使用不可
 * (※4) LED1 (pin 14) and LED2 (pin 15) は回路上でプルアップされている。
 * (※5) User Switch (pin 32) は回路上でプルアップされている。
+* attachCyclicHandler()で登録可能な関数の上限数は8個
+* RTCとスヌーズモードは同時使用不可
+* getResetFlag()で取得できるリセット要因と戻り値の組み合わせを以下に示す。
+
+  | Reset factor                      | Rutern value | memo                                                                                                     |
+  | --------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------- |
+  | External reset or Power on reset  | 0x00         | -                                                                                                        |
+  | Low voltage detection             | 0x01         | The voltage detection level is 1.65 V on the falling edge and 1.69 V on the rising edge.                 |
+  | Illegal instruction               | 0x80         | -                                                                                                        |
 
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
@@ -132,6 +142,7 @@
 * 入力されたアナログ信号をAD変換し結果としてデジタル値を返す。
 * アナログ入力を使用する場合analogRead()でアナログピン名を指定しデータを読み取る。
 * アナログ入力に使用される参照電圧はデフォルトで5Vである。analogReference(INTERNAL)を呼び出すと参照電圧は内部基準電圧(1.48V)となる。
+* analogReference(EXTERNAL)は非対応である。
 
 #### <Example>
 *  A0 ピンを使用する
@@ -149,7 +160,8 @@ val =analogRead(A0);
 ### 2-3. PWM
 * RL78/G22 Fast Prototyping Boardは4本のPWM出力ピンを持つ。
 * PWM出力を使用する場合analogWrite()でピン名、デューティを指定しPWM出力を行う。
-* PWM出力パルスの周波数を変更する場合はanaglogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* PWM出力パルスの周波数を変更する場合はanalogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* analogWriteFrequency()で設定可能な周波数の範囲は500Hzから8MHzであり、高い周波数ではanalogWrite()で細かいデューティー比の制御ができない。
 * PWM出力に対応するピンを以下に示す。
 
 | PWM output pin | memo |
@@ -171,6 +183,8 @@ val =analogRead(A0);
 
 ### 2-5. SoftwareSerial
 * RL78/G22 Fast Prototyping BoardはSoftwareSerialのRX pinを4本、TX pin を31本持つ。
+* 受信バッファサイズは256バイトである。
+* 設定可能なボーレートは4800, 9600, 19200, 38400, 57600, 115200bpsである。
 * SoftwareSerialに対応するピンを以下に示す。
 
 | RX pin       | TX pin                            | memo |
@@ -186,8 +200,10 @@ val =analogRead(A0);
 | Wire    | 37(SDA0)  | 36(SCL0)   | -                             |
 | Wire1    | 17(SDA1)  | 16(SCL1)   | Connected to Pmod1 I/F.                             |
 
+
 ### 2-7. SPI
 * RL78/G22 Fast Prototyping BoardはSPIを1チャネル持つ。
+* 設定可能なクロック周波数の範囲は125kHzから8MHzである。
 * 各チャネルのピン割り当てを以下に示す。
 
 | Channel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                                        |
@@ -207,6 +223,7 @@ val =analogRead(A0);
 
 ### 2-9. Tone
 * RL78/G22 Fast Prototyping Boardはtone出力ピンを4本持つ。
+* Tone()で設定可能な周波数の範囲は500Hzから65535Hzである。
 * Tone出力に対応するピンを以下に示す。
 
 | Tone output pin | memo |
@@ -215,13 +232,25 @@ val =analogRead(A0);
 
 ### 2-10. PulseIn
 * RL78/G22 Fast Prototyping BoardはpulseIn()に対応するPulse入力ピンを33本持つ。
+* タイムアウトまでの時間はデフォルトでは1秒であり、unsigned long型の範囲で設定可能である。
+* HardwareSerial等割り込みを用いた機能を使用中に測定した場合、実際のパルス幅との誤差が大きくなることがある。
 * pulseIn()に対応するピンを以下に示す。
 
 | Pulse input pin                        | memo |
 | --------------------------- | ---- |
 | 0-7, 9-25, 29, 32-34, 36-39 | -    |
 
-### 2-11. ShiftIn
+### 2-11. PulseInLong
+* RL78/G22 Fast Prototyping BoardはpulseInLong()に対応するPulse入力ピンを33本持つ。
+* タイムアウトまでの時間はデフォルトでは1秒であり、unsigned long型の範囲で設定可能である。
+* 割り込み処理を禁止している間はパルスの測定ができない。
+* pulseInLong()に対応するピンを以下に示す。
+
+| Pulse input pin             | memo |
+| --------------------------- | ---- |
+| 0-7, 9-25, 29, 32-34, 36-39 | -    |
+
+### 2-12. ShiftIn
 * RL78/G22 Fast Prototyping BoardはshiftIn()に対応するクロック出力ピンを31本、データ入力ピンを33本持つ。
 * shiftIn()に対応するピンを以下に示す。
 
@@ -229,23 +258,24 @@ val =analogRead(A0);
 | --------------------------------- | ---------------------------- | ---- |
 | 0-7, 9-25, 28, 29, 33, 34, 38, 39 | 0-7, 9-25, 29, 32-34, 36-39  | -    |
 
-### 2-12. ShiftOut
-* RL78/G22 Fast Prototyping BoardはshiftOut()に対応するクロック出力ピンを31本、データ出力ピンを31本持つ。
-* shiftOut()に対応するピンを以下に示す。
+### 2-13. ShiftOut
+* RL78/G22 Fast Prototyping BoardはshiftOut()とshiftOutEx()に対応するクロック出力ピンを31本、データ出力ピンを31本持つ。
+* shiftOut()とshiftOutEx()に対応するピンを以下に示す。
 
 | Clock pin                         | Data pin                          | memo |
 | --------------------------------- | --------------------------------- | ---- |
 | 0-7, 9-25, 28, 29, 33, 34, 38, 39 | 0-7, 9-25, 28, 29, 33, 34, 38, 39 | -    |
 
-### 2-13. Servo
+### 2-14. Servo
 * RL78/G22 Fast Prototyping BoardはServo出力ピンを31本持つ。
+* 同時使用可能なピンの数は24本までである。
 * Servo出力に対応するピンを以下に示す。
 
 | Servo output pin                   | memo |
 | --------------------------------- | ---- |
 |  0-7, 9-25, 28, 29, 33, 34, 38, 39 | -    |
 
-### 2-14. Stepper
+### 2-15. Stepper
 * RL78/G22 Fast Prototyping BoardはStepper出力ピンを31本持つ。
 * Stepper出力に対応するピンを以下に示す。
 
@@ -253,7 +283,7 @@ val =analogRead(A0);
 | --------------------------------- | ---- |
 |  0-7, 9-25, 28, 29, 33, 34, 38, 39 | -    |
 
-### 2-15. LED
+### 2-16. LED
 * RL78/G22 Fast Prototyping Boardは2つのLEDが実装されている。
 * LEDに接続するピンを以下に示す。
 
@@ -262,7 +292,7 @@ val =analogRead(A0);
 | LED1 | 14   | -    |
 | LED2 | 15   | -    |
 
-### 2-16. User Switch
+### 2-17. User Switch
 * RL78/G22 Fast Prototyping Boardは１つのユーザスイッチが実装されている。
 * ユーザスイッチに接続するピンを以下に示す。
 

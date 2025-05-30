@@ -85,6 +85,7 @@
 * RL78/G15 Fast Prototyping Boardは3本のアナログ入力ピンを持つ。
 * 入力されたアナログ信号をAD変換し結果としてデジタル値を返す。
 * アナログ入力を使用する場合analogRead()でアナログピン名を指定しデータを読み取る。
+* analogReference(INTERNAL)とanalogReference(EXTERNAL)は非対応である。
 
 #### <Example>
 * A0ピンを使用する
@@ -102,7 +103,8 @@ val =analogRead(A0);
 ### 2-3. PWM
 * RL78/G15 Fast Prototyping Boardは1本のPWM出力ピンを持つ。
 * PWM出力を使用する場合analogWrite()でピン名、デューティを指定しPWM出力を行う。
-* PWM出力パルスの周波数を変更する場合はanaglogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* PWM出力パルスの周波数を変更する場合はanalogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* analogWriteFrequency()で設定可能な周波数の範囲は500Hzから8MHzであり、高い周波数ではanalogWrite()で細かいデューティー比の制御ができない。
 * PWM出力に対応するピンを以下に示す。
 
 | PWM output pin | memo |
@@ -139,6 +141,7 @@ val =analogRead(A0);
 
 ### 2-7. Tone
 * RL78/G15 Fast Prototyping Boardはtone出力ピンを3本持つ。
+* Tone()で設定可能な周波数の範囲は500Hzから65535Hzである。
 * Tone出力に対応するピンを以下に示す。
 
 | Tone output pin | memo |
@@ -147,6 +150,9 @@ val =analogRead(A0);
 
 ### 2-8. PulseIn
 * RL78/G15 Fast Prototyping BoardはpulseIn()に対応するPulse入力ピンを1本持つ。
+* タイムアウトまでの時間はデフォルトでは65535usであり、2usから65535usの範囲で設定可能である。
+* 測定可能なパルス幅の範囲は1usから131072usである。
+* 割り込み処理を禁止している間はパルスの測定ができない。
 * pulseIn()に対応するピンを以下に示す。
 
 | Pulse input pin | memo |
@@ -162,8 +168,8 @@ val =analogRead(A0);
 | 0, 1, 3, 4, 7, 13-16, 18, 19 | 0-4, 7, 13-16, 18, 19 | -    |
 
 ### 2-10. ShiftOut
-* RL78/G15 Fast Prototyping BoardはshiftOut()に対応するクロック出力ピンを11本、データ出力ピンを11本持つ。
-* shiftOut()に対応するピンを以下に示す。
+* RL78/G15 Fast Prototyping BoardはshiftOut()とshiftOutEx()に対応するクロック出力ピンを11本、データ出力ピンを11本持つ。
+* shiftOut()とshiftOutEx()に対応するピンを以下に示す。
 
 | Clock pin        | Data pin         | memo |
 | ---------------------------- | ---------------------------- | ---- |

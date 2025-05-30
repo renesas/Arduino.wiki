@@ -92,18 +92,29 @@
 |  8   | Interrupt       | 7 Interrupt pins                                                              |
 |  9   | Tone            | 6 Tone output pins(※3)                                                       |
 |  10  | PulseIn         | 52 Pulse input pins                                                           |
-|  11  | ShiftIn         | 48 Clock output pins / 52 Data input pins                                     |
-|  12  | ShiftOut        | 48 Clock output pins / 48 Data output pins                                    |
-|  13  | Servo           | 48 Servo output pins(※3)                                                     |
-|  14  | Stepper         | 48 Stepper output pins                                                        |
-|  15  | LED             | 2 on Board LED (pin 15 and pin 16)(※4)                                       |
-|  16  | User Switch     | 1 on Board User Switch (pin 26)(※5)                                          |
+|  11  | PulseInLong     | 52 Pulse input pins                                                           |
+|  12  | ShiftIn         | 48 Clock output pins / 52 Data input pins                                     |
+|  13  | ShiftOut        | 48 Clock output pins / 48 Data output pins                                    |
+|  14  | Servo           | 48 Servo output pins(※3)                                                     |
+|  15  | Stepper         | 48 Stepper output pins                                                        |
+|  16  | LED             | 2 on Board LED (pin 15 and pin 16)(※4)                                       |
+|  17  | User Switch     | 1 on Board User Switch (pin 26)(※5)                                          |
 
 * (※1) Serial(RxD0, TxD0)はUSB-シリアル変換器を介してMicro-USBコネクタに接続 
 * (※2) Serial1とSPIは同時使用不可
 * (※3) PWMとToneとServoは同時使用不可
 * (※4) LED1 (pin 16) and LED2 (pin 15) は回路上でプルアップされている。
 * (※5) User Switch (pin 26) は回路上でプルアップされている。
+* attachCyclicHandler()で登録可能な関数の上限数は8個
+* RTCとスヌーズモードは同時使用不可
+* getResetFlag()で取得できるリセット要因と戻り値の組み合わせを以下に示す。
+
+  | Reset factor                      | Rutern value | memo                                                                                                     |
+  | --------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------- |
+  | External reset or Power on reset  | 0x00         | -                                                                                                        |
+  | Low voltage detection             | 0x01         | The voltage detection level is 1.65 V on the falling edge and 1.69 V on the rising edge.                 |
+  | Illegal instruction               | 0x80         | -                                                                                                        |
+  
 
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
@@ -146,6 +157,7 @@
 * 入力されたアナログ信号をAD変換し結果としてデジタル値を返す。
 * アナログ入力を使用する場合analogRead()でアナログピン名を指定しデータを読み取る。
 * アナログ入力に使用される参照電圧はデフォルトで5Vである。analogReference(INTERNAL)を呼び出すと参照電圧は内部基準電圧(1.48V)となる。
+* analogReference(EXTERNAL)は非対応である。
 
 #### <Example>
 * A0ピンを使用する
@@ -163,7 +175,8 @@ val =analogRead(A0);
 ### 2-3. PWM
 * RL78/G23-64p Fast Prototyping Boardは6本のPWM出力ピンを持つ。
 * PWM出力を使用する場合analogWrite()でピン名、デューティを指定しPWM出力を行う。
-* PWM出力パルスの周波数を変更する場合はanaglogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* PWM出力パルスの周波数を変更する場合はanalogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* analogWriteFrequency()で設定可能な周波数の範囲は500Hzから8MHzであり、高い周波数ではanalogWrite()で細かいデューティー比の制御ができない。
 * PWM出力に対応するピンを以下に示す。
 
 | PWM output pin | memo |
@@ -184,6 +197,8 @@ val =analogRead(A0);
 
 ### 2-5. SoftwareSerial
 * RL78/G23-64p Fast Prototyping BoardはSoftwareSerialのRX pinを7本、TX pin を48本持つ。
+* 受信バッファサイズは256バイトである。
+* 設定可能なボーレートは4800, 9600, 19200, 38400, 57600, 115200bpsである。
 * SoftwareSerialに対応するピンを以下に示す。
 
 | RX pin             | TX pin                           | memo |
@@ -201,6 +216,7 @@ val =analogRead(A0);
 
 ### 2-7. SPI
 * RL78/G23-64p Fast Prototyping BoardはSPIを1チャネル持つ。
+* 設定可能なクロック周波数の範囲は125kHzから8MHzである。
 * 各チャネルのピン割り当てを以下に示す。
 
 | Channel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo                                                        |
@@ -223,6 +239,7 @@ val =analogRead(A0);
 
 ### 2-9. Tone
 * RL78/G23-64p Fast Prototyping Boardはtone出力ピンを6本持つ。
+* Tone()で設定可能な周波数の範囲は500Hzから65535Hzである。
 * Tone出力に対応するピンを以下に示す。
 
 | Tone output pin | memo |
@@ -231,13 +248,25 @@ val =analogRead(A0);
 
 ### 2-10. PulseIn
 * RL78/G23-64p Fast Prototyping BoardはpulseIn()に対応するPulse入力ピンを52本持つ。
+* タイムアウトまでの時間はデフォルトでは1秒であり、unsigned long型の範囲で設定可能である。
+* HardwareSerial等割り込みを用いた機能を使用中に測定した場合、実際のパルス幅との誤差が大きくなることがある。
 * pulseIn()に対応するピンを以下に示す。
 
 | Pulse input pin           | memo |
 | ------------------------- | ---- |
 | 0-13, 15-26, 29-40, 43-56 | -    |
 
-### 2-11. ShiftIn
+### 2-11. PulseInLong
+* RL78/G23-64p Fast Prototyping BoardはpulseInLong()に対応するPulse入力ピンを52本持つ。
+* タイムアウトまでの時間はデフォルトでは1秒であり、unsigned long型の範囲で設定可能である。
+* 割り込み処理を禁止している間はパルスの測定ができない。
+* pulseInLong()に対応するピンを以下に示す。
+
+| Pulse input pin           | memo |
+| ------------------------- | ---- |
+| 0-13, 15-26, 29-40, 43-56 | -    |
+
+### 2-12. ShiftIn
 * RL78/G23-64p Fast Prototyping BoardはshiftIn()に対応するクロック出力ピンを48本、データ入力ピンを52本持つ。
 * shiftIn()に対応するピンを以下に示す。
 
@@ -245,23 +274,24 @@ val =analogRead(A0);
 | -------------------------------- | ------------------------- | ---- |
 | 0-13, 15-25, 29-40, 42-46, 51-56 | 0-13, 15-26, 29-40, 43-56 | -    |
 
-### 2-12. ShiftOut
-* RL78/G23-64p Fast Prototyping BoardはshiftOut()に対応するクロック出力ピンを48本、データ出力ピンを48本持つ。
-* shiftOut()に対応するピンを以下に示す。
+### 2-13. ShiftOut
+* RL78/G23-64p Fast Prototyping BoardはshiftOut()とshiftOutEx()に対応するクロック出力ピンを48本、データ出力ピンを48本持つ。
+* shiftOut()とshiftOutEx()に対応するピンを以下に示す。
 
 | Clock pin                        | Data pin                         | memo |
 | -------------------------------- | -------------------------------- | ---- |
 | 0-13, 15-25, 29-40, 42-46, 51-56 | 0-13, 15-25, 29-40, 42-46, 51-56 | -    |
 
-### 2-13. Servo
+### 2-14. Servo
 * RL78/G23-64p Fast Prototyping BoardはServo出力ピンを48本持つ。
+* 同時使用可能なピンの数は36本までである。
 * Servo出力に対応するピンを以下に示す。
 
 | Servo output pin                  | memo |
 | -------------------------------- | ---- |
 | 0-13, 15-25, 29-40, 42-46, 51-56 | -    |
 
-### 2-14. Stepper
+### 2-15. Stepper
 * RL78/G23-64p Fast Prototyping BoardはStepper出力ピンを48本持つ。
 * Stepper出力に対応するピンを以下に示す。
 
@@ -269,7 +299,7 @@ val =analogRead(A0);
 | -------------------------------- | ---- |
 | 0-13, 15-25, 29-40, 42-46, 51-56 | -    |
 
-### 2-15. LED
+### 2-16. LED
 * RL78/G23-64p Fast Prototyping Boardは2つのLEDが実装されている。
 * LEDに接続するピンを以下に示す。
 
@@ -278,10 +308,57 @@ val =analogRead(A0);
 | LED1 | 16   | -    |
 | LED2 | 15   | -    |
 
-### 2-16. User Switch
+### 2-17. User Switch
 * RL78/G23-64p Fast Prototyping Boardは１つのユーザスイッチが実装されている。
 * ユーザスイッチに接続するピンを以下に示す。
 
 | Name | pin  | memo |
 | ---- | ---- | ---- |
 | SW1  | 26   | -    |
+
+
+## 3. Macros
+### 3-1. Digital Port用マクロ
+* 各マクロのリファレンスは以下を参照のこと。
+  * [Digital Port用マクロ Reference](デジタルポート用のマクロ) 
+
+#### 3-1-1. digitalPinToPort(pin)
+* 本マクロには57本のピンを指定可能である。
+* 本マクロに対応するピンを以下に示す。
+
+| pin number       | memo                                |
+| ---------------- | ----------------------------------- |
+| 0-56             | 左記以外の値を指定した場合は255を返す  |
+
+#### 3-1-2. digitalPinToBitMask(pin)
+* 本マクロには57本のピンを指定可能である。
+* 本マクロに対応するピンを以下に示す。
+
+| pin number       | memo                                |
+| ---------------- | ----------------------------------- |
+| 0-56             | 左記以外の値を指定した場合は255を返す  |
+
+#### 3-1-3. portOutputRegister(port)
+* 本マクロには16個のポートを指定可能である。
+* 本マクロに指定可能なポート番号を以下に示す。
+
+| port number      | memo                                |
+| ---------------- | ----------------------------------- |
+| 0-15             | 左記以外の値を指定した場合はNULLを返す |
+
+#### 3-1-4. portInputRegister(port)
+* 本マクロには16個のポートを指定可能である。
+* 本マクロに指定可能なポートを以下に示す。
+
+| port number      | memo                                  |
+| ---------------- | ------------------------------------- |
+| 0-15             | 左記以外の値を指定した場合はNULLを返す   |
+
+#### 3-1-5. portModeRegister(port)
+* 本マクロには15個のポートを指定可能である。
+* 本マクロに指定可能なポートを以下に示す。
+
+| port number      | memo                                  |
+| ---------------- | ------------------------------------- |
+| 0-12, 14, 15     | 左記以外の値を指定した場合はNULLを返す   |
+

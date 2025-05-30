@@ -83,3 +83,4 @@
   * read()
   * peek()
   * setClock()
+  * flush()

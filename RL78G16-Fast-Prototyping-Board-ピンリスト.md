@@ -62,6 +62,15 @@
 * (※1) Serial(RxD0, TxD0)はUSB-シリアル変換器を介してUSB Type-Cコネクタに接続  
 * (※2) LED1 (pin 16) and LED2 (pin 18) は回路上でプルアップされている。
 * (※3) User Switch (pin 15) は回路上でプルアップされている。
+* attachCyclicHandler()で登録可能な関数の上限数は4個
+* setPowerManagementMode(PM_SNOOZE_MODE)は非対応である。
+* getResetFlag()で取得できるリセット要因と戻り値の組み合わせを以下に示す。
+
+  | Reset factor                      | Rutern value | memo                                                                                                     |
+  | --------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------- |
+  | External reset or Power on reset  | 0x00         | -                                                                                                        |
+  | Low voltage detection             | 0x01         | The voltage detection level is 2.11 V on the falling edge and 2.16 V on the rising edge.                 |
+  | Illegal instruction               | 0x80         | -                                                                                                        |
 
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
@@ -103,6 +112,7 @@
 * RL78/G16 Fast Prototyping Boardは1本のアナログ入力ピンを持つ。
 * 入力されたアナログ信号をAD変換し結果としてデジタル値を返す。
 * アナログ入力を使用する場合analogRead()でアナログピン名を指定しデータを読み取る。
+* analogReference(INTERNAL)とanalogReference(EXTERNAL)は非対応である。
 
 #### <Example>
 * A0ピンを使用する
@@ -120,7 +130,8 @@ val =analogRead(A0);
 ### 2-3. PWM
 * RL78/G16 Fast Prototyping Boardは2本のPWM出力ピンを持つ。
 * PWM出力を使用する場合analogWrite()でピン名、デューティを指定しPWM出力を行う。
-* PWM出力パルスの周波数を変更する場合はanaglogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* PWM出力パルスの周波数を変更する場合はanalogWriteFrequency()で周波数を設定した後、analogWrite()でPWM出力を行う。
+* analogWriteFrequency()で設定可能な周波数の範囲は500Hzから8MHzであり、高い周波数ではanalogWrite()で細かいデューティー比の制御ができない。
 * PWM出力に対応するピンを以下に示す。
 
 | PWM output pin | memo |
@@ -139,6 +150,8 @@ val =analogRead(A0);
 
 ### 2-5. SoftwareSerial
 * RL78/G16 Fast Prototyping BoardはSoftwareSerialのRX pinを7本、TX pin を18本持つ。
+* 受信バッファサイズは32バイトである。
+* 設定可能なボーレートは2400, 4800, 9600, 19200, 38400, 57600bpsである。
 * SoftwareSerialに対応するピンを以下に示す。
 
 | RX pin             | TX pin                   | memo |
@@ -155,6 +168,7 @@ val =analogRead(A0);
 
 ### 2-7. SPI
 * RL78/G16 Fast Prototyping BoardはSPIを1チャネル持つ。
+* 設定可能なクロック周波数の範囲は62500Hzから4MHzである。
 * 各チャネルのピン割り当てを以下に示す。
 
 | Channel | Chip Select pin | Data out pin | Data in pin | Clock pin | memo  |
@@ -177,6 +191,7 @@ val =analogRead(A0);
 
 ### 2-9. Tone
 * RL78/G16 Fast Prototyping Boardはtone出力ピンを3本持つ。
+* Tone()で設定可能な周波数の範囲は500Hzから65535Hzである。
 * Tone出力に対応するピンを以下に示す。
 
 | Tone output pin | memo |
@@ -185,6 +200,9 @@ val =analogRead(A0);
 
 ### 2-10. PulseIn
 * RL78/G16 Fast Prototyping BoardはpulseIn()に対応するPulse入力ピンを2本持つ。
+* タイムアウトまでの時間はデフォルトでは65535usであり、2usから65535usの範囲で設定可能である。
+* 測定可能なパルス幅の範囲は1usから131072usである。
+* 割り込み処理を禁止している間はパルスの測定ができない。
 * pulseIn()に対応するピンを以下に示す。
 
 | Pulse input pin | memo |
@@ -200,8 +218,8 @@ val =analogRead(A0);
 | 0-6, 8, 11-14, 16-20, 23 | 0-6, 8, 11-23 | -    |
 
 ### 2-12. ShiftOut
-* RL78/G16 Fast Prototyping BoardはshiftOut()に対応するクロック出力ピンを18本、データ出力ピンを18本持つ。
-* shiftOut()に対応するピンを以下に示す。
+* RL78/G16 Fast Prototyping BoardはshiftOut()とshiftOutEx()に対応するクロック出力ピンを18本、データ出力ピンを18本持つ。
+* shiftOut()とshiftOutEx()に対応するピンを以下に示す。
 
 | Clock pin        | Data pin         | memo                                     |
 | ------------------------ | ------------------------ | ---- |
@@ -209,6 +227,7 @@ val =analogRead(A0);
 
 ### 2-13. Servo
 * RL78/G16 Fast Prototyping BoardはServo出力ピンを18本持つ。
+* 同時使用可能なピンの数は12本までである。
 * Servo出力に対応するピンを以下に示す。
 
 | Servo output pin          | memo |

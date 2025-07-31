@@ -6,7 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
-* Jun 31, 2025 Added instructions on how to debug using the Arduino IDE [here](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Home#if-you-want-to-debug-a-program-created-with-arduino-ide).
+* Jun 31, 2025 Added instructions on how to debug using the Arduino IDE [here](https://github.com/renesas/Arduino/wiki#if-you-want-to-debug-a-program-created-with-arduino-ide).
 * Jun 31, 2025 Added the following [notes](notes).
   * After calling tone() and noTone(), the digital output by digitalWrite() may not be controlled properly for the pins specified by these functions.
   * When tone() is called with a specific pin, the frequency of the square wave that was previously output by tone() from another pin is not correctly maintained.

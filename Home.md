@@ -6,6 +6,10 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* Jun 31, 2025 Added instructions on how to debug using the Arduino IDE [here](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Home#if-you-want-to-debug-a-program-created-with-arduino-ide).
+* Jun 31, 2025 Added the following [notes](notes).
+  * After calling tone() and noTone(), the digital output by digitalWrite() may not be controlled properly for the pins specified by these functions.
+  * When tone() is called with a specific pin, the frequency of the square wave that was previously output by tone() from another pin is not correctly maintained.
 * Jun 11, 2025 Add the following to the [[Sample sketches]]
   * RL78/G23 Line Trace Car Sample Sketch (Arduino™ sketch)
 * May 30, 2025 [RL78/G23-64p Arduino library v.2.4.2](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.4.2) has been released.
@@ -57,6 +61,9 @@ Note2: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Bo
 * The API List will be expanded further moving forward.
 
 # If you want to debug a program created with Arduino IDE.
+* Debugger functions such as step execution and register value inspection using the Arduino IDE.
+  * For instructions, please refer to the section below:
+    * How to debug using the Arduino IDE ([Windows](https://github.com/renesas/Arduino/wiki/How-to-debug-using-the-Arduino-IDE(Windows)), [Linux](https://github.com/renesas/Arduino/wiki/How-to-debug-using-the-Arduino-IDE(Linux)), [Mac](https://github.com/renesas/Arduino/wiki/How-to-debug-using-the-Arduino-IDE(Mac)))
 * Debugger functions such as step execution and checking the value of variables are available using e2 studio.
   *  Please refer to this page for [How to migrate from Arduino IDE to e2 studio](How-to-migrate-from-ArduinoIDE-to-e2studio)
 

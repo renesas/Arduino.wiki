@@ -117,3 +117,21 @@
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues/6) (Fixed in v.1.2.0)
   * RL78/G15 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/issues/6) (Fixed in v.1.2.2)
+
+## After calling tone() and noTone(), the digital output by digitalWrite() may not be controlled properly for the pins specified by these functions
+* Applicable product
+  * RL78/G23-128p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues/3) 
+  * RL78/G23-64p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues/11) 
+  * RL78/G22 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues/12)
+  * RL78/G16 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues/7)
+  * RL78/G15 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/issues/7)
+
+## When tone() is called with a specific pin, the frequency of the square wave that was previously output by tone() from another pin is not correctly maintained
+* Applicable product
+  * RL78/G24 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues/8)

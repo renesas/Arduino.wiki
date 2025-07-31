@@ -46,7 +46,7 @@
 * 「スケッチ」→「デバッグに最適化」を選択して下さい
   * この設定を行うことで、より詳細なデバッグを行うことができます
   * しかし、デフォルト設定に比べROM/RAMサイズは増加します
-<img width="1260" height="580" alt="コンパイラオプション選択_ja" src="https://github.com/user-attachments/assets/aa55fcf1-4164-4553-9a53-0e745cec394a" />
+<img width="819" height="340" alt="コンパイラオプション選択_ja" src="https://github.com/user-attachments/assets/aa55fcf1-4164-4553-9a53-0e745cec394a" />
 
 # 書き込み
 * 「書き込み」を選択して下さい  

@@ -6,9 +6,9 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
-* Jun 31, 2025 [RL78/G23-64p Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.5.0) has been released.
-* Jun 31, 2025 Added instructions on how to debug using the Arduino IDE [here](https://github.com/renesas/Arduino/wiki#if-you-want-to-debug-a-program-created-with-arduino-ide).
-* Jun 31, 2025 Added the following [notes](notes).
+* Jul 31, 2025 [RL78/G23-64p Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.5.0) has been released.
+* Jul 31, 2025 Added instructions on how to debug using the Arduino IDE [here](https://github.com/renesas/Arduino/wiki#if-you-want-to-debug-a-program-created-with-arduino-ide).
+* Jul 31, 2025 Added the following [notes](notes).
   * After calling tone() and noTone(), the digital output by digitalWrite() may not be controlled properly for the pins specified by these functions.
   * When tone() is called with a specific pin, the frequency of the square wave that was previously output by tone() from another pin is not correctly maintained.
 * Jun 11, 2025 Add the following to the [[Sample sketches]]

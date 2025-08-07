@@ -2,6 +2,9 @@
 * This page describes how to perform debugging in the Arduino IDE.
 * The following explanation assumes that the sketch you want to debug has already been created and compiled.
   * If this preparation has not been completed, please refer to the [Quick Start Guide](http://global-infra-jp-main.dgn.renesas.com/products/common/opensource/arduino/Arduino/-/wikis/Quick%20Start%20Guide) first.
+  * Debugging is performed using Serial communication, so sketches that use Serial communication may not function correctly for debugging.
+    * If debugging does not work properly, please either disable the code that performs Serial communication by commenting it out, or change the port used for Serial communication.
+      * Serial (RxD0, TxD0) is used for debugging.
 
 # Preparation
 * Please install the following on your PC:

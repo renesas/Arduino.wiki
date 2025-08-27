@@ -4,3 +4,4 @@
 ## RL78/G22 Fast Prototyping Board &emsp;&emsp;&nbsp;&ensp;([Windows](Quick_Start_Guide_Arduino_IDE_Ver2)) ([Linux](Quick_Start_Guide_Arduino_IDE_Ver2_Linux)) ([macOS](Quick_Start_Guide_Arduino_IDE_Ver2_macOS))
 ## RL78/G16 Fast Prototyping Board &emsp;&emsp;&nbsp;&ensp;([Windows](Quick_Start_Guide_Arduino_IDE_Ver2_Add_Boards_Manager)) ([Linux](Quick_Start_Guide_Arduino_IDE_Ver2_Linux)) ([macOS](Quick_Start_Guide_Arduino_IDE_Ver2_macOS))
 ## RL78/G15 Fast Prototyping Board &emsp;&emsp;&nbsp;&ensp;([Windows](Quick_Start_Guide_RL78G15_Fast_Prototyping_Board))
+## FPB-RL78L23 &emsp;&emsp;&nbsp;&ensp;([Windows](Quick_Start_Guide_Arduino_IDE_Ver2_Add_Boards_Manager)) ([Linux](Quick_Start_Guide_Arduino_IDE_Ver2_Linux)) ([macOS](Quick_Start_Guide_Arduino_IDE_Ver2_macOS))

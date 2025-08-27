@@ -48,3 +48,11 @@
 * [API List](API-List-RL78G15)
 * [[Specifying the Board Manager File]]
 * [Notes](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/issues?q=is%3Aissue)
+## FPB-RL78L23
+* [Product](https://www.renesas.com/en/design-resources/boards-kits/fpb-rl78l23)
+* [Manual](https://www.renesas.com/en/document/mat/rl78l23-fast-prototyping-board-users-manual?r=25575499)
+* [Schematic](https://www.renesas.com/en/document/sch/rl78l23-fast-prototyping-board-design-schematic?r=25575499)
+* [Purchasing information](https://www.renesas.com/en/sample-buy/check-inventory/result?partno=RTK7RLL230S00001BJ)
+* [Arduino pin list](FPB-RL78L23-pin-list)
+* [API List](API-List-RL78L23)
+* [Notes](https://github.com/renesas/ArduinoCore-rl78l23_fpb/issues?q=is%3Aissue)

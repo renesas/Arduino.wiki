@@ -1,7 +1,7 @@
 # FPB-RL78L23
 ## Description
-* FPB-RL78L23はArduino-Uno互換のインターフェースピンを持つボードである。
-   <a href="./data/fpb_rl78l23_pinassignments.png" target="_blank"><img src="./data/fpb_rl78l23_pinassignments.png" width="480px" target="_blank"></a>
+* FPB-RL78L23はArduino-Uno互換のインターフェースピンを持つ  
+ <a href="https://github.com/user-attachments/assets/1554e90f-b27d-4f4b-8548-8582b6a28686" target="_blank"><img src="https://github.com/user-attachments/assets/1554e90f-b27d-4f4b-8548-8582b6a28686" width="480px" target="_blank"></a>  
 
 ## 1. pinlist
 * FPB-RL78L23のピンリストを以下に示す。

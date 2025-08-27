@@ -22,6 +22,7 @@
   |RL78/G22|[RL78/G22 Project](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/download/rl78-2.5.0/RL78G22_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
   |RL78/G16|[RL78/G16 Project](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/download/rl78-1.2.0/RL78G16_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
   |RL78/G15|[RL78/G15 Project](https://github.com/renesas/ArduinoCore-rl78g15_fpb_20p/releases/download/rl78-1.2.2/RL78G15_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202406| 
+  |RL78/L23|[RL78/L23 Project](https://github.com/renesas/ArduinoCore-rl78l23_fpb/releases/download/rl78-1.0.0/RL78L23_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202412| 
 
     *  If you do not have e<sup>2</sup> studio installed, you can download it from the following site.  
         *  https://www.renesas.com/ja/software-tool/e-studio#downloads

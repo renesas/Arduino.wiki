@@ -6,6 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* Aug 27, 2025 [FPB-RL78L23 Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78l23_fpb/releases/tag/rl78-1.0.0) has been released.
 * Jul 31, 2025 [RL78/G23-64p Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.5.0) has been released.
 * Jul 31, 2025 Added instructions on how to debug using the Arduino IDE [here](https://github.com/renesas/Arduino/wiki#if-you-want-to-debug-a-program-created-with-arduino-ide).
 * Jul 31, 2025 Added the following [notes](notes).
@@ -39,6 +40,7 @@ Welcome to the Arduino wiki!
 |[RL78/G22](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G22 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g22_fpb_index.json)|
 |[RL78/G16](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g16-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G16 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json)|
 |[RL78/G15](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g15-fast-prototyping-board)| Windows 10 or later |[RL78/G15 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78g15_fpb_p20_bundled.json)|
+|[RL78/L23](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78l23-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/L23 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78l23_fpb_index.json)|
 
 Note1: Please set "Additional Board Manager URLs" when using the latest version of the library on the RL78/G23-64p and RL78/G22 Fast Prototyping Board.  
 Note2: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Board.

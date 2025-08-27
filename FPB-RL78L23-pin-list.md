@@ -1,7 +1,7 @@
 # FPB-RL78L23
 ## Description
-* The FPB-RL78L23 is provided with interface pins for Arduino Uno conversion.
-   <a href="./data/rl78l23_fpb_pinassignments.png" target="_blank"><img src="./data/rl78l23_fpb_pinassignments.png" width="480px" target="_blank"></a>
+* The FPB-RL78L23 is provided with interface pins for Arduino Uno conversion.  
+ <a href="https://github.com/user-attachments/assets/1554e90f-b27d-4f4b-8548-8582b6a28686" target="_blank"><img src="https://github.com/user-attachments/assets/1554e90f-b27d-4f4b-8548-8582b6a28686" width="480px" target="_blank"></a>  
 
 ## 1. pinlist
 * A pin list of the FPB-RL78L23 is shown below.

@@ -6,6 +6,8 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
+* Sep 30, 2025 Add the following to the [[Sample sketches]]
+  * RL78/G23-128p FPB SDCard (Arduino™ Sketch)
 * Aug 27, 2025 [FPB-RL78L23 Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78l23_fpb/releases/tag/rl78-1.0.0) has been released.
 * Jul 31, 2025 [RL78/G23-64p Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.5.0) has been released.
 * Jul 31, 2025 Added instructions on how to debug using the Arduino IDE [here](https://github.com/renesas/Arduino/wiki#if-you-want-to-debug-a-program-created-with-arduino-ide).

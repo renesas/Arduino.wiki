@@ -35,3 +35,7 @@ sample sketches will be displayed and can be downloaded.
 ## RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)
 * The link below explains how to run a sample that displays a string on the LCD screen of SSD1309.  
 [[RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)]]
+
+## RL78/G23-128p FPB SDCard (Arduino™ Sketch)
+* The link below explains how to run a sample that creates a file on the SD card and reads and writes to that file.  
+[[RL78/G23-128p FPB SDCard (Arduino™ Sketch)]]

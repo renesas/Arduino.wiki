@@ -50,6 +50,9 @@
 * Select “Sketch” → “Optimize for Debugging”.
   * This setting allows for more detailed debugging.
   * However, compared to the default settings, ROM/RAM size will increase.
+  * It may also affect execution speed, so sketches, libraries, and functions that rely on software-based timing adjustments may not work correctly.
+    * For example, in the RL78 Arduino library, this applies to the SoftwareSerial library and the pulseIn, delayMicroseconds functions.
+* If these precautions have a significant impact, please uncheck "Optimize for Debugging" and proceed to the next step.
 <img width="673" height="223" alt="Select_CompilerOption_en" src="https://github.com/user-attachments/assets/d0aa6579-bd91-4379-bacd-dee81aa1c753" />
 
 # Upload

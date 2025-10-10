@@ -6,7 +6,7 @@
 ### ハードウェア
 * [RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230csn000bj-rl78g23-128p-fast-prototyping-board-rl78g23-128p-fpb)
 * [Digilent Pmod SD](https://digilent.com/reference/pmod/pmodsd/reference-manual?srsltid=AfmBOookKYBcWyxoUaW8FSmhBGHbueAPiZwi8ycY1z0vrsvYplcf3Yam)
-* [SanDisk ultra 32GB](https://www.westerndigital.com/ja-jp/products/memory-cards/sandisk-ultra-uhs-i-microsd?sku=SDSQUA4-032G-JN3MA)
+* [SanDisk ultra 32GB](https://shop.sandisk.com/ja-jp/products/memory-cards/microsd-cards/sandisk-ultra-uhs-i-microsd?sku=SDSQUA4-032G-JN3MA)
 ### ソフトウェア
 * Arduino IDE 2.3.6
 * RL78/G23-128p FPB Arduino Library v1.2.0

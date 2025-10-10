@@ -290,6 +290,15 @@
     2. After unzip the downloaded file, unzip doc/html.zip
     3. Open doc/SdFat.html
 
+### 2-14. EEPROM Library
+* EEPROM Library
+  * read()
+  * write()
+  * update()
+  * get()
+  * put()
+  * EEPROM[]
+  * length()
 
 ## 3. Macro definitions for Digital Port
 * See [Macro definitions for Digital Port - Reference](Macro_definitions_for_Digital_Port)  for references to each macro.

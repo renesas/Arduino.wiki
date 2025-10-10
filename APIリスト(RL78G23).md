@@ -292,6 +292,15 @@
     2. ダウンロードしたファイルを解凍後、doc/html.zipを解凍する
     3. doc/SdFat.htmlを開く
 
+### 2-14. EEPROM Library
+* EEPROM Library
+  * read()
+  * write()
+  * update()
+  * get()
+  * put()
+  * EEPROM[]
+  * length()
 
 ## 3. Digital Port用マクロ
 * 各マクロのリファレンスは[Digital Port用マクロ Reference](デジタルポート用のマクロ)を参照ください。

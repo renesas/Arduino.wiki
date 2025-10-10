@@ -7,7 +7,7 @@ This page uses the following environment and products
 ### Hardware
 * [RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/en/design-resources/boards-kits/rtk7rlg230csn000bj))
 * [Digilent Pmod SD](https://digilent.com/reference/pmod/pmodsd/reference-manual?srsltid=AfmBOookKYBcWyxoUaW8FSmhBGHbueAPiZwi8ycY1z0vrsvYplcf3Yam)
-* [SanDisk ultra 32GB](https://www.westerndigital.com/ja-jp/products/memory-cards/sandisk-ultra-uhs-i-microsd?sku=SDSQUA4-032G-JN3MA)
+* [SanDisk ultra 32GB](https://shop.sandisk.com/en-ie/products/memory-cards/microsd-cards/sandisk-ultra-uhs-i-microsd?sku=SDSQUA4-032G-GN6MA)
 ### SoftWare
 * Arduino IDE 2.3.6
 * Arduino Library v1.2.0

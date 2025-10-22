@@ -27,7 +27,7 @@ This page uses the following environment and products
 
 ## Selecting the Sample Sketch
 * Open the Arduino IDE and select “File” → “Examples” → “Servo” → “Sweep”
-  <img width="960" height="505" alt="sketch_select_edit" src="https://github.com/user-attachments/assets/175aad61-3b5a-4b56-b262-a6cd12a0b619" />
+  <img width="960" height="420" alt="sketch_select_edit" src="https://github.com/user-attachments/assets/f1c6cb16-3495-4d58-8721-b6b8062794bf" />
 
 ## Compile, Upload, and Operation Check
 * Compile and Upload the sketch
@@ -57,7 +57,7 @@ This page uses the following environment and products
   ```
 
   * Actual operation  
-    ![20deg](https://github.com/user-attachments/assets/c224e6b6-d9d1-4a84-bc5a-48724b5fa86c)
+    <img width="518" height="377" alt="20deg" src="https://github.com/user-attachments/assets/c224e6b6-d9d1-4a84-bc5a-48724b5fa86c" />
 
 #### Change SG-90 SIG Pin to Pin 2
 * To change the pin number, modify the number in `myservo.attach(9);` on line 19 to the desired pin number

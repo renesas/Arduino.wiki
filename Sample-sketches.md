@@ -39,3 +39,7 @@ sample sketches will be displayed and can be downloaded.
 ## RL78/G23-128p FPB SDCard (Arduino™ Sketch)
 * The link below explains how to run a sample that creates a file on the SD card and reads and writes to that file.  
 [[RL78/G23-128p FPB SDCard (Arduino™ Sketch)]]
+
+## RL78/G23-128p FPB ServoMotor (Arduino™ Sketch)
+The link below explains how run a sample that servo motor perform reciprocating motion from 0 degrees to 180 degrees.  
+[[RL78/G23-128p FPB ServoMotor (Arduino™ Sketch)]]

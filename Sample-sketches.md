@@ -41,5 +41,5 @@ sample sketches will be displayed and can be downloaded.
 [[RL78/G23-128p FPB SDCard (Arduino™ Sketch)]]
 
 ## RL78/G23-128p FPB ServoMotor (Arduino™ Sketch)
-The link below explains how run a sample that servo motor perform reciprocating motion from 0 degrees to 180 degrees.  
+* The link below explains how run a sample that servo motor perform reciprocating motion from 0 degrees to 180 degrees.  
 [[RL78/G23-128p FPB ServoMotor (Arduino™ Sketch)]]

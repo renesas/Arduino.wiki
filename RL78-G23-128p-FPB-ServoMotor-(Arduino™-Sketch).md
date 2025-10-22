@@ -7,7 +7,7 @@ This page uses the following environment and products
 
 ### Hardware
 
-* [RL78/G23-128p Fast Prototyping Board](https://github.com/renesas/Arduino/wiki/RL78G23-128pin-Fast-Prototyping-Board#2-14-servo)
+* [RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230csn000bj-rl78g23-128p-fast-prototyping-board-rl78g23-128p-fpb)
 * [Micro Servo SG-90](https://towerpro.com.tw/product/sg90-7/)
 
 ### Software

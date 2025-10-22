@@ -6,7 +6,7 @@ Welcome to the Arduino wiki!
   * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
-* Oct 22, 2025 Add the following to the [Sample sketches](Sample sketches)
+* Oct 22, 2025 Add the following to the [[Sample sketches]]
   * RL78/G23-128p FPB ServoMotor (Arduino™ Sketch)
 * Oct 10, 2025 [RL78/G23-64p FPB Arduino library v.2.6.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.6.0) has been released.
 * Sep 30, 2025 Add the following to the [[Sample sketches]]

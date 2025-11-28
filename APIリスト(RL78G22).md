@@ -262,3 +262,13 @@
     1. https://github.com/greiman/SdFat/archive/refs/tags/2.2.2.zip をダウンロードする
     2. ダウンロードしたファイルを解凍後、doc/html.zipを解凍する
     3. doc/SdFat.htmlを開く
+
+### 2-13. EEPROM Library
+* EEPROM Library
+  * read()
+  * write()
+  * update()
+  * get()
+  * put()
+  * EEPROM[]
+  * length()

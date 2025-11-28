@@ -260,3 +260,13 @@
     1. Download https://github.com/greiman/SdFat/archive/refs/tags/2.2.2.zip
     2. After unzip the downloaded file, unzip doc/html.zip
     3. Open doc/SdFat.html
+
+### 2-13. EEPROM Library
+* EEPROM Library
+  * read()
+  * write()
+  * update()
+  * get()
+  * put()
+  * EEPROM[]
+  * length()

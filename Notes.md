@@ -123,9 +123,9 @@
   * RL78/G23-128p Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues/3) 
   * RL78/G23-64p Fast Prototyping Board Arduino Library
-[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues/11) 
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues/11) (Fixed in v.2.6.0)
   * RL78/G22 Fast Prototyping Board Arduino Library
-[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues/12)
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues/12) (Fixed in v.2.6.0)
   * RL78/G16 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues/7)
   * RL78/G15 Fast Prototyping Board Arduino Library

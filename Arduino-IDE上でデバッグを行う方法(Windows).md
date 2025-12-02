@@ -26,6 +26,7 @@
 
 # debug_custom.jsonにデバッグ用のコードを記載して下さい
 * 以下コードを記載
+### RL78/G23-64p FPB  
 ```
 [
   {
@@ -36,6 +37,21 @@
       "set non-stop on",
       "-ex",
       "shell start /MIN /B startserver_COMPORT.bat R7F100GLG COMXX"
+    ]
+  }
+]
+```
+### RL78/G22 FPB
+```
+[
+  {
+    "configId": "renesas:rl78g22_fpb:g22-fpb-48p",
+    "showDevDebugOutput": "raw",
+    "debuggerArgs": [
+      "-ex",
+      "set non-stop on",
+      "-ex",
+      "shell start /MIN /B startserver_COMPORT.bat R7F102GGE COMXX"
     ]
   }
 ]

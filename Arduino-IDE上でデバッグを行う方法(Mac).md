@@ -24,6 +24,7 @@
 
 # debug_custom.jsonにデバッグ用のコードを記載して下さい
 * 以下コードを記載
+### RL78/G23-64p FPB
 ```
 [
   {
@@ -33,6 +34,20 @@
       "set non-stop on",
       "-ex",
       "shell bash ./startserver_COMPORT.sh R7F100GLG /dev/cu.usbserial-AUXXXXXX"
+    ]
+  }
+]
+```
+### RL78/G22 FPB
+```
+[
+  {
+    "configId": "renesas:rl78g22_fpb:g22-fpb-48p",
+    "debuggerArgs": [
+      "-ex",
+      "set non-stop on",
+      "-ex",
+      "shell bash ./startserver_COMPORT.sh R7F102GGE /dev/cu.usbserial-AUXXXXXX"
     ]
   }
 ]

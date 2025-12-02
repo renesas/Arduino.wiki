@@ -25,7 +25,8 @@
 <img width="800" height="336" alt="debug_custom_json命名_en" src="https://github.com/user-attachments/assets/f1b11685-0e8c-4aec-bbc0-2d3b97e41fad" />
 
 # Writing Debug Code in debug_custom.json
-* Enter the following code:
+* Enter the following code:  
+### RL78/G23-64p FPB
 ```
 [
   {
@@ -36,6 +37,21 @@
       "set non-stop on",
       "-ex",
       "shell start /MIN /B startserver_COMPORT.bat R7F100GLG COMXX"
+    ]
+  }
+]
+```
+### RL78/G22 FPB
+```
+[
+  {
+    "configId": "renesas:rl78g22_fpb:g22-fpb-48p",
+    "showDevDebugOutput": "raw",
+    "debuggerArgs": [
+      "-ex",
+      "set non-stop on",
+      "-ex",
+      "shell start /MIN /B startserver_COMPORT.bat R7F102GGE COMXX"
     ]
   }
 ]

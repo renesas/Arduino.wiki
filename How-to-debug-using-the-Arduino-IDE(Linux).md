@@ -26,7 +26,8 @@
 
 # Writing Debug Code in debug_custom.json
 * Enter the following code:
-```
+### RL78/G23-64p FPB
+```  
 [
   {
     "configId": "renesas:rl78g23_fpb_p64:g23-fpb-64p",
@@ -38,7 +39,20 @@
        ]
   }
 ]
-
+```
+### RL78/G22 FPB
+```
+[
+  {
+    "configId": "renesas:rl78g22_fpb:g22-fpb-48p",
+    "debuggerArgs": [
+      "-ex",
+      "set non-stop on",
+      "-ex",
+      "shell bash ./startserver_COMPORT.sh R7F102GGE /dev/ttyUSBXX"
+      ]
+  }
+]
 ```
 
 

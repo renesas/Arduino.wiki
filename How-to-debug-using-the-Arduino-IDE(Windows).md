@@ -57,7 +57,6 @@
 ]
 ```
 
-
 # Modifying debug_custom.json Code
 * The above debug_custom.json code is a template, so you need to modify it according to your environment.
   * Change `COMXX` to the port number of the connected board.

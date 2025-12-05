@@ -10,7 +10,7 @@
 ## RL78/G23-128p Fast Prototyping Board
 * [Product](https://www.renesas.com/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rtk7rlg230csn000bj-rl78g23-128p-fast-prototyping-board-rl78g23-128p-fpb)
 * [Manual](https://www.renesas.com/document/mat/rl78g23-128p-fast-prototyping-board-users-manual-rev100?r=1537821)
-* [Schematic](https://www.renesas.com/document/mat/rl78g23-128p-fast-prototyping-board-schematics-rev100?language=en&r=1537821)
+* [Schematic](https://www.renesas.com/ja/document/sch/rl78g23-128p-fast-prototyping-board-schematics-rev101?r=1537821)
 * [Purchasing information](https://www.renesas.com/buy-sample/check-inventory/result?show_price=1&exact=1&partno=RTK7RLG230CSN000BJ)
 * [Arduino pin list](RL78G23-128pin-Fast-Prototyping-Board)
 * [API List](API-List-RL78G23-128pin)

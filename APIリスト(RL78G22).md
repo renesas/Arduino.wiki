@@ -272,3 +272,11 @@
   * put()
   * EEPROM[]
   * length()
+
+## 3. Digital Port用マクロ
+* 各マクロのリファレンスは[Digital Port用マクロ Reference](デジタルポート用のマクロ)を参照ください。
+  * digitalPinToPort()
+  * digitalPinToBitMask()
+  * portOutputRegister()
+  * portInputRegister()
+  * portModeRegister()

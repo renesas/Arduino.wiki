@@ -297,3 +297,43 @@ val =analogRead(A0);
 | Name | pin  | memo |
 | ---- | ---- | ---- |
 | SW   | 32   | -    |
+
+#### 3-1-1. digitalPinToPort(pin)
+* 44 pins can be specified in this macro.
+* The pins supporting to this macro are shown below.
+
+| pin number       | memo                                                          |
+| ---------------- | ------------------------------------------------------------- |
+| 0-43             | Returns 255 if a value other than the left one is specified.  |
+
+#### 3-1-2. digitalPinToBitMask(pin)
+* 44 pins can be specified in this macro.
+* The pins supporting to this macro are shown below.
+
+| pin number       | memo                                                          |
+| ---------------- | ------------------------------------------------------------- |
+| 0-43             | Returns 255 if a value other than the left one is specified.  |
+
+#### 3-1-3. portOutputRegister(port)
+* 11 ports can be specified in this macro.
+* The port numbers that can be specified for this macro are shown below.
+
+| port number      | memo                                                          |
+| ---------------- | ------------------------------------------------------------- |
+| 0-7,12-14        | Returns NULL if a value other than the left one is specified. |
+
+#### 3-1-4. portInputRegister(port)
+* 11 ports can be specified in this macro.
+* The port numbers that can be specified for this macro are shown below.
+
+| port number      | memo                                                          |
+| ---------------- | ------------------------------------------------------------- |
+| 0-7,12-14        | Returns NULL if a value other than the left one is specified. |
+
+#### 3-1-5. portModeRegister(port)
+* 10 ports can be specified in this macro.
+* The port numbers that can be specified for this macro are shown below.
+
+| port number      | memo                                                          |
+| ---------------- | ------------------------------------------------------------- |
+| 0-7,12,14        | Returns NULL if a value other than the left one is specified. |

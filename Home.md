@@ -7,10 +7,10 @@ Welcome to the Arduino wiki!
 ----
 # Topics
 * Nov 28, 2025 [RL78/G22 FPB Arduino library v.2.6.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.6.0) has been released.
-* Oct 22, 2025 Add the following to the [[Sample sketches]]
+* Oct 22, 2025 Add the following to the [Sample sketches](Sample sketches)
   * RL78/G23-128p FPB ServoMotor (Arduino™ Sketch)
 * Oct 10, 2025 [RL78/G23-64p FPB Arduino library v.2.6.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.6.0) has been released.
-* Sep 30, 2025 Add the following to the [[Sample sketches]]
+* Sep 30, 2025 Add the following to the [Sample sketches](Sample sketches)
   * RL78/G23-128p FPB SDCard (Arduino™ Sketch)
 * Aug 27, 2025 [FPB-RL78L23 FPB Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78l23_fpb/releases/tag/rl78-1.0.0) has been released.
 * Jul 31, 2025 [RL78/G23-64p FPB Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.5.0) has been released.
@@ -21,7 +21,7 @@ Welcome to the Arduino wiki!
 * Jun 11, 2025 Add the following to the [[Sample sketches]]
   * RL78/G23 Line Trace Car Sample Sketch (Arduino™ sketch)
 * May 30, 2025 [RL78/G23-64p FPB Arduino library v.2.4.2](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.4.2) has been released.
-* May 9, 2025 [RL78/G22-64p FPB Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.5.0) has been released.
+* May 9, 2025 [RL78/G22 FPB Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.5.0) has been released.
 * Mar 18, 2025 Added "[Quick_Start_Guide_Arduino_IDE_Ver2_macOS](Quick_Start_Guide_Arduino_IDE_Ver2_macOS)"
 * Jan 31, 2025 [RL78/G24 FPB Arduino library v.1.2.0](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/tag/rl78-1.2.0) has been released.
 * Jan 31, 2025 [RL78/G23-128p FPB Arduino library v.1.2.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.2.0) has been released.

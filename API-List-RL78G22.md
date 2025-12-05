@@ -270,3 +270,11 @@
   * put()
   * EEPROM[]
   * length()
+
+## 3. Macro definitions for Digital Port
+* See [Macro definitions for Digital Port - Reference](Macro_definitions_for_Digital_Port)  for references to each macro.
+  * digitalPinToPort()
+  * digitalPinToBitMask()
+  * portOutputRegister()
+  * portInputRegister()
+  * portModeRegister()

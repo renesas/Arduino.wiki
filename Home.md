@@ -3,7 +3,6 @@ Welcome to the Arduino wiki!
     * 日本語ページはこちら: [[ホーム]]
 * Information on Arduino systems that run on a variety of RL78 family boards is collected here.
 * [Arduino](https://www.arduino.cc/) system comprises “Arduino board” hardware and “Arduino IDE” software.
-  * Reference: https://www.arduino.cc/en/Guide/Introduction
 ----
 # Topics
 * Nov 28, 2025 [RL78/G22 FPB Arduino library v.2.6.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.6.0) has been released.

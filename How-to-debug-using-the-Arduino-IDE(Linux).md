@@ -14,8 +14,13 @@
 
 # Operating Environment
 * The operating environment at the time this guide was created is as follows:
+### RL78/G23-64p FPB
   * Arduino IDE: v2.3.6
   * RL78/G23-64p FPB Arduino Library: v2.5.0
+
+### RL78/G22 FPB
+  * Arduino IDE: v2.3.6
+  * RL78/G22 FPB Arduino Library: v2.6.0
 
 # Creating debug_custom.json
 * In the Arduino IDE editor, select “...” → “New Tab”.

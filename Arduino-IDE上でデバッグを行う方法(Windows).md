@@ -14,8 +14,13 @@
 
 # 動作環境
 * 本ガイド作成時の動作環境を以下に示します
-  * Arduino IDE : v2.3.6
-  * RL78/G23-64p FPB Arduinoライブラリ : v2.5.0
+### RL78/G23-64p FPB
+  * Arduino IDE: v2.3.6
+  * RL78/G23-64p FPB Arduino Library: v2.5.0
+
+### RL78/G22 FPB
+  * Arduino IDE: v2.3.6
+  * RL78/G22 FPB Arduino Library: v2.6.0
 
 # debug_custom.jsonの作成
 * Arduino IDEのエディタの「・・・」→「新しいタブ」を選択して下さい  

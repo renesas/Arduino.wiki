@@ -14,6 +14,10 @@
 
 # Operating Environment
 * The operating environment at the time this guide was created is as follows:
+### RL78/G23-128p FPB
+  * Arduino IDE: v2.3.6
+  * RL78/G23-128p FPB Arduino Library: v1.2.1
+
 ### RL78/G23-64p FPB
   * Arduino IDE: v2.3.6
   * RL78/G23-64p FPB Arduino Library: v2.5.0
@@ -31,6 +35,21 @@
 
 # Writing Debug Code in debug_custom.json
 * Enter the following code:  
+### RL78/G23-128p FPB
+```
+[
+  {
+    "configId": "renesas:rl78g23_fpb_p128:g23-fpb-128p",
+    "showDevDebugOutput": "raw",
+    "debuggerArgs": [
+      "-ex",
+      "set non-stop on",
+      "-ex",
+      "shell start /MIN /B startserver_COMPORT.bat R7F100GSN COMXX"
+    ]
+  }
+]
+```
 ### RL78/G23-64p FPB
 ```
 [

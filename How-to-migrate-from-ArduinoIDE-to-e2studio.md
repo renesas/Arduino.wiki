@@ -17,7 +17,7 @@
   | Fast Prototyping Board | e<sup>2</sup> studio Project | Version of LLVM compiler at the time of operation check |
   |-------|-------|-------|
   |RL78/G24|[RL78/G24 Project](https://github.com/renesas/ArduinoCore-rl78g24_fpb/releases/download/rl78-1.2.0/RL78G24_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
-  |RL78/G23-128p|[RL78/G23-128p Project](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/download/rl78-1.2.0/RL78G23_128p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 
+  |RL78/G23-128p|[RL78/G23-128p Project](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/download/rl78-1.2.1/RL78G23_128p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202506| 
   |RL78/G23-64p|[RL78/G23-64p Project](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/download/rl78-2.6.0/RL78G23_64p_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202506| 
   |RL78/G22|[RL78/G22 Project](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/download/rl78-2.6.0/RL78G22_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202506| 
   |RL78/G16|[RL78/G16 Project](https://github.com/renesas/ArduinoCore-rl78g16_fpb/releases/download/rl78-1.2.0/RL78G16_Arduinolib.zip)|LLVM for Renesas RL78 17.0.1.202409| 

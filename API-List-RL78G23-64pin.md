@@ -95,6 +95,9 @@
   * setClock()
   * flush()
 
+**Note:** The Wire library implementation uses a 32 byte buffer, therefore any communication should be within this limit.   
+Å@Å@Å@Exceeding bytes in a single transmission will just be dropped.
+
 ### 2-2. Ethernet Library
 * Ethernet Library
   * EthernetClient()

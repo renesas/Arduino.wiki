@@ -121,7 +121,7 @@
 ## After calling tone() and noTone(), the digital output by digitalWrite() may not be controlled properly for the pins specified by these functions
 * Applicable product
   * RL78/G23-128p Fast Prototyping Board Arduino Library
-[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues/3) 
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues/3) (Fixed in v.1.2.1)
   * RL78/G23-64p Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues/11) (Fixed in v.2.6.0)
   * RL78/G22 Fast Prototyping Board Arduino Library

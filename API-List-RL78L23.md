@@ -95,6 +95,9 @@
   * setClock()
   * flush()
 
+**Note:** The Wire library implementation uses a 32 byte buffer, therefore any communication should be within this limit.   
+Å@Å@Å@Exceeding bytes in a single transmission will just be dropped.
+
 ## 3. Macro definitions for Digital Port
 * See [Macro definitions for Digital Port - Reference](Macro_definitions_for_Digital_Port)  for references to each macro.
   * digitalPinToPort()

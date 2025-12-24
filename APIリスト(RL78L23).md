@@ -97,6 +97,9 @@
   * setClock()
   * flush()
 
+**Note:** The Wire library implementation uses a 32 byte buffer, therefore any communication should be within this limit.   
+　　　Exceeding bytes in a single transmission will just be dropped.
+
 ## 3. Digital Port用マクロ
 * 各マクロのリファレンスは[Digital Port用マクロ Reference](デジタルポート用のマクロ)を参照ください。
   * digitalPinToPort()

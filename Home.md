@@ -5,6 +5,8 @@ Welcome to the Arduino wiki!
 * [Arduino](https://www.arduino.cc/) system comprises “Arduino board” hardware and “Arduino IDE” software.
 ----
 # Topics
+* Dec 25, 2025 Added the following [notes](notes).
+  * Overflow occurs when converting numbers with decimal points to strings of 20+ characters using the dtostrf function or the String member functions
 * Dec 24, 2025 [RL78/G23-128p FPB Arduino library v.1.2.1](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.2.1) has been released.
 * Nov 28, 2025 [RL78/G22 FPB Arduino library v.2.6.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.6.0) has been released.
 * Oct 22, 2025 Add the following to the [Sample sketches](Sample sketches)

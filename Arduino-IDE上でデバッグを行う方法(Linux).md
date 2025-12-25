@@ -89,6 +89,9 @@
   * また実行速度にも影響が出るため、ソフトウェア上でタイミングを調整しているスケッチ、ライブラリ、関数は正しく動作しない可能性があります
     * 例としてRL78 ArduinoライブラリではSoftwareSerialライブラリやpulseIn, delayMicroseconds関数が対象となります
 * これらの注意事項が大きく影響する場合、「デバッグに最適化」のチェックを外して次の手順に進んでください
+
+**Note: RL78/G23-128p FPB使用時は「デバッグに最適化」のチェックを外して次の手順に進んでください。  
+　　　プログラムが正しく動作しなくなる可能性があります。**  
 <img width="526" height="189" alt="Select_CompilerOption_ja" src="https://github.com/user-attachments/assets/f4f2d8b6-d6b9-4685-8b40-373fb70adfea" />
 
 # 書き込み

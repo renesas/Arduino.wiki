@@ -135,3 +135,18 @@
 * Applicable product
   * RL78/G24 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues/8)
+
+## Overflow occurs when converting numbers with decimal points to strings of 20+ characters using the dtostrf function or the String member functions
+* Applicable product
+  * RL78/G24 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues/9)
+  * RL78/G23-128p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues/4)
+  * RL78/G23-64p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues/12)
+  * RL78/G22 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues/13)
+  * RL78/G16 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues/8)
+  * RL78/L23 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78l23_fpb/issues/1)

@@ -150,3 +150,18 @@
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues/8)
   * RL78/L23 Fast Prototyping Board Arduino Library
 [Click here for details](https://github.com/renesas/ArduinoCore-rl78l23_fpb/issues/1)
+
+## Upload may fail when Arduino IDE Serial Monitor is open
+* Applicable product
+  * RL78/G24 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g24_fpb/issues/10)
+  * RL78/G23-128p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/issues/5)
+  * RL78/G23-64p Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/issues/13)
+  * RL78/G22 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g22_fpb/issues/14)
+  * RL78/G16 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78g16_fpb/issues/9)
+  * RL78/L23 Fast Prototyping Board Arduino Library
+[Click here for details](https://github.com/renesas/ArduinoCore-rl78l23_fpb/issues/2)

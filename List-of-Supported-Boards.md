@@ -56,3 +56,7 @@
 * [Arduino pin list](FPB-RL78L23-pin-list)
 * [API List](API-List-RL78L23)
 * [Notes](https://github.com/renesas/ArduinoCore-rl78l23_fpb/issues?q=is%3Aissue)
+## FPB-RL78F25
+* [Arduino Function list](FPB-RL78F25-Arduino-Function-list)
+* [API List](API-List-RL78F25)
+* [Notes](https://github.com/renesas/ArduinoCore-rl78f25_fpb/issues?q=is%3Aissue)

@@ -5,6 +5,7 @@ Welcome to the Arduino wiki!
 * [Arduino](https://www.arduino.cc/) system comprises “Arduino board” hardware and “Arduino IDE” software.
 ----
 # Topics
+* Apr 14, 2026 [RL78/F25 FPB Arduino library v.0.5.0](https://github.com/renesas/ArduinoCore-rl78f25_fpb/releases/tag/rl78-0.5.0-pre-release) has been released.
 * Mar 10, 2026 Added the following [notes](notes).
   * Upload may fail when Arduino IDE Serial Monitor is open
 * Dec 25, 2025 Added the following [notes](notes).
@@ -44,16 +45,16 @@ Welcome to the Arduino wiki!
 
 | Fast Prototyping Board | Supproted OS |Additional boards manager URL |
 |-------|-----------|------------|
-|[RL78/G24](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g24-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G24 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g24_fpb_index.json)|
-|[RL78/G23-128p](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g23-128p-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G23-128p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p128_index.json)|
-|[RL78/G23-64p](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g23-64p-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G23-64p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p64_index.json)|
-|[RL78/G22](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G22 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g22_fpb_index.json)|
-|[RL78/G16](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g16-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G16 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json)|
+|[RL78/G24](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g24-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 22.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G24 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g24_fpb_index.json)|
+|[RL78/G23-128p](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g23-128p-fast-prototyping-board)| Windows 11 or later<br>Ubuntu 22.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G23-128p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p128_index.json)|
+|[RL78/G23-64p](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g23-64p-fast-prototyping-board)| Windows 11 or later<br>Ubuntu 22.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G23-64p boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p64_index.json)|
+|[RL78/G22](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g22-fast-prototyping-board)| Windows 11 or later<br>Ubuntu 22.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G22 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g22_fpb_index.json)|
+|[RL78/G16](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g16-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 22.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/G16 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json)|
 |[RL78/G15](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78g15-fast-prototyping-board)| Windows 10 or later |[RL78/G15 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78g15_fpb_p20_bundled.json)|
 |[RL78/L23](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78l23-fast-prototyping-board)| Windows 10 or later<br>Ubuntu 20.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/L23 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78l23_fpb_index.json)|
+|[RL78/F25](https://github.com/renesas/Arduino/wiki/List-of-Supported-Boards#rl78f25-fast-prototyping-board)| Windows 11 or later<br>Ubuntu 22.04 or later<br>macOS Sonoma 14.4 on Apple M2 |[RL78/F25 boards manager URL](https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78f25_fpb_index.json)|
 
-Note1: Please set "Additional Board Manager URLs" when using the latest version of the library on the RL78/G23-64p and RL78/G22 Fast Prototyping Board.  
-Note2: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Board.
+Note1: Please use Arduino IDE 1.8.19 when using the RL78/G15 Fast Prototyping Board.
 # Quick Start Guide
 * A [Quick Start Guide](Quick-Start-Guide) has been prepared to enable users to start trying out an Arduino system running on the supported board right away.
 * Using the Quick Start Guide for reference, you can start coding for the Arduino environment and run a sample program that flashes LEDs at fixed intervals right away after obtaining the board.

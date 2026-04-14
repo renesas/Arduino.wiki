@@ -316,7 +316,7 @@ val = analogRead(A0);
 
 | pin number   | memo                                  |
 | ------------ | ------------------------------------- |
-| 0-27, 29-93  | 左記以外の値を指定した場合は255を返す |
+| 0-27, 29-93  | Returns 255 if a value other than the left one is specified. |
 
 #### 3-1-2. digitalPinToBitMask(pin)
 * 93 pins can be specified in this macro.
@@ -324,7 +324,7 @@ val = analogRead(A0);
 
 | pin number  | memo                                  |
 | ------------| ------------------------------------- |
-| 0-27, 29-93 | 左記以外の値を指定した場合は255を返す |
+| 0-27, 29-93 | Returns 255 if a value other than the left one is specified. |
 
 #### 3-1-3. portOutputRegister(port)
 * 13 ports can be specified in this macro.
@@ -340,7 +340,7 @@ val = analogRead(A0);
 
 | port number | memo                                   |
 | ----------- | -------------------------------------- |
-| 0-9, 12-14  | 左記以外の値を指定した場合はNULLを返す |
+| 0-9, 12-14  | Returns NULL if a value other than the left one is specified. |
 
 #### 3-1-5. portModeRegister(port)
 * 12 ports can be specified in this macro.
@@ -348,4 +348,4 @@ val = analogRead(A0);
 
 | port number | memo                                   |
 | ----------- | -------------------------------------- |
-| 0-9, 12, 14 | 左記以外の値を指定した場合はNULLを返す |
+| 0-9, 12, 14 | Returns NULL if a value other than the left one is specified. |

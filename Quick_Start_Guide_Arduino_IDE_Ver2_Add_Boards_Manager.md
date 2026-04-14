@@ -9,8 +9,7 @@
 
 # Specifying the Board Manager File for the Fast Prototyping Board
 * Select File → Preferences and specify the following for Additional Boards Manager URLs:
-  * For RL78/G24 : https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g24_fpb_index.json
-  * For RL78/G16 : https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json
+  * For RL78/F25 : https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78f25_fpb_index.json
 ![en_ver_ボードマネージャ](https://github.com/renesas/Arduino/assets/62982027/2c1018de-0c9b-40bf-aff6-2b9386551234)
 
 # Using Boards Manager to Install Tools
@@ -40,7 +39,7 @@ void loop() {
 ```
 
 # Hardware Setup
-* Connect the PC to the RL78/G23-64p Fast Prototyping Board using a USB cable.
+* Connect the PC to the Fast Prototyping Board using a USB cable.
 
 * Use Device Manager to confirm which COM port number has been recognized.
   * If you don't see the COM port, open-circuit J13 and reconnect USB. 

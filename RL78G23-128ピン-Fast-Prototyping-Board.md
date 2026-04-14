@@ -184,7 +184,6 @@
 
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
-* [Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)
 
 ### 2-1. Digital IO
 * RL78/G23-128p Fast Prototyping Boardはデジタル入力ピンを111本、デジタルプルアップ入力ピンを93本、デジタル出力ピンを107本持つ。

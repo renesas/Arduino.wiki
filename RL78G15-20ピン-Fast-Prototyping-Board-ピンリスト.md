@@ -54,7 +54,6 @@
 
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
-* [Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)
 
 ### 2-1. Digital IO
 * RL78/G15 Fast Prototyping Boardはデジタル入力ピンを12本、デジタル出力ピンを11本持つ。

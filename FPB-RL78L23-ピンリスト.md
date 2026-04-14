@@ -141,7 +141,6 @@
 
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
-* [Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)
 
 ### 2-1. Digital IO
 * FPB-RL78L23はデジタル入力ピンを80本、デジタルプルアップ入力ピンを75本、デジタル出力ピンを76本持つ。

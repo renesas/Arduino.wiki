@@ -103,7 +103,6 @@
 
 * 各機能のリファレンスは以下を参照のこと。
 * [Arduino Reference - Arduino Reference](https://www.arduino.cc/reference/en/)
-* [Arduino 日本語リファレンス (musashinodenpa.com)](http://www.musashinodenpa.com/arduino/ref/)
 
 ### 2-1. Digital IO
 * RL78/G22 Fast Prototyping Boardはデジタル入力ピンを33本、デジタルプルアップ入力ピンを27本、デジタル出力ピンを31本持つ。

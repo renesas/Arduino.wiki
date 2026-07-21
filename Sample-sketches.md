@@ -32,6 +32,12 @@ sample sketches will be displayed and can be downloaded.
 sample sketches will be displayed and can be downloaded.
 <img width="500" alt="英_Line_trace" src="https://github.com/user-attachments/assets/5fe6e4f7-8a49-448a-8701-c4ad3746d74d" />
 
+## RL78/G23 Simple Sensor Data Cloud Visualization - Ambient - Sample Sketch (Arduino™ Sketch)
+* Please access to [RL78/G23 product page](https://www.renesas.com/en/products/rl78-g23?tab=software-tools).
+* By searching for "Arduino" with the Software & Tools as shown in the image below,   
+sample sketches will be displayed and can be downloaded.
+<img width="500" alt="英_simple_sensor_data_cloud_edit" src="https://github.com/user-attachments/assets/ce99ced8-7079-4822-87e4-334dc276762d" />
+
 ## RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)
 * The link below explains how to run a sample that displays a string on the LCD screen of SSD1309.  
 [[RL78/G23-64p FPB SSD1309 (Arduino™ Sketch)]]

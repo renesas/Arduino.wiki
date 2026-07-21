@@ -5,7 +5,7 @@ Welcome to the Arduino wiki!
 * [Arduino](https://www.arduino.cc/) system comprises “Arduino board” hardware and “Arduino IDE” software.
 ----
 # Topics
-* Jul 21, 2026 Add the following to the [Sample sketches](Sample sketches)
+* Jul 21, 2026 Add the following to the [sample sketches](sample-sketches)
   * RL78/G23 Simple Sensor Data Cloud Visualization - Ambient - Sample Sketch (Arduino™ Sketch)
 * Apr 14, 2026 [RL78/F25 FPB Arduino library v.0.5.0](https://github.com/renesas/ArduinoCore-rl78f25_fpb/releases/tag/rl78-0.5.0-pre-release) has been released.
 * Mar 10, 2026 Added the following [notes](notes).
@@ -14,10 +14,10 @@ Welcome to the Arduino wiki!
   * Overflow occurs when converting numbers with decimal points to strings of 20+ characters using the dtostrf function or the String member functions
 * Dec 24, 2025 [RL78/G23-128p FPB Arduino library v.1.2.1](https://github.com/renesas/ArduinoCore-rl78g23_fpb_128p/releases/tag/rl78-1.2.1) has been released.
 * Nov 28, 2025 [RL78/G22 FPB Arduino library v.2.6.0](https://github.com/renesas/ArduinoCore-rl78g22_fpb/releases/tag/rl78-2.6.0) has been released.
-* Oct 22, 2025 Add the following to the [Sample sketches](Sample sketches)
+* Oct 22, 2025 Add the following to the [sample sketches](sample-sketches)
   * RL78/G23-128p FPB ServoMotor (Arduino™ Sketch)
 * Oct 10, 2025 [RL78/G23-64p FPB Arduino library v.2.6.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.6.0) has been released.
-* Sep 30, 2025 Add the following to the [Sample sketches](Sample sketches)
+* Sep 30, 2025 Add the following to the [sample sketches](sample-sketches)
   * RL78/G23-128p FPB SDCard (Arduino™ Sketch)
 * Aug 27, 2025 [FPB-RL78L23 FPB Arduino library v.1.0.0](https://github.com/renesas/ArduinoCore-rl78l23_fpb/releases/tag/rl78-1.0.0) has been released.
 * Jul 31, 2025 [RL78/G23-64p FPB Arduino library v.2.5.0](https://github.com/renesas/ArduinoCore-rl78g23_fpb_64p/releases/tag/rl78-2.5.0) has been released.
